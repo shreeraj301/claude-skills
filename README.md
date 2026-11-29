@@ -1,6 +1,6 @@
 # Claude skills by Shreeraj Narwade
 
-Small Claude skills, each doing one job well. Every skill is tested against plain Claude on a real task before it's published. Each one also has a page with a live demo and usage notes at **[shreerajnarwade.com/claude-skills/](https://shreerajnarwade.com/claude-skills/)**.
+Small Claude skills, each doing one job well. Free to use under CC BY-NC 4.0.
 
 This repository is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugins/overview). Each skill is its own installable plugin under `plugins/`.
 

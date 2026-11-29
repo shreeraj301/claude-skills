@@ -1,6 +1,6 @@
 ---
 name: real-case-study
-description: "Interview-first portfolio case study writer. Use when writing a portfolio or project case study from scratch, or rewriting an existing draft to surface real constraints, cuts, disagreements, failures, defended decisions, and regrets with a sourced claims ledger and zero AI tells."
+description: "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies."
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"

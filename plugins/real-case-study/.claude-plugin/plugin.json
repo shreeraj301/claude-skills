@@ -1,13 +1,13 @@
 {
   "name": "real-case-study",
   "version": "1.0.0",
-  "description": "Interview-first portfolio case study writer that extracts real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells.",
+  "description": "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies.",
   "author": {
     "name": "Shreeraj Narwade",
     "email": "shreerajn.work@gmail.com",
     "url": "https://shreerajnarwade.com"
   },
-  "homepage": "https://shreerajnarwade.com/claude-skills/",
+  "homepage": "https://github.com/shreeraj301/claude-skills",
   "repository": "https://github.com/shreeraj301/claude-skills",
   "license": "CC-BY-NC-4.0",
   "keywords": [

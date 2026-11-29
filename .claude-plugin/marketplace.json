@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "real-case-study",
-      "description": "Interview-first portfolio case study writer that extracts real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells.",
+      "description": "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies.",
       "version": "1.0.0",
       "author": {
         "name": "Shreeraj Narwade",
