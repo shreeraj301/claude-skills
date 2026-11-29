@@ -1,0 +1,22 @@
+{
+  "name": "drift-guard",
+  "version": "1.0.1",
+  "description": "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "code-review",
+    "pull-request",
+    "tailwind",
+    "ux",
+    "frontend"
+  ]
+}
