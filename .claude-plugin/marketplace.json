@@ -1,0 +1,10 @@
+{
+  "name": "claude-skills",
+  "description": "Claude skills by Shreeraj Narwade. Each skill is its own installable plugin. Licensed CC BY-NC 4.0: credit 'Skill by Shreeraj Narwade, shreerajnarwade.com' when you share; no commercial use without a separate licence.",
+  "owner": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "plugins": []
+}
