@@ -16,7 +16,7 @@ Complete Steps 1–3 before writing prose. Ground every factual claim, metric, o
 ## 1. Gather context and audit existing material
 
 1. Read any context files, voice notes, writing samples, project docs, or prior drafts the user provides or keeps in the workspace (for example `voice.md`, `who_i_am.md`, READMEs, or portfolio write-ups).
-2. If an older write-up or draft exists, extract every number, percentage, outcome, timeline, and team detail into an initial **claims ledger** marked `Unverified — needs source` so unsupported claims are challenged during the interview rather than copied forward.
+2. If an older write-up or draft exists, extract every number, percentage, outcome, timeline, and team detail into an initial **claims ledger** marked `Unverified — needs source` and show that table in your first reply so unsupported claims are challenged during the interview rather than copied forward.
 3. Ask only what existing material leaves open: which project this is, the user's exact role, and who will read the case study (hiring manager portfolio, job application, client pitch, or public write-up).
 
 *Done when:* project, role, target reader, and any existing material are in context, and prior claims sit in the initial ledger.
@@ -34,7 +34,7 @@ Interview in rounds: ask 1–3 questions whose prerequisites are settled, wait f
 5. **Decisions you'd still defend** — hard trade-offs and why you stand by them
 6. **What you'd do differently** — specific hindsight anchored to a moment from earlier rounds
 
-Push past **deflections** ("we iterated based on feedback", "we aligned as a team", "tight timelines", "scoped the MVP") until each answer names real people/roles, specific artifacts, counts, or concrete changes.
+Push past **deflections** ("we iterated based on feedback", "we aligned as a team", "tight timelines", "limited resources", "scoped the MVP") until each answer names real people/roles, specific artifacts, counts, or concrete changes.
 
 Maintain two trackers live across every round:
 
@@ -88,3 +88,7 @@ Return three things together:
 3. **A short review note** summarizing what the AI-tells pass cut or changed, plus any claims dropped or marked `[illustrative — not measured]`.
 
 Invite the user to read the draft and push back on any phrasing that does not sound like them or any claim they want tightened.
+
+---
+
+Licensed under [CC BY-NC 4.0](LICENSE). Skill by Shreeraj Narwade, shreerajnarwade.com. See [NOTICE](NOTICE).
