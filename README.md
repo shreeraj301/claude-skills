@@ -1,14 +1,16 @@
 # Claude skills by Shreeraj Narwade
 
-Small Claude skills, each doing one job well. Every skill is tested against plain Claude on a real task before it's published. Each one also has a page with a live demo and usage notes at **[shreerajnarwade.com/claude-skills/](https://shreerajnarwade.com/claude-skills/)**.
+Small Claude skills, each doing one job well. Free to use under CC BY-NC 4.0.
 
 This repository is a [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugins/overview). Each skill is its own installable plugin under `plugins/`.
 
 ## Skills
 
-| Skill | What it does | Page |
-| --- | --- | --- |
-| `real-case-study` | Interviews you for real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells. | — |
+| Skill | What it does | Install | Page |
+| --- | --- | --- | --- |
+| [`real-case-study`](plugins/real-case-study/README.md) | Interviews you for real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells. | [Install guide](plugins/real-case-study/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/real-case-study.zip) | — |
+
+See [`plugins/real-case-study/README.md`](plugins/real-case-study/README.md#install) for copy-paste install steps across Claude Code, Claude.ai/Desktop, OpenAI Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, and `npx skills`.
 
 ## Install with Claude Code (marketplace)
 
