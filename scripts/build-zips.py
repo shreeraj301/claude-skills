@@ -14,6 +14,7 @@ import zipfile
 
 FIXED_TIME = (2026, 11, 29, 0, 0, 0)
 CREDIT_LINE = "Skill by Shreeraj Narwade, shreerajnarwade.com"
+MAX_DESCRIPTION_CHARS = 200
 IGNORED_NAMES = {".DS_Store", "Thumbs.db", "__pycache__"}
 
 
@@ -37,6 +38,18 @@ def validate_skill_dir(skill_dir: pathlib.Path) -> None:
     m_name = re.search(r"^name:\s*(.+)$", frontmatter, re.MULTILINE)
     if not m_name or m_name.group(1).strip().strip('"\'') != skill_name:
         raise ValueError(f"{skill_md}: frontmatter name must match folder '{skill_name}'")
+
+    m_desc = re.search(r"^description:\s*(.+)$", frontmatter, re.MULTILINE)
+    if not m_desc:
+        raise ValueError(f"{skill_md}: frontmatter is missing a description")
+    description = m_desc.group(1).strip()
+    if len(description) >= 2 and description[0] == description[-1] and description[0] in "\"'":
+        description = description[1:-1]
+    if len(description) > MAX_DESCRIPTION_CHARS:
+        raise ValueError(
+            f"{skill_md}: description is {len(description)} characters; "
+            f"Claude.ai uploads allow at most {MAX_DESCRIPTION_CHARS}"
+        )
 
     if "CC-BY-NC-4.0" not in frontmatter:
         raise ValueError(f"{skill_md}: frontmatter must declare CC-BY-NC-4.0 license")

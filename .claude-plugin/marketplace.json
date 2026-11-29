@@ -19,6 +19,58 @@
       "source": "./plugins/real-case-study",
       "category": "productivity",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "agent-legible",
+      "description": "Runs real user tasks on a website through a browser agent's accessibility tree, shows what people see next to what the agent sees, fixes blockers and re-runs. Use to test if AI agents can use a UI.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/agent-legible",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "drift-guard",
+      "description": "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/drift-guard",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "state-sheet",
+      "description": "Turns one Figma frame or screenshot into a sheet of every state the screen needs (loading, empty, error, offline, long text and more) with copy and a handoff table. Use before building a screen.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/state-sheet",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "taste-lock",
+      "description": "Keeps a per-project journal of approved and rejected UI choices and catches rejected patterns, even disguised ones, that come back. Use when a project has .taste-lock/ or on request.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/taste-lock",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }

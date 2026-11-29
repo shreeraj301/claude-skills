@@ -9,8 +9,12 @@ This repository is a [Claude Code plugin marketplace](https://code.claude.com/do
 | Skill | What it does | Install | Page |
 | --- | --- | --- | --- |
 | [`real-case-study`](plugins/real-case-study/README.md) | Interviews you for real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells. | [Install guide](plugins/real-case-study/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/real-case-study.zip) | — |
+| [`agent-legible`](plugins/agent-legible/README.md) | Runs real user tasks through a browser agent's accessibility tree, shows what people see next to what the agent sees, fixes the controls that blocked it, and re-runs to prove the fix. | [Install guide](plugins/agent-legible/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/agent-legible.zip) | — |
+| [`drift-guard`](plugins/drift-guard/README.md) | Reviews a PR, diff or new screen against your existing tokens, components and peer screens, and sorts every difference into misuse or new pattern for the design lead. | [Install guide](plugins/drift-guard/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/drift-guard.zip) | — |
+| [`state-sheet`](plugins/state-sheet/README.md) | Turns one Figma frame or screenshot into every state the screen needs (loading, empty, error, offline, long text and more) with real copy and a handoff table. | [Install guide](plugins/state-sheet/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/state-sheet.zip) | — |
+| [`taste-lock`](plugins/taste-lock/README.md) | Keeps a per-project journal of approved and rejected UI choices, loads it before UI work, and catches rejected patterns that come back, even in disguise. | [Install guide](plugins/taste-lock/README.md#install) · [Zip](https://github.com/shreeraj301/claude-skills/raw/main/dist/taste-lock.zip) | — |
 
-See [`plugins/real-case-study/README.md`](plugins/real-case-study/README.md#install) for copy-paste install steps across Claude Code, Claude.ai/Desktop, OpenAI Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, and `npx skills`.
+Each skill's README (linked above) has copy-paste install steps for Claude Code, Claude.ai/Desktop, OpenAI Codex, Cursor, Gemini CLI, OpenCode, GitHub Copilot, and `npx skills`.
 
 ## Install with Claude Code (marketplace)
 
@@ -59,7 +63,8 @@ See [NOTICE](NOTICE) for the attribution details and [LICENSE](LICENSE) for the 
 .claude-plugin/marketplace.json     # marketplace "claude-skills"
 plugins/<skill-name>/
   .claude-plugin/plugin.json        # name = <skill-name>, license: CC-BY-NC-4.0
-  skills/<skill-name>/SKILL.md
+  skills/<skill-name>/SKILL.md      # description must be 200 characters or fewer
+  README.md                         # what it does, who it's for, how to install
   LICENSE                           # CC BY-NC 4.0 legal code
   NOTICE                            # attribution
 ```
