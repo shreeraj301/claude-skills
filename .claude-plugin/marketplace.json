@@ -6,5 +6,19 @@
     "email": "shreerajn.work@gmail.com",
     "url": "https://shreerajnarwade.com"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "real-case-study",
+      "description": "Interview-first portfolio case study writer that extracts real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/real-case-study",
+      "category": "productivity",
+      "license": "CC-BY-NC-4.0"
+    }
+  ]
 }

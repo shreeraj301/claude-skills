@@ -8,7 +8,7 @@ This repository is a [Claude Code plugin marketplace](https://code.claude.com/do
 
 | Skill | What it does | Page |
 | --- | --- | --- |
-| | No skills published yet. The first one is being tested. | |
+| `real-case-study` | Interviews you for real constraints, cuts, disagreements, failures, defended decisions, and regrets, tracks every claim in a sourced ledger, and strips AI tells. | — |
 
 ## Install with Claude Code (marketplace)
 
