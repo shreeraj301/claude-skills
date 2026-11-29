@@ -1,0 +1,22 @@
+{
+  "name": "agent-legible",
+  "version": "1.0.1",
+  "description": "Runs real user tasks on a website through a browser agent's accessibility tree, shows what people see next to what the agent sees, fixes blockers and re-runs. Use to test if AI agents can use a UI.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "accessibility",
+    "ai-agents",
+    "browser-agents",
+    "playwright",
+    "usability-testing",
+    "ux",
+    "frontend"
+  ]
+}
