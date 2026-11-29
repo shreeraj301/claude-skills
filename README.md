@@ -1,55 +1,31 @@
-# claude-skills
+# Claude skills by Shreeraj Narwade
 
-A [Claude Code](https://code.claude.com/docs/en/plugins/overview) plugin marketplace by [Shreeraj Narwade](https://shreerajnarwade.com). Each skill is packaged as its own installable plugin under `plugins/`.
+This is the public catalogue of Claude skills I make. Each skill is small, does one job well, and is tested against plain Claude on a real task before it's published.
 
-## Install
-
-In a Claude Code session:
-
-```text
-/plugin marketplace add shreeraj301/claude-skills
-/plugin install <plugin-name>@claude-skills
-```
-
-Or from a terminal:
-
-```bash
-claude plugin marketplace add shreeraj301/claude-skills
-claude plugin install <plugin-name>@claude-skills
-```
-
-Replace `<plugin-name>` with a name from the table below. The install id is always `<plugin-name>@claude-skills`.
-
-You can also add the marketplace and install in one step (Claude Code v2.1.275 or later in-session, v2.1.292 or later in the shell):
-
-```text
-/plugin install <plugin-name> --marketplace shreeraj301/claude-skills
-```
+**This repository holds no skill files.** Each skill has its own page at **[shreerajnarwade.com/claude-skills/](https://shreerajnarwade.com/claude-skills/)**. The page shows what the skill does with a live demo of real output, explains how to use it, and lets you download it free in exchange for your email address.
 
 ## Skills
 
-| Plugin | Description |
-| --- | --- |
-| — | No skills published yet. |
+| Skill | What it does | Page |
+| --- | --- | --- |
+| | No skills published yet. The first one is being tested. | |
 
-## Layout
+## How to get a skill
 
-The marketplace root is this repository (the directory that contains `.claude-plugin/`). Each future skill is added as:
+1. Open the skill's page from the table above.
+2. Enter your email address. The download starts straight away.
+3. Follow the install steps on the page: unzip into `~/.claude/skills/` for Claude Code, or upload the `.skill` file in Claude.ai.
 
-```text
-plugins/<plugin-name>/
-  .claude-plugin/plugin.json
-  skills/<plugin-name>/SKILL.md
-```
+## Licence, in plain words
 
-Then list it in `.claude-plugin/marketplace.json` with a relative source from the marketplace root, for example `"./plugins/<plugin-name>"`. Keep the entry `name` the same as the `name` in that plugin's `plugin.json`.
+Free skills are licensed under [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0).
 
-Validate locally before publishing:
+- **You can** use, copy, change and share them for non-commercial purposes.
+- **You must** credit me when you share a skill or something adapted from one: `Skill by Shreeraj Narwade, shreerajnarwade.com`. You also need to link to the licence and say if you changed it.
+- **You can't** use them commercially (paid, client or company work) without a separate licence. Email [shreerajn.work@gmail.com](mailto:shreerajn.work@gmail.com) to ask about one.
 
-```bash
-claude plugin validate .
-```
+See [NOTICE](NOTICE) for the attribution details and [LICENSE](LICENSE) for the full legal code. If a summary here differs from the legal code, the legal code applies.
 
-## License
+## Contact
 
-MIT © 2026 Shreeraj Narwade
+[shreerajnarwade.com](https://shreerajnarwade.com) · [shreerajn.work@gmail.com](mailto:shreerajn.work@gmail.com)
