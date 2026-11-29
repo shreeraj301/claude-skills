@@ -1,0 +1,22 @@
+{
+  "name": "state-sheet",
+  "version": "1.0.1",
+  "description": "Turns one Figma frame or screenshot into a sheet of every state the screen needs (loading, empty, error, offline, long text and more) with copy and a handoff table. Use before building a screen.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "ui-states",
+    "empty-states",
+    "error-states",
+    "ux-writing",
+    "design-handoff",
+    "figma",
+    "product-design"
+  ]
+}
