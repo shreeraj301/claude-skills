@@ -701,7 +701,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
     return {
         "mode": "static_html_simulation",
-        "note": "Simulated A11y Tree — static parse without runtime CSS/JS",
+        "note": "Simulated A11y Tree: static parse without runtime CSS/JS",
         "finding_count": len(findings),
         "tree_lines": tree_lines,
         "tree_text": tree_text,
@@ -711,7 +711,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
 def render_markdown(report: dict[str, Any]) -> str:
     lines = [
-        "## [Simulated A11y Tree — static parse without runtime CSS/JS]",
+        "## [Simulated A11y Tree: static parse without runtime CSS/JS]",
         "",
         "```yaml",
         report["tree_text"],

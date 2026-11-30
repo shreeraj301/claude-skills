@@ -2,8 +2,8 @@
 
 Every project protected by `taste-lock` stores two git-tracked files at `<project>/.taste-lock/`:
 
-1. `.taste-lock/journal.md` — Human- and agent-readable decision ledger (`LOCKED`, `KILLED`, `EXCEPTION`).
-2. `.taste-lock/rules.json` — Machine-checkable signatures and optional token allowlists checked by `scripts/check_taste.py`.
+1. `.taste-lock/journal.md`: Human- and agent-readable decision ledger (`LOCKED`, `KILLED`, `EXCEPTION`).
+2. `.taste-lock/rules.json`: Machine-checkable signatures and optional token allowlists checked by `scripts/check_taste.py`.
 
 ## `.taste-lock/journal.md` template
 

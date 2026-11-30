@@ -76,7 +76,7 @@ Never copy unrequested bans into a project.
 
 ## 7. Palette & pure black/white drift
 
-**Typical rejection:** *"Stop using pure `#ffffff` / `#000000` or default Tailwind indigo/slate—stick to our warm paper and ink palette"*.
+**Typical rejection:** *"Stop using pure `#ffffff` / `#000000` or default Tailwind indigo/slate. Stick to our warm paper and ink palette"*.
 
 - **Enforcement mechanism:** Enable `token_lock.allowed_colors` in `.taste-lock/rules.json` with every approved hex from `LOCKED` entries, plus direct regex bans for frequently sneaking Tailwind color families (for example `\b(?:indigo|violet|purple|slate)-\d{2,3}\b` if Tailwind utility classes bypass hex checks).
 
@@ -98,7 +98,7 @@ Never copy unrequested bans into a project.
 
 ## 10. Structural & editorial copy patterns (Stage 2 primary)
 
-Some rejections cannot be captured cleanly by regex without noisy false positives—for example:
+Some rejections cannot be captured cleanly by regex without noisy false positives, for example:
 - *"No centered 3-line SaaS hero with two side-by-side pill buttons"*
 - *"No fake testimonial strip or vanity metric row"*
 - *"No AI marketing hype ('Elevate', 'Supercharge', 'Seamless')"*

@@ -28,7 +28,7 @@ No disagreements, no failures, no dead ends. Every decision is presented as obvi
 
 "Reduced load time by 50%." "Increased engagement by 3x." "90% of users preferred the new design." Round numbers in outcomes are almost always invented or rounded past usefulness.
 
-**Fix:** Check the claims ledger. If the number has a source, use the actual number (even if ugly: "Reduced load time from 4.2s to 2.8s, measured in Lighthouse over 20 runs"). If no source, cut it or mark it `[illustrative — not measured]`.
+**Fix:** Check the claims ledger. If the number has a source, use the actual number (even if ugly: "Reduced load time from 4.2s to 2.8s, measured in Lighthouse over 20 runs"). If no source, cut it or mark it `[illustrative, not measured]`.
 
 ### Stacked outcomes
 
@@ -54,7 +54,7 @@ No disagreements, no failures, no dead ends. Every decision is presented as obvi
 
 "User-centric approach." "Seamless experience." "Pain points." "Journey mapping revealed key insights." "We leveraged design thinking." Words that sound like a process description, not a story.
 
-**Fix:** Replace with what actually happened. Instead of "We identified key pain points through journey mapping," try "Users were entering their address twice — once for shipping, once for billing — and three of them abandoned checkout at that step."
+**Fix:** Replace with what actually happened. Instead of "We identified key pain points through journey mapping," try "Users were entering their address twice, once for shipping and once for billing, and three of them abandoned checkout at that step."
 
 ### Humble-brag framing
 

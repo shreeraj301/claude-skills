@@ -17,7 +17,7 @@ npm i -D playwright && npx playwright install chromium
 
 ### Task script format (`tasks.json`)
 
-Write tasks strictly with accessibility-tree actions (`role`, `name`, `label`, `key`) — never CSS or `data-testid` selectors:
+Write tasks strictly with accessibility-tree actions (`role`, `name`, `label`, `key`), never CSS or `data-testid` selectors:
 
 ```json
 {
@@ -41,7 +41,7 @@ Write tasks strictly with accessibility-tree actions (`role`, `name`, `label`, `
 
 Supported step actions:
 - `click`: finds visible element via `getByRole(role, { name })` (or `getByLabel(label)`). Waits up to `appearMs` (default 2000 ms) for the control to appear, then logs `STUCK` if there are 0 matches, or >1 ambiguous matches unless `exact: true` or a 0-based `nth` is given (`index` is accepted as an alias).
-- `fill`: finds input via `getByLabel(label)` (never `getByPlaceholder` — placeholder-only inputs must fail!).
+- `fill`: finds input via `getByLabel(label)` (never `getByPlaceholder`: placeholder-only inputs must fail).
 - `selectOption`: finds native `<select>` via `getByLabel(label)` or `getByRole('combobox', { name })`.
 - `press`: dispatches keyboard key (`Tab`, `Enter`, `Space`, `Escape`, `ArrowDown`) on page or focused control.
 - `expectVisible`: asserts accessible role/name or text appears (`timeoutMs` default 2500).

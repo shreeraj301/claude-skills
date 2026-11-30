@@ -58,8 +58,8 @@ Map the existing design system before judging any target file:
 ## 4. Triage: "New pattern or misuse of an existing one?"
 
 Read [`references/CLASSIFICATION-RUBRIC.md`](references/CLASSIFICATION-RUBRIC.md) and classify every candidate into one bucket:
-- **Misuse — Drop-in Fix:** an exact or near-match token, shared primitive, or pattern already handles this case.
-- **Misuse — Extend Existing:** a shared primitive fits the role but lacks one variant, size, or slot, causing a duplicate or call-site style hack.
+- **Misuse: Drop-in Fix:** an exact or near-match token, shared primitive, or pattern already handles this case.
+- **Misuse: Extend Existing:** a shared primitive fits the role but lacks one variant, size, or slot, causing a duplicate or call-site style hack.
 - **Pattern Non-Reuse:** a recurring multi-part flow diverged from peer screens and shared composite components.
 - **New Pattern Candidate (Needs Design Review):** genuinely novel UI concept, unrepresented token role, or new layout pattern not present anywhere in the system; frame the concrete *promote + tokenize vs simplify* choice for the UX lead.
 - **Suppressed / Intentional Exception:** SVG/icon paths, chart/data-viz configs, token definition files, `var(--...)` wrappers, `0`/`1px` hairlines, or `drift-guard-ignore` comments.
@@ -72,7 +72,7 @@ Verify every cited replacement token, component path, and peer screen exists bef
 
 Format the response using [`references/REPORT-TEMPLATE.md`](references/REPORT-TEMPLATE.md):
 - Start with the **Verdict** and counts per bucket. Pick the verdict with the first rule that matches, top to bottom (Suppressed items never count):
-  1. **High Drift:** any *Misuse — Extend Existing* or *Pattern Non-Reuse* finding, or more than 5 *Drop-in Fix* findings.
+  1. **High Drift:** any *Misuse: Extend Existing* or *Pattern Non-Reuse* finding, or more than 5 *Drop-in Fix* findings.
   2. **Needs Design Review:** any *New Pattern Candidate*.
   3. **Minor Drift:** 1–5 *Drop-in Fix* findings and nothing else.
   4. **Clean:** no findings in any bucket.

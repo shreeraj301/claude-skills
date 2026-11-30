@@ -34,15 +34,18 @@ Every state and line of copy must attach to an element in this inventory. Leave 
 
 *Done when:* every visible region, control, and dynamic data slot is listed with zero invented UI.
 
-## 3. Select the states: 15 core, plus up to 2 conditional
+## 3. Select every state that applies
 
-Read [`references/STATE-CATALOG.md`](references/STATE-CATALOG.md) and select the full state set for this screen. The sheet always has the same shape:
-- **Core set (up to 15):** evaluate canonical states `S01`–`S15` against the Step 2 inventory. Keep every one that applies. When one clearly does not fit (for example, `S11 Missing Media` on a text-only form), mark it `N/A` in one line and swap in the closest state from the **Screen-Specific Swap Pool**. If nothing in the pool fits either, leave it `N/A`; never invent a state to reach 15.
-- **Conditional addenda (0–2):** add `S16` (Form & Input States) only when the screen has inputs, editors, filters, or toggles, and `S17` (Interactive Micro-States) only when it has clickable controls. Write both as compact summaries, not full state cards.
+Read [`references/STATE-CATALOG.md`](references/STATE-CATALOG.md). One rule: **include every state the screen will really meet, and nothing else.** There is no target count.
 
-So a typical list or settings screen gets 15 core states plus 1–2 addenda (15–17 entries), and a static read-only screen may get 15 or fewer. Report the count as `<core> core + <addenda> conditional`.
+1. Walk the core states `S01` to `S15` against the Step 2 inventory. Keep each one that applies; list the rest as `N/A` with a one-line reason.
+2. Walk the extra states `P01` to `P07`. Add each one that applies to this screen.
+3. Add `S16` (forms and inputs) if the screen has inputs, editors, filters or toggles, and `S17` (micro-states) if it has clickable controls. Write both as compact summaries, not full state cards.
+4. Add the environment variants: `V2` (narrow width and zoom) always; `V1` (dark mode) and `V3` (right-to-left) when the product supports them. If you can't tell from the input, include them tagged `[Assumption]`.
 
-*Done when:* every core slot is either a screen-grounded state or a one-line `N/A` with its reason, the applicable addenda are present, and each state has a chrome invariant and recovery path.
+Report the count in the sheet header as `<n> states: <core> core, <extra> extra, <addenda> addenda, <variants> variants`.
+
+*Done when:* every core state is either kept or `N/A` with a reason, every applicable extra state, addendum and variant is present, and each state has a chrome invariant and recovery path.
 
 ## 4. Author real copy and stress fixtures
 
@@ -66,6 +69,7 @@ Read [`references/OUTPUT-FORMAT.md`](references/OUTPUT-FORMAT.md) and produce th
 
 Before sending, verify:
 - Every state references real regions and slots from Step 2 (zero hallucinated features).
+- `V2` is checked at 320 CSS px wide (the WCAG 2.2 reflow width) with no sideways scrolling except for content that needs two dimensions, such as data tables and maps.
 - Every non-happy state names both what stays visible (`chrome invariant`) and how the user recovers.
 - Zero banned filler phrases or placeholder strings appear in suggested copy.
 - All numeric/text stress fixtures (`40-char name`, `1` vs `1,000`, translated labels, `missing avatar`) match the screen's actual layout constraints, and any character count you state is the real length of the string (count it; do not estimate).

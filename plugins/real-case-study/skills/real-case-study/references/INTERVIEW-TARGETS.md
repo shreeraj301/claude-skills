@@ -59,7 +59,7 @@ The hard calls that worked, or that you still believe in even if they didn't pro
 - "The final design addressed user needs" → Pick one decision. Why that way and not another? What was the trade-off?
 
 **A good answer sounds like:**
-> "I pushed for a single text input instead of a multi-step form. Engineering said it was harder to validate. I'd still defend it because our users were filling this out on their phones between meetings — every extra tap was a drop-off."
+> "I pushed for a single text input instead of a multi-step form. Engineering said it was harder to validate. I'd still defend it because our users were filling this out on their phones between meetings, and every extra tap was a drop-off."
 
 ## 6. What you'd do differently
 
@@ -72,3 +72,20 @@ Regrets, in hindsight. Not "I'd do more research." What specific thing, if you c
 
 **A good answer sounds like:**
 > "I should have pushed back on the 6-week timeline. We shipped on time but skipped the accessibility audit, and two months later we had to retrofit every component. It took longer than doing it right the first time would have."
+
+## When the honest answer is none
+
+Some projects don't have one of these: a solo student project has no team disagreement, a two-week build may have had nothing cut. Pushing anyway teaches the user to invent a story, which is the exact thing this skill exists to stop.
+
+Before accepting "none", ask the substitute probe once. It looks for the same tension in a form that does exist on small or solo projects.
+
+| Target | "None" sounds like | Substitute probe |
+| --- | --- | --- |
+| 1. Constraints | "No real limits, it was my own project" | "What did you not know how to do when you started, and how did you get around it?" Time, skill and tools count. |
+| 2. What was cut | "I built everything I planned" | "What's still rough in the version you'd show today? What did you consider and decide not to try?" |
+| 3. Disagreement | "I worked alone" | "Who pushed back on it: a tutor, a reviewer, a test participant, a friend? Or which of your own early ideas did you argue yourself out of?" |
+| 4. Failure | "It all worked" | "Which version did you throw away? What took longer than you expected, and why?" |
+| 5. Defended decision | "Nothing controversial" | "Which choice would someone else have made differently? Why didn't you?" |
+| 6. Do differently | "Nothing" | Ask about a specific moment from earlier answers: "When X happened, would you handle it the same way now?" |
+
+If the probe still gets an honest none, record the target as `None, confirmed` in your notes and move on. In the case study, leave that section out rather than padding it. A short, true case study beats a full, invented one.

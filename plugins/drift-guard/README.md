@@ -12,6 +12,15 @@ Reviews a pull request, a git diff or a new screen against the design system the
 - **Sorts every finding** into Drop-in Fix, Extend Existing, Pattern Non-Reuse or New Pattern Candidate, and gives a verdict (Clean, Minor Drift, Needs Design Review or High Drift) using fixed rules, so the same diff gets the same verdict.
 - **Reports, doesn't rewrite.** It's read-only unless you ask it to apply fixes, and every token, component or peer screen it cites is one it actually read.
 
+## taste-lock or drift-guard?
+
+They answer different questions and work well together.
+
+- **drift-guard** checks new UI against **what the code already does**: existing tokens, components and screens. It needs no setup and is read-only.
+- **taste-lock** checks new UI against **what you decided**: choices you approved or rejected, kept in a journal. It needs `.taste-lock/` and grows as you make calls.
+
+Code can be consistent and still be something you rejected, and a new pattern can be off-system and still be something you want. Use drift-guard to review a PR, and taste-lock to keep your calls from being undone.
+
 ## Who it's for
 
 - UX and design-system leads reviewing PRs they didn't build.

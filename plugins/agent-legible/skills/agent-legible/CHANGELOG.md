@@ -5,8 +5,9 @@
 - `static_audit.py` flags dialogs with no accessible name (`NAMELESS_DIALOG`). The tree showed `dialog ""` before, but nothing reported it.
 - SKILL.md and README now say which agents this models: agents that read and act through the accessibility tree. Screenshot-only agents are out of scope, and the README says so.
 - Added fixture tests (`tests/test_scanners.py`) with a broken page and its repaired version, which must audit clean.
+- Replaced em dashes in the skill text. The static label now reads `[Simulated A11y Tree: static parse without runtime CSS/JS]`.
 
-## v1.0.1 — 2026-11-29
+## v1.0.1 (2026-11-29)
 
 - Description shortened to 197 characters and written in the third person, so Claude.ai accepts the upload.
 - `probe_step.mjs run` now keeps going after a `STUCK` step, so one run lists every blocker in a task. Failures after the first are marked `after_stuck`. `--stop-on-stuck` restores the old behaviour.
@@ -21,7 +22,7 @@
 - `build_report.py` labels `after_stuck` steps and treats `WRONG_TARGET`, `LOOP` and `ERROR` as failures.
 - NOTICE: removed a dead link.
 
-## v1.0.0 — 2026-11-29
+## v1.0.0 (2026-11-29)
 
 - Initial release of `agent-legible`.
 - Added strict Participant Mode workflow: drives live browser tasks strictly via accessibility-tree primitives, pairing per-step screenshots with `ariaSnapshot` / CDP `AXTree` dumps.

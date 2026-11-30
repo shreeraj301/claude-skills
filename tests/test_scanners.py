@@ -189,5 +189,20 @@ class AgentLegibleStaticTests(unittest.TestCase):
         self.assertIn('dialog "Remove item?"', report["tree_text"])
 
 
+class WritingRuleTests(unittest.TestCase):
+    """CONTRIBUTING.md: no em dashes in skill text, docs or code."""
+
+    def test_no_em_dashes(self) -> None:
+        offenders = []
+        for path in sorted((ROOT / "plugins").rglob("*")) + [ROOT / "README.md", ROOT / "CONTRIBUTING.md"]:
+            if not path.is_file() or path.suffix not in {".md", ".py", ".mjs", ".json", ".html"}:
+                continue
+            for n, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+                # A dash shown as a literal value in backticks (`\u2014`) is data, not prose.
+                if "\u2014" in line.replace("`\u2014`", ""):
+                    offenders.append(f"{path.relative_to(ROOT)}:{n}")
+        self.assertEqual(offenders, [], "em dashes found; use a comma, colon or full stop")
+
+
 if __name__ == "__main__":
     unittest.main()

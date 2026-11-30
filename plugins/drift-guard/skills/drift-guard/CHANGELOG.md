@@ -6,8 +6,10 @@
 - Tokens and CSS declarations written several to a line (`:root{--a:#fff;--b:16px}` or `.promo{color:#f00;padding:17px}`) are all read. Before, only the first one counted, so compact or minified CSS lost most of its tokens.
 - CSS comments no longer shift the line numbers of the tokens after them.
 - Added fixture tests (`tests/test_scanners.py`) that fail on v1.0.1 and pass now.
+- README explains how drift-guard and taste-lock differ and work together.
+- Replaced em dashes in the skill text. The bucket labels now read `Misuse: Drop-in Fix` and `Misuse: Extend Existing`.
 
-## v1.0.1 — 2026-11-29
+## v1.0.1 (2026-11-29)
 
 - Description shortened to 188 characters and written in the third person, so Claude.ai accepts the upload.
 - Script commands now read `python "<skill-dir>/scripts/drift_scan.py" --root . ...`, so they work from the project root. The script also stops with a clear message if `--root` points at the skill folder itself.
@@ -18,7 +20,7 @@
 - Defined "near": within 2px for lengths and an RGB distance of 30 for colours. Values further away (up to 8px or 75) are labelled `closest only` and are not drop-in fixes.
 - NOTICE: removed a dead link.
 
-## v1.0.0 — 2026-11-29
+## v1.0.0 (2026-11-29)
 
 - Initial release of `drift-guard`.
 - Added hybrid inventory and diff scanner (`scripts/drift_scan.py`, Python 3 stdlib only) supporting CSS custom properties, Tailwind v3/v4 (`@theme`), SCSS variables, W3C/Style Dictionary JSON tokens, and component catalogs across React/JSX/TSX, Vue, and Svelte.

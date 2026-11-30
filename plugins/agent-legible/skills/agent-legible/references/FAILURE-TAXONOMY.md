@@ -5,7 +5,7 @@ Use this reference only **after** a step stalls or passes ambiguously during Par
 ## 1. Nameless icon button
 
 - **Human sees:** Crisp trash, close (`×`), search, or shopping bag SVG icon inside a clickable button.
-- **Agent sees:** `button` (empty name) or `button ""` — indistinguishable when two or more icon buttons share a view.
+- **Agent sees:** `button` (empty name) or `button ""`, indistinguishable when two or more icon buttons share a view.
 - **Why agents stall:** Accessibility-tree agents cannot guess which anonymous `button` deletes an item vs closes a modal vs opens the cart.
 - **Native-first fix:**
   - Add an `aria-label` matching the action (or visible tooltip), and mark the inner SVG decorative (`aria-hidden="true"`).
