@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- A line holding two killed forms (for example `bg-gradient-to-r` and `bg-clip-text`) now reports both in one run, not just the first.
+- The example rule in `JOURNAL-SCHEMA.md` and the signatures in `PATTERN-SIGNATURES.md` now catch arbitrary blur glow orbs (`blur-[120px]`) and zero-offset glow halos (`shadow-[0_0_40px_...]`, `box-shadow: 0 0 40px`).
+- The example gradient-text regex is bounded (`.{0,120}`), as the docs advise.
+- Added fixture tests (`tests/test_scanners.py`).
+
 ## v1.1.0 — 2026-11-29
 
 - Description shortened to 182 characters and written in the third person, so Claude.ai accepts the upload. It now triggers only when a project has `.taste-lock/` or the user asks, not on every UI task.

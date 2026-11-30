@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Inline styles now report colours inside shorthands: `background`, `border`, `borderTop` and the other sides, `outline`, `boxShadow`, `fill` and `stroke`. Before, `style={{ background: "#2564eb" }}` was not flagged at all.
+- Tokens and CSS declarations written several to a line (`:root{--a:#fff;--b:16px}` or `.promo{color:#f00;padding:17px}`) are all read. Before, only the first one counted, so compact or minified CSS lost most of its tokens.
+- CSS comments no longer shift the line numbers of the tokens after them.
+- Added fixture tests (`tests/test_scanners.py`) that fail on v1.0.1 and pass now.
+
 ## v1.0.1 — 2026-11-29
 
 - Description shortened to 188 characters and written in the third person, so Claude.ai accepts the upload.

@@ -9,7 +9,9 @@ metadata:
 
 # Agent Legible
 
-Test a web interface the way an AI browser agent actually experiences it: run real user tasks through the accessibility tree, capture each step's human screenshot beside the agent's accessibility snapshot, fix broken controls with native-first HTML/ARIA, and re-run the same tasks to prove they pass.
+Test a web interface the way a tree-reading AI browser agent experiences it: run real user tasks through the accessibility tree, capture each step's human screenshot beside the agent's accessibility snapshot, fix broken controls with native-first HTML/ARIA, and re-run the same tasks to prove they pass.
+
+**Scope:** this models agents that read and act through the accessibility tree (Playwright MCP snapshots, CDP `AXTree`). Agents that act only on screenshots by coordinates are out of scope; say so in the report instead of implying a pass covers them.
 
 ## 1. Detect mode and safety boundaries
 

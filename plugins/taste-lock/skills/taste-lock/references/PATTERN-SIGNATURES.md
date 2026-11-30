@@ -14,7 +14,8 @@ Never copy unrequested bans into a project.
 - **Disguised `disguised_patterns`:**
   - `\b(?:radial|conic)-gradient\s*\(` (CSS radial/conic substitute)
   - `\bbg-(?:linear|radial|conic)-` (Tailwind v4 gradient utilities)
-  - `\bblur-(?:2xl|3xl)\b` or `filter:\s*blur\([2-9]\d+px\)` (ambient glow blobs behind sections)
+  - `\bblur-(?:2xl|3xl|\[\d{2,}px\])` or `filter:\s*blur\([2-9]\d+px\)` (ambient glow blobs behind sections, including arbitrary values like `blur-[120px]`)
+  - `\b(?:drop-)?shadow-\[0_0_\d{2,}px` or `box-shadow:\s*0\s+0\s+\d{2,}px` (zero-offset glow halo, for example `shadow-[0_0_40px_rgba(139,92,246,.5)]`)
   - `<(?:linear|radial)Gradient\b` (SVG mesh/wave backdrop)
   - `\bfrom-(?:indigo|purple|violet|fuchsia|pink|blue|cyan)-\d+` paired with `\b(?:via|to)-(?:indigo|purple|violet|fuchsia|pink|blue|cyan)-\d+` (multi-stop gradient classes wrapped across attributes: `scope: "file"`, bounded `.{0,160}`)
 

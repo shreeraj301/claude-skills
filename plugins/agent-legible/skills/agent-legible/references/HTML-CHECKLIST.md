@@ -37,6 +37,7 @@ Flag each match with its element snippet and task step impact:
 - [ ] **Unlabeled or placeholder-only form fields:** `<input>`, `<select>`, or `<textarea>` missing `<label for>` / wrapping `<label>` / `aria-label`.
 - [ ] **Disconnected form errors:** Error text (`text-red-*`, `.error`) not linked to its input via `aria-describedby` and `aria-invalid="true"`.
 - [ ] **Uncontained modal / overlay:** Visual modal/drawer `<div>` lacking `<dialog>` or `role="dialog" aria-modal="true"`.
+- [ ] **Nameless dialog:** `<dialog>` or `role="dialog"` with no `aria-labelledby` or `aria-label`, so the tree shows `dialog ""` and the agent cannot tell which modal opened.
 - [ ] **Disabled submit without explanation:** `<button disabled={!isValid}>` hiding why submission is blocked.
 - [ ] **Silent loading / toast states:** Spinner or status toast missing `aria-busy="true"` or `role="status"` / `role="alert"`.
 - [ ] **Missing `<main>` landmark:** Page lacks a primary `<main>` landmark.

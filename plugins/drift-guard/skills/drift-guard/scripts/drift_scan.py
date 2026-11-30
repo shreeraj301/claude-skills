@@ -124,11 +124,12 @@ HEX_COLOR_RE = re.compile(r"(?<![&\w-])#(?:[0-9a-fA-F]{3,4}|[0-9a-fA-F]{6}|[0-9a
 FUNC_COLOR_RE = re.compile(r"\b(?:rgba?|hsla?|oklch|oklab)\([^)]+\)", re.IGNORECASE)
 
 CSS_PROP_RE = re.compile(
-    r"^\s*(padding(?:-(?:top|right|bottom|left|inline|block))?|"
+    r"(?:^|(?<=[{;]))\s*(padding(?:-(?:top|right|bottom|left|inline|block))?|"
     r"margin(?:-(?:top|right|bottom|left|inline|block))?|"
     r"(?:row-|column-)?gap|font-size|font-family|line-height|letter-spacing|"
     r"border-radius|box-shadow|color|background(?:-color)?|"
-    r"border(?:-(?:top|right|bottom|left))?(?:-color)?)\s*:\s*([^;]+);",
+    r"outline(?:-color)?|fill|stroke|"
+    r"border(?:-(?:top|right|bottom|left))?(?:-color)?)\s*:\s*([^;{}]+?)\s*(;|(?=\}))",
     re.IGNORECASE,
 )
 
@@ -136,7 +137,8 @@ JSX_STYLE_PROP_RE = re.compile(
     r"\b(padding(?:Top|Right|Bottom|Left|Inline|Block)?|"
     r"margin(?:Top|Right|Bottom|Left|Inline|Block)?|"
     r"gap|rowGap|columnGap|fontSize|fontFamily|lineHeight|letterSpacing|"
-    r"borderRadius|boxShadow|color|backgroundColor|borderColor)\s*:\s*"
+    r"borderRadius|boxShadow|color|background|backgroundColor|"
+    r"border(?:Top|Right|Bottom|Left)?(?:Color)?|outline(?:Color)?|fill|stroke|textDecorationColor)\s*:\s*"
     r"(\d+(?:\.\d+)?|['\"][^'\"]+['\"])"
 )
 
@@ -362,7 +364,7 @@ def extract_brace_blocks(text: str, header_re: re.Pattern[str]) -> list[tuple[in
 
 
 def strip_css_comments(text: str) -> str:
-    return re.sub(r"/\*.*?\*/", "", text, flags=re.DOTALL)
+    return re.sub(r"/\*.*?\*/", lambda m: "\n" * m.group(0).count("\n"), text, flags=re.DOTALL)
 
 
 def extract_css_tokens(root: pathlib.Path, files: list[pathlib.Path]) -> tuple[list[dict[str, Any]], set[str], bool]:
@@ -384,10 +386,8 @@ def extract_css_tokens(root: pathlib.Path, files: list[pathlib.Path]) -> tuple[l
         token_files.add(rel)
         for block_line, body in blocks:
             clean_body = strip_css_comments(body)
-            for idx, line in enumerate(clean_body.splitlines()):
-                m = re.match(r"^\s*(--[a-zA-Z0-9_-]+)\s*:\s*([^;]+);", line)
-                if not m:
-                    continue
+            for m in re.finditer(r"(?:^|(?<=[;{]))\s*(--[a-zA-Z0-9_-]+)\s*:\s*([^;{}]+?)\s*(?:;|$)", clean_body, re.MULTILINE):
+                idx = clean_body[: m.start(1)].count("\n")
                 name, raw = m.group(1).strip(), m.group(2).strip()
                 tokens.append(
                     {
@@ -918,7 +918,7 @@ def tw_prefix_category(prefix: str) -> str:
 
 def css_prop_category(prop: str) -> str:
     low = prop.lower()
-    if any(k in low for k in ("color", "background")):
+    if any(k in low for k in ("color", "background", "outline")) or low in ("fill", "stroke"):
         return "color"
     if "radius" in low:
         return "radius"
@@ -1032,8 +1032,10 @@ def scan_lines(
                     )
 
             # 3. CSS / SCSS / CSS-in-JS template properties
-            m_css = CSS_PROP_RE.match(line)
-            if m_css:
+            for m_css in CSS_PROP_RE.finditer(line):
+                # Outside style files, only `prop: value;` counts; `{ color: "#fff" }` objects are JSX styles (step 4).
+                if m_css.group(3) != ";" and not is_style_file:
+                    continue
                 prop, val = m_css.group(1), m_css.group(2).strip()
                 if "var(--" not in val and not val.startswith("$"):
                     cat = css_prop_category(prop)
@@ -1083,16 +1085,19 @@ def scan_lines(
                     if "var(--" in val:
                         continue
                     cat = css_prop_category(prop)
-                    if cat == "color":
-                        if parse_color_rgb(val):
+                    if cat in ("color", "border", "shadow"):
+                        # Whole value is a colour ("#fff", "red"), or a shorthand that contains one
+                        # ("1px solid #ccc", "0 2px 8px rgba(0,0,0,.2)", "url(a.png) #f6f2ea").
+                        colors = [val] if parse_color_rgb(val) else HEX_COLOR_RE.findall(val) + FUNC_COLOR_RE.findall(val)
+                        for c_raw in colors:
                             token_findings.append(
                                 {
                                     "file": rel,
                                     "line": line_no,
                                     "kind": "inline-style-color",
                                     "category": "color",
-                                    "raw": f"{prop}: {val}",
-                                    "nearestToken": nearest_color_match(val, tokens),
+                                    "raw": f"{prop}: {c_raw}",
+                                    "nearestToken": nearest_color_match(c_raw, tokens),
                                 }
                             )
                     elif cat in ("spacing", "typography", "radius"):

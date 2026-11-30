@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- `static_audit.py` flags dialogs with no accessible name (`NAMELESS_DIALOG`). The tree showed `dialog ""` before, but nothing reported it.
+- SKILL.md and README now say which agents this models: agents that read and act through the accessibility tree. Screenshot-only agents are out of scope, and the README says so.
+- Added fixture tests (`tests/test_scanners.py`) with a broken page and its repaired version, which must audit clean.
+
 ## v1.0.1 — 2026-11-29
 
 - Description shortened to 197 characters and written in the third person, so Claude.ai accepts the upload.

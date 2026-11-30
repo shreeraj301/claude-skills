@@ -44,7 +44,7 @@ Last updated: <YYYY-MM-DD>
   <section className="bg-gradient-to-r from-indigo-500 to-purple-600">
   ```
 - **Use instead:** -> `TL-L01` flat `#fbf8ef` or `#f6f2ea` surface; separate sections with `border-t border-[#cfc7b7]` or spacing.
-- **Disguised forms to watch:** `radial-gradient`, `conic-gradient`, `bg-clip-text text-transparent`, blurred gradient `div` orbs (`blur-2xl`/`blur-3xl`), SVG `<linearGradient>` backdrops.
+- **Disguised forms to watch:** `radial-gradient`, `conic-gradient`, `bg-clip-text text-transparent`, blurred gradient `div` orbs (`blur-2xl`, `blur-3xl`, `blur-[120px]`), zero-offset glow halos (`shadow-[0_0_40px_...]`), SVG `<linearGradient>` backdrops.
 - **Why:** Looks like every generic AI launch page; killed after hero review.
 
 ## Exceptions
@@ -105,9 +105,10 @@ Last updated: <YYYY-MM-DD>
       "disguised_patterns": [
         { "pattern": "\\b(?:radial|conic)-gradient\\s*\\(", "ignore_case": true, "note": "radial/conic CSS gradient" },
         { "pattern": "\\bbg-(?:linear|radial|conic)-", "note": "Tailwind v4 gradient utility" },
-        { "pattern": "bg-clip-text.*text-transparent|text-transparent.*bg-clip-text", "scope": "file", "note": "gradient text effect" },
+        { "pattern": "bg-clip-text.{0,120}text-transparent|text-transparent.{0,120}bg-clip-text", "scope": "file", "note": "gradient text effect" },
         { "pattern": "<(?:linear|radial)Gradient\\b", "note": "SVG gradient backdrop" },
-        { "pattern": "\\bblur-(?:2xl|3xl)\\b", "note": "blurred ambient glow orb" }
+        { "pattern": "\\bblur-(?:2xl|3xl|\\[\\d{2,}px\\])", "note": "blurred ambient glow orb, including blur-[120px]" },
+        { "pattern": "\\b(?:drop-)?shadow-\\[0_0_\\d{2,}px|box-shadow:\\s*0\\s+0\\s+\\d{2,}px", "ignore_case": true, "note": "zero-offset glow halo" }
       ],
       "allow_paths": [],
       "allow_line_patterns": [],

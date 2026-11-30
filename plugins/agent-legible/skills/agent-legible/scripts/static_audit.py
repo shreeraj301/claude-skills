@@ -9,6 +9,7 @@ marked as static approximation, and flags common agent-blindness traps:
   - UNLABELED_INPUT (inputs relying on placeholder or lacking <label>/aria-label)
   - FAKE_NAVIGATION (<a> without href or non-link nav handlers)
   - UNCONTAINED_DIALOG (custom modal wrappers lacking dialog/aria-modal)
+  - NAMELESS_DIALOG (dialog with no aria-labelledby or aria-label)
   - MISSING_LIVE_REGION (error/status/toast boxes without role=alert|status)
   - DISCONNECTED_FIELD_ERROR (error text not linked via aria-describedby)
   - DISABLED_WITHOUT_REASON (disabled button with no linked explanation)
@@ -604,6 +605,21 @@ def analyze(raw_markup: str) -> dict[str, Any]:
                 "element": format_snippet(node),
                 "summary": "Modal/drawer container uses plain <div> without dialog semantics.",
                 "fix": "Convert to native <dialog> or add role=\"dialog\" aria-modal=\"true\" aria-labelledby.",
+            })
+
+        # 6b. Dialog with no accessible name: the agent sees `dialog ""` and cannot tell
+        # which modal opened (cart, confirm delete, sign in), so it cannot plan the next step.
+        if (node.tag == "dialog" or node.attr("role") in {"dialog", "alertdialog"}) and not accessible_name(
+            node, id_map, labels
+        ):
+            findings.append({
+                "id": f"F{len(findings) + 1:02d}",
+                "line": node.line,
+                "severity": "MEDIUM",
+                "category": "NAMELESS_DIALOG",
+                "element": format_snippet(node),
+                "summary": "Dialog has no accessible name, so the agent cannot tell which modal opened.",
+                "fix": "Point aria-labelledby at the dialog's visible heading, or add a short aria-label.",
             })
 
         # 7. Silent error/toast regions
