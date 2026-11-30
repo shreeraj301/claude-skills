@@ -1,15 +1,15 @@
 # State catalog
 
-Use this catalog in Step 3 to turn one happy-path screen into a full state set grounded in what the mockup actually contains: up to 15 core states (`S01`–`S15`, with swaps for any that do not apply) plus the conditional addenda `S16` and `S17` when the screen has the controls they cover.
+Use this catalog in Step 3 to turn one happy-path screen into every state it will really meet, grounded in what the mockup contains.
 
-## Applicability and substitution rule
+## The rule
 
-Keep every canonical state (`S01`–`S15`) that matches an element or user path on the screen. When a canonical slot truly does not apply (for example, `S11 Missing Media` on a text-only settings modal, or `S05 Empty: No Results` on a single-record detail screen with no search or filter):
+Include every state that applies to this screen, and nothing else. There is no target count.
 
-1. Mark that canonical ID `N/A` in one line under the Screen Inventory with the reason.
-2. Pull a replacement from the **Screen-Specific Swap Pool** at the end of this file so the core set still holds up to 15 genuine states this screen will face in production. If no pool entry fits, leave the slot `N/A` rather than inventing one.
-
-Then add the conditional addenda: `S16` (Form & Input States) whenever inputs, editors, filters, or toggles exist, and `S17` (Interactive Micro-States) as a condensed matrix whenever there are clickable controls. They are summaries, not extra full state cards, so the sheet is 15 core + 0–2 addenda.
+- **Core states `S01` to `S15`:** keep each one that matches an element or user path on the screen. Mark the rest `N/A` in one line under the Screen Inventory with the reason (for example, `S11 Missing Media` on a text-only settings modal).
+- **Extra states `P01` to `P07`:** add each one that applies. These are common but screen-specific, so they are not in the core set.
+- **Addenda `S16` and `S17`:** add `S16` when the screen has inputs, editors, filters or toggles, and `S17` when it has clickable controls. They are compact summaries, not full state cards.
+- **Environment variants `V1` to `V3`:** `V2` always; `V1` and `V3` when the product supports them, tagged `[Assumption]` if you can't tell.
 
 ---
 
@@ -39,7 +39,7 @@ Then add the conditional addenda: `S16` (Form & Input States) whenever inputs, e
 ### `S04` · Empty (First Use)
 - **Trigger:** Authenticated user with permission opens a collection, feed, or workspace that has zero created records yet.
 - **Chrome invariant:** Header, navigation, and page framing stay visible; hide search/sort/bulk-action bars that make no sense with zero items (or disable with clear styling).
-- **Layout behavior:** Centered or top-aligned empty state inside the main content area explaining what this view holds and offering one clear primary creation CTA matching the mockup's top action. Never park permanent docs inside an empty state—it disappears on first item creation.
+- **Layout behavior:** Centered or top-aligned empty state inside the main content area explaining what this view holds and offering one clear primary creation CTA matching the mockup's top action. Never park permanent docs inside an empty state: it disappears on first item creation.
 - **Recovery / Next action:** Single verb-first CTA (`Create project`, `Add first member`, `Import CSV`).
 - **Dev / A11y note:** Distinguish `items.length === 0 && !hasActiveFilters` from filtered empty (`S05`) and load error (`S06`).
 
@@ -151,13 +151,34 @@ Summarize for every clickable/tappable element on the screen:
 
 ---
 
-## Screen-specific swap pool *(use when a canonical state is N/A)*
+## Extra states `P01` to `P07` *(add each one that applies)*
 
-Use this pool whenever any canonical state (`S01`–`S15`) is `N/A` for the screen. Pick the closest match; if none fits, leave the slot `N/A`:
-- **Zero-value metric / empty chart:** Valid zero vs uncollected baseline (`$0.00` vs `No data yet for this period`).
-- **Stale / concurrent edit conflict (`409`):** Another teammate updated the record while you viewed or edited it (`Reload latest` vs `Overwrite`).
-- **Session expired / re-auth prompt (`401`):** Preserve unsaved state or return-to-URL after sign-in.
-- **Export / file upload limits:** Unsupported file type, file too large, or background export ready to download.
-- **Truncated/overflowing tags or multi-select chips:** 8+ tags on one card (`+5 more` popover instead of wrapping card into 4 rows).
-- **Unverified / pending status:** Invited user not yet accepted (`Invite pending · Resend`), unverified email banner.
-- **Time-zone / date boundary edge:** Today / relative timestamps (`Just now`, `Yesterday`) vs older formatted dates (`29 Nov 2026`).
+- **`P01` Zero-value metric / empty chart:** Valid zero vs uncollected baseline (`$0.00` vs `No data yet for this period`).
+- **`P02` Stale / concurrent edit conflict (`409`):** Another teammate updated the record while you viewed or edited it (`Reload latest` vs `Overwrite`).
+- **`P03` Session expired / re-auth prompt (`401`):** Preserve unsaved state or return-to-URL after sign-in.
+- **`P04` Export / file upload limits:** Unsupported file type, file too large, or background export ready to download.
+- **`P05` Truncated/overflowing tags or multi-select chips:** 8+ tags on one card (`+5 more` popover instead of wrapping card into 4 rows).
+- **`P06` Unverified / pending status:** Invited user not yet accepted (`Invite pending · Resend`), unverified email banner.
+- **`P07` Time-zone / date boundary edge:** Today / relative timestamps (`Just now`, `Yesterday`) vs older formatted dates (`29 Nov 2026`).
+
+---
+
+## Environment variants `V1` to `V3`
+
+These are not new states. Each one re-checks the happy path (`S01`) and the riskiest one or two states under a different environment. Write each as a short block: what changes, what breaks first, the fix.
+
+### `V1` · Dark mode *(when the product has a dark theme)*
+- **Check:** every surface, border and text colour has a dark-theme token; no hard-coded white cards or black text left behind.
+- **Breaks first:** shadows that vanish on dark surfaces (use a lighter surface step or a border instead), brand colours that drop below 4.5:1 on dark backgrounds, images and logos with white boxes around them.
+- **Dev / A11y note:** re-check contrast for text (4.5:1) and for focus rings and control borders (3:1) in both themes. Respect `prefers-color-scheme` unless the user picked a theme.
+
+### `V2` · Narrow width and zoom *(always)*
+- **Check:** the screen at 320 CSS px wide, which is also what 1280 px looks like at 400% zoom (WCAG 2.2, 1.4.10 Reflow), and with text spacing increased (1.4.12).
+- **Breaks first:** multi-column rows that don't stack, fixed-width buttons and modals, sticky headers and footers that cover most of the viewport, tables with no scroll container.
+- **Layout behaviour:** content reflows into one column with no sideways page scroll; only content that needs two dimensions (data tables, maps, code) may scroll inside its own container.
+- **Dev / A11y note:** sticky bars must not hide the focused element (2.4.11 Focus Not Obscured).
+
+### `V3` · Right-to-left *(when the product supports RTL locales)*
+- **Check:** the screen with `dir="rtl"` (Arabic, Hebrew, Persian, Urdu).
+- **Breaks first:** left/right margins and padding that should be logical (`margin-inline-start`), directional icons (back arrows, chevrons, progress) that must mirror, and icons that must not mirror (play, clocks, logos, checkmarks).
+- **Dev / A11y note:** numbers, emails and code stay left-to-right inside RTL text; wrap them in `<bdi>` or set `dir="ltr"` on the span.

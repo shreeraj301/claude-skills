@@ -508,10 +508,12 @@ def scan_file(
     clean_lines = clean_text.splitlines()
     registered_exceptions = rules.get("exceptions", {})
 
-    seen_hits: set[tuple[str, str, int]] = set()
+    # One finding per distinct match, so a line holding two killed forms
+    # (say `linear-gradient(` and `bg-clip-text`) reports both in one run.
+    seen_hits: set[tuple[str, str, int, str]] = set()
 
     def add_finding(item: Finding) -> None:
-        key = (item.rule_id, item.file, item.line)
+        key = (item.rule_id, item.file, item.line, item.match.lower())
         if key not in seen_hits:
             seen_hits.add(key)
             findings.append(item)

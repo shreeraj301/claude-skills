@@ -66,14 +66,37 @@ def validate_skill_dir(skill_dir: pathlib.Path) -> None:
         raise ValueError(f"{skill_dir / 'NOTICE'}: missing required credit line")
 
 
+# Text files get LF line endings in the zip, whatever the checkout used (Windows autocrlf).
+TEXT_SUFFIXES = {
+    ".md", ".txt", ".json", ".yml", ".yaml", ".py", ".sh",
+    ".js", ".mjs", ".cjs", ".ts", ".html", ".css", ".svg",
+}
+
+
+def zip_contents(raw: bytes) -> list[tuple]:
+    """What a zip holds, independent of how zlib compressed it.
+
+    Compressed bytes differ between zlib builds (Windows vs Linux, Python
+    versions), so --check compares names, metadata and file data instead.
+    """
+    with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
+        return [
+            (i.filename, i.date_time, i.external_attr, i.compress_type, zf.read(i.filename))
+            for i in zf.infolist()
+        ]
+
+
 def build_zip_bytes(skill_dir: pathlib.Path) -> bytes:
     skill_name = skill_dir.name
     buf = io.BytesIO()
 
     with zipfile.ZipFile(buf, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        # Sort by the POSIX path string: Windows sorts Path objects case-insensitively,
+        # which would put SKILL.md after scripts/ and change the zip between machines.
         dirs = [skill_dir] + sorted(
-            p for p in skill_dir.rglob("*")
-            if p.is_dir() and not any(part in IGNORED_NAMES for part in p.parts)
+            (p for p in skill_dir.rglob("*")
+             if p.is_dir() and not any(part in IGNORED_NAMES for part in p.parts)),
+            key=lambda p: p.relative_to(skill_dir).as_posix(),
         )
         for d in dirs:
             rel = skill_name if d == skill_dir else f"{skill_name}/{d.relative_to(skill_dir).as_posix()}"
@@ -84,13 +107,14 @@ def build_zip_bytes(skill_dir: pathlib.Path) -> bytes:
             zf.writestr(zi, b"")
 
         files = sorted(
-            p for p in skill_dir.rglob("*")
-            if p.is_file() and not any(part in IGNORED_NAMES for part in p.parts)
+            (p for p in skill_dir.rglob("*")
+             if p.is_file() and not any(part in IGNORED_NAMES for part in p.parts)),
+            key=lambda p: p.relative_to(skill_dir).as_posix(),
         )
         for f in files:
             rel = f"{skill_name}/{f.relative_to(skill_dir).as_posix()}"
             data = f.read_bytes()
-            if f.suffix.lower() in {".md", ".txt", ".json", ".yml", ".yaml", ".py", ".sh"} or f.name in {"LICENSE", "NOTICE"}:
+            if f.suffix.lower() in TEXT_SUFFIXES or f.name in {"LICENSE", "NOTICE"}:
                 data = data.decode("utf-8-sig").replace("\r\n", "\n").replace("\r", "\n").encode("utf-8")
             zi = zipfile.ZipInfo(rel, date_time=FIXED_TIME)
             zi.create_system = 3
@@ -119,7 +143,8 @@ def verify_zip_bytes(raw: bytes, skill_name: str) -> None:
                 for link in re.findall(r"\[[^\]]+\]\(([^)]+)\)", txt):
                     if link.startswith(("http://", "https://", "mailto:", "#")):
                         continue
-                    target = posixpath.normpath(posixpath.join(base, link))
+                    path_part = link.split("#", 1)[0]  # links to a heading point at the file
+                    target = posixpath.normpath(posixpath.join(base, path_part))
                     if target not in names:
                         raise ValueError(f"{skill_name}.zip broken link in {name}: {link} -> {target}")
 
@@ -149,7 +174,7 @@ def main() -> int:
             if not out_path.is_file():
                 print(f"Missing {out_path}; run python scripts/build-zips.py", file=sys.stderr)
                 return 1
-            if out_path.read_bytes() != zip_bytes:
+            if zip_contents(out_path.read_bytes()) != zip_contents(zip_bytes):
                 print(f"Stale {out_path}; run python scripts/build-zips.py", file=sys.stderr)
                 return 1
             print(f"OK {out_path.relative_to(repo_root)} ({len(zip_bytes)} bytes)")

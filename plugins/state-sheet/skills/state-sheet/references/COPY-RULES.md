@@ -25,7 +25,7 @@ Read the screenshot or Figma frame carefully before writing a word:
 - **Empty (First Use):** `[No <objects> yet]` + `[1-sentence explanation of what appears here]` + `[Verb + object CTA]`.
 - **Empty (No Results):** `[No <objects> matching "<query>"]` (or active filters) + `[Check spelling or widen your filters]` + `[Clear filters]`.
 - **Load Error:** `[Couldn't load <object>]` + `[Brief plain reason if helpful]` + `[Try again]`.
-- **Action Error:** `[Couldn't <action> — your edits are still here]` + `[Specific next step or Retry]`.
+- **Action Error:** `[Couldn't <action>. Your edits are still here.]` + `[Specific next step or Retry]`.
 - **Offline:** `[You're offline]` + `[Showing saved data from <time> / Reconnect to <action>]` + `[Retry]`.
 - **No Permission:** `[You need <role> access to <action>]` + `[Who can grant it or how to unlock]` + `[Request access / Back to <parent>]`.
 - **Success (Reversible):** `[<Object> <past-tense verb>]` + `[Undo]`.

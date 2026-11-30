@@ -1,6 +1,6 @@
 # agent-legible
 
-Tests whether an AI browser agent can actually use your website. It runs real user tasks (sign up, filter, add to cart, check out) through the page's accessibility tree, the same view browser agents rely on, and shows each step as a pair: the screenshot a person sees next to the tree the agent reads. Then it fixes the controls that stopped the agent and runs the same tasks again to prove they pass.
+Tests whether an AI browser agent can actually use your website. It runs real user tasks (sign up, filter, add to cart, check out) through the page's accessibility tree, the view that many browser agents act on, and shows each step as a pair: the screenshot a person sees next to the tree the agent reads. Then it fixes the controls that stopped the agent and runs the same tasks again to prove they pass.
 
 ## What it does
 
@@ -25,7 +25,11 @@ It has three modes:
 
 ## Why I made it
 
-More people now send an agent to use a website for them. Agents don't look at the page the way we do; they read the accessibility tree. A button with only an icon, a dropdown made of `<div>`s or an action that appears only on hover can look fine on screen and be invisible to an agent. Accessibility audits list rule violations, but they don't show a task failing and then passing. I wanted the proof: here's what you see, here's what the agent sees, here's where it got stuck, here's the fix, and here it is passing.
+More people now send an agent to use a website for them. Many of those agents don't look at the page the way we do: they read and act through the accessibility tree (Playwright MCP's page snapshot is one example). A button with only an icon, a dropdown made of `<div>`s or an action that appears only on hover can look fine on screen and be invisible to an agent. Accessibility audits list rule violations, but they don't show a task failing and then passing. I wanted the proof: here's what you see, here's what the agent sees, here's where it got stuck, here's the fix, and here it is passing.
+
+## What it doesn't test
+
+Agents that work only from screenshots, clicking by coordinates, see pixels rather than the tree. This skill doesn't model them. A page that passes here still helps them, because a labelled `<button>` is also clearer on screen, but a pass is not proof that a screenshot-only agent will succeed.
 
 ## What it solves
 

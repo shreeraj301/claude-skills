@@ -1,0 +1,50 @@
+{
+  "version": "1.0.0",
+  "scan": {
+    "include": ["*.tsx", "*.jsx", "*.ts", "*.js", "*.css", "*.scss", "*.html", "*.vue", "*.svelte", "*.astro"],
+    "exclude": ["node_modules/**", ".git/**", ".next/**", "dist/**", "build/**", ".taste-lock/**"]
+  },
+  "exceptions": {
+    "TL-E01": {
+      "paths": ["src/components/CodeBlock.tsx"],
+      "rule_ids": ["TL-DRIFT-COLOR"],
+      "reason": "Syntax highlighting colors inside code blocks"
+    }
+  },
+  "token_lock": {
+    "enabled": false,
+    "allowed_colors": ["#fbf8ef", "#f6f2ea", "#cfc7b7", "#231e16", "#b85c38"],
+    "allowed_fonts": ["Fraunces", "Plus Jakarta Sans"],
+    "allow_paths": ["src/components/CodeBlock.tsx"],
+    "forbidden_properties": [
+      {
+        "id": "TL-PROP-SHADOW",
+        "property": "box-shadow",
+        "allow_values": ["none", "initial", "unset"],
+        "replacement": "Use 1px solid #cfc7b7 hairline border (TL-L01)."
+      }
+    ]
+  },
+  "killed_rules": [
+    {
+      "id": "TL-K01",
+      "summary": "Purple/indigo gradient backdrops and glow orbs",
+      "replacement": "Use flat #fbf8ef / #f6f2ea surface and hairline dividers (TL-L01).",
+      "patterns": [
+        { "pattern": "\\bbg-gradient-to-(?:r|l|t|b|tr|tl|br|bl)\\b", "note": "Tailwind gradient direction" },
+        { "pattern": "linear-gradient\\s*\\(", "ignore_case": true, "note": "CSS linear-gradient" }
+      ],
+      "disguised_patterns": [
+        { "pattern": "\\b(?:radial|conic)-gradient\\s*\\(", "ignore_case": true, "note": "radial/conic CSS gradient" },
+        { "pattern": "\\bbg-(?:linear|radial|conic)-", "note": "Tailwind v4 gradient utility" },
+        { "pattern": "bg-clip-text.{0,120}text-transparent|text-transparent.{0,120}bg-clip-text", "scope": "file", "note": "gradient text effect" },
+        { "pattern": "<(?:linear|radial)Gradient\\b", "note": "SVG gradient backdrop" },
+        { "pattern": "\\bblur-(?:2xl|3xl|\\[\\d{2,}px\\])", "note": "blurred ambient glow orb, including blur-[120px]" },
+        { "pattern": "\\b(?:drop-)?shadow-\\[0_0_\\d{2,}px|box-shadow:\\s*0\\s+0\\s+\\d{2,}px", "ignore_case": true, "note": "zero-offset glow halo" }
+      ],
+      "allow_paths": [],
+      "allow_line_patterns": [],
+      "exception_ids": []
+    }
+  ]
+}

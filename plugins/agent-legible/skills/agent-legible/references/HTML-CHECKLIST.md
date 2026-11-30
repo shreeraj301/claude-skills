@@ -1,6 +1,6 @@
 # Static HTML Checklist (Claude.ai & No-Browser Fallback)
 
-Use this checklist when no live browser can open the target URL (for example on Claude.ai chat). Label every reconstructed tree clearly as **`[Simulated A11y Tree — static parse without runtime CSS/JS]`**.
+Use this checklist when no live browser can open the target URL (for example on Claude.ai chat). Label every reconstructed tree clearly as **`[Simulated A11y Tree: static parse without runtime CSS/JS]`**.
 
 If Python execution is available in the environment, run [`../scripts/static_audit.py`](../scripts/static_audit.py) first for deterministic parsing. Otherwise apply the rules below directly to the pasted HTML, JSX, TSX, Vue, or Svelte code.
 
@@ -24,7 +24,7 @@ Walk the markup top-to-bottom and map only what exposes semantics:
    2. `aria-label`
    3. Associated `<label for="...">` or wrapping `<label>` text (for form controls)
    4. Visible inner text (excluding `aria-hidden="true"` icons) + child `<img alt="...">`
-   5. **Never count `placeholder` as a valid form label** — mark `<input placeholder="Email">` with no `<label>` / `aria-label` as `textbox "" [placeholder-only]`.
+   5. **Never count `placeholder` as a valid form label.** Mark `<input placeholder="Email">` with no `<label>` / `aria-label` as `textbox "" [placeholder-only]`.
 
 ## 2. Check Every Item Against the Agent-Legibility List
 
@@ -37,6 +37,7 @@ Flag each match with its element snippet and task step impact:
 - [ ] **Unlabeled or placeholder-only form fields:** `<input>`, `<select>`, or `<textarea>` missing `<label for>` / wrapping `<label>` / `aria-label`.
 - [ ] **Disconnected form errors:** Error text (`text-red-*`, `.error`) not linked to its input via `aria-describedby` and `aria-invalid="true"`.
 - [ ] **Uncontained modal / overlay:** Visual modal/drawer `<div>` lacking `<dialog>` or `role="dialog" aria-modal="true"`.
+- [ ] **Nameless dialog:** `<dialog>` or `role="dialog"` with no `aria-labelledby` or `aria-label`, so the tree shows `dialog ""` and the agent cannot tell which modal opened.
 - [ ] **Disabled submit without explanation:** `<button disabled={!isValid}>` hiding why submission is blocked.
 - [ ] **Silent loading / toast states:** Spinner or status toast missing `aria-busy="true"` or `role="status"` / `role="alert"`.
 - [ ] **Missing `<main>` landmark:** Page lacks a primary `<main>` landmark.
@@ -50,9 +51,9 @@ Present findings in two columns for each task step before and after your rewrite
 
 | Step | Visual Intent (What Designer Built) | Simulated A11y Tree (What Agent Reads) | Verdict |
 |---|---|---|---|
-| 1 | Trash icon to remove extra item | `button ""` | STUCK — anonymous icon button |
-| 2 | Size dropdown ("Select size") | `generic "Size" -> generic "M"` | STUCK — div dropdown, not selectable |
-| 3 | Email field with `"you@company.com"` hint | `textbox "" [placeholder="you@company.com"]` | STUCK — placeholder-only input |
+| 1 | Trash icon to remove extra item | `button ""` | STUCK: anonymous icon button |
+| 2 | Size dropdown ("Select size") | `generic "Size" -> generic "M"` | STUCK: div dropdown, not selectable |
+| 3 | Email field with `"you@company.com"` hint | `textbox "" [placeholder="you@company.com"]` | STUCK: placeholder-only input |
 ```
 
 Then provide the corrected semantic HTML/JSX and re-show the updated `[Simulated A11y Tree]` proving every step resolves cleanly.

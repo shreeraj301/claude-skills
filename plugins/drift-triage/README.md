@@ -1,6 +1,8 @@
-# drift-guard
+# drift-triage
 
 Reviews a pull request, a git diff or a new screen against the design system the codebase already has: its tokens, its shared components and the screens that already do the same job. For every difference it answers one question for the design lead: **is this a new pattern, or misuse of one we already have?** No Figma file or mockup needed.
+
+> **Renamed from `drift-guard`.** If you installed `drift-guard`, remove it and install `drift-triage` (steps below). Your `drift-guard-ignore` comments and `.driftguard.json` still work.
 
 ## What it does
 
@@ -11,6 +13,15 @@ Reviews a pull request, a git diff or a new screen against the design system the
   - **Pattern non-reuse:** headers, form fields, empty and error states that differ from peer screens.
 - **Sorts every finding** into Drop-in Fix, Extend Existing, Pattern Non-Reuse or New Pattern Candidate, and gives a verdict (Clean, Minor Drift, Needs Design Review or High Drift) using fixed rules, so the same diff gets the same verdict.
 - **Reports, doesn't rewrite.** It's read-only unless you ask it to apply fixes, and every token, component or peer screen it cites is one it actually read.
+
+## taste-lock or drift-triage?
+
+They answer different questions and work well together.
+
+- **drift-triage** checks new UI against **what the code already does**: existing tokens, components and screens. It needs no setup and is read-only.
+- **taste-lock** checks new UI against **what you decided**: choices you approved or rejected, kept in a journal. It needs `.taste-lock/` and grows as you make calls.
+
+Code can be consistent and still be something you rejected, and a new pattern can be off-system and still be something you want. Use drift-triage to review a PR, and taste-lock to keep your calls from being undone.
 
 ## Who it's for
 
@@ -33,44 +44,44 @@ AI-generated UI usually looks fine on its own. The problem shows up across the p
 Inside a git repo, ask for a review of your branch or PR:
 
 ```text
-Run drift-guard on this branch against main.
+Run drift-triage on this branch against main.
 ```
 
 Or point it at files or a pasted snippet:
 
 ```text
-Use drift-guard to check src/app/billing/page.tsx.
+Use drift-triage to check src/app/billing/page.tsx.
 ```
 
 The bundled scanner needs Python 3.9+ and nothing else. Without a shell, the skill follows the same steps by reading the files directly.
 
 ## Install
 
-**Direct download (no CLI):** [Download `drift-guard.zip`](https://github.com/shreeraj301/claude-skills/raw/main/dist/drift-guard.zip)
+**Direct download (no CLI):** [Download `drift-triage.zip`](https://github.com/shreeraj301/claude-skills/raw/main/dist/drift-triage.zip)
 
 1. **Claude Code** (plugin marketplace):
    ```text
    /plugin marketplace add shreeraj301/claude-skills
-   /plugin install drift-guard@claude-skills
+   /plugin install drift-triage@claude-skills
    ```
-2. **Claude.ai / Claude Desktop:** Download [`drift-guard.zip`](https://github.com/shreeraj301/claude-skills/raw/main/dist/drift-guard.zip) and upload it under **Settings → Capabilities → Skills**.
-3. **OpenAI Codex:** Copy `skills/drift-guard/` into `~/.agents/skills/drift-guard/` (user-wide) or `.agents/skills/drift-guard/` (project).
-4. **Cursor:** Copy `skills/drift-guard/` into `~/.cursor/skills/drift-guard/` (user-wide) or `.cursor/skills/drift-guard/` (project).
+2. **Claude.ai / Claude Desktop:** Download [`drift-triage.zip`](https://github.com/shreeraj301/claude-skills/raw/main/dist/drift-triage.zip) and upload it under **Settings → Capabilities → Skills**.
+3. **OpenAI Codex:** Copy `skills/drift-triage/` into `~/.agents/skills/drift-triage/` (user-wide) or `.agents/skills/drift-triage/` (project).
+4. **Cursor:** Copy `skills/drift-triage/` into `~/.cursor/skills/drift-triage/` (user-wide) or `.cursor/skills/drift-triage/` (project).
 5. **Other agents that read `SKILL.md`:**
-   - **Gemini CLI:** Copy `skills/drift-guard/` into `~/.gemini/skills/drift-guard/` (or run `gemini skills install https://github.com/shreeraj301/claude-skills.git`).
-   - **OpenCode:** Copy `skills/drift-guard/` into `~/.config/opencode/skills/drift-guard/` (global) or `.opencode/skills/drift-guard/` (project).
-   - **GitHub Copilot:** Copy `skills/drift-guard/` into `~/.copilot/skills/drift-guard/` (personal) or `.github/skills/drift-guard/` (project).
+   - **Gemini CLI:** Copy `skills/drift-triage/` into `~/.gemini/skills/drift-triage/` (or run `gemini skills install https://github.com/shreeraj301/claude-skills.git`).
+   - **OpenCode:** Copy `skills/drift-triage/` into `~/.config/opencode/skills/drift-triage/` (global) or `.opencode/skills/drift-triage/` (project).
+   - **GitHub Copilot:** Copy `skills/drift-triage/` into `~/.copilot/skills/drift-triage/` (personal) or `.github/skills/drift-triage/` (project).
 6. **Universal installer:**
    ```bash
-   npx skills add shreeraj301/claude-skills --skill drift-guard
+   npx skills add shreeraj301/claude-skills --skill drift-triage
    ```
 
 ## Files
 
-- [`skills/drift-guard/SKILL.md`](skills/drift-guard/SKILL.md): the workflow
-- [`skills/drift-guard/scripts/drift_scan.py`](skills/drift-guard/scripts/drift_scan.py): zero-dependency inventory and diff scanner (with `tailwind-default-palette.json`)
-- [`skills/drift-guard/references/`](skills/drift-guard/references): stack detection, classification rubric, report template
-- [`skills/drift-guard/CHANGELOG.md`](skills/drift-guard/CHANGELOG.md): version history
+- [`skills/drift-triage/SKILL.md`](skills/drift-triage/SKILL.md): the workflow
+- [`skills/drift-triage/scripts/drift_scan.py`](skills/drift-triage/scripts/drift_scan.py): zero-dependency inventory and diff scanner (with `tailwind-default-palette.json`)
+- [`skills/drift-triage/references/`](skills/drift-triage/references): stack detection, classification rubric, report template
+- [`skills/drift-triage/CHANGELOG.md`](skills/drift-triage/CHANGELOG.md): version history
 
 ## License
 

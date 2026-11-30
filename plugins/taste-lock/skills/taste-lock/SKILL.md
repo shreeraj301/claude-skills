@@ -9,13 +9,13 @@ metadata:
 
 # Taste Lock
 
-Maintain a project-scoped **journal** of approved (`LOCKED`) and rejected (`KILLED`) UI decisions, load it before generating any interface code, and stop rejected patterns—direct or disguised—from returning across sessions.
+Maintain a project-scoped **journal** of approved (`LOCKED`) and rejected (`KILLED`) UI decisions, load it before generating any interface code, and stop rejected patterns, direct or disguised, from returning across sessions.
 
 Never invent aesthetic bans on your own. Only lock or kill patterns grounded in the project's existing design system or the user's explicit approvals and rejections.
 
 ## 1. Choose the active mode
 
-Inspect the workspace for `.taste-lock/journal.md` and `.taste-lock/rules.json`, then run the mode that fits the request (multiple modes can run in one turn—for example, `Pre-Build Load` -> generate UI -> `Post-Gen Check`):
+Inspect the workspace for `.taste-lock/journal.md` and `.taste-lock/rules.json`, then run the mode that fits the request (multiple modes can run in one turn, for example `Pre-Build Load` -> generate UI -> `Post-Gen Check`):
 
 - **No `.taste-lock/` and the user has not asked for Taste Lock:** do nothing. Never create `.taste-lock/` files just because a task touches UI.
 - **Init:** The user asks to set up Taste Lock, or asks you to remember a design decision in a project that has UI code but no `.taste-lock/`. Ask once before creating the folder.
@@ -26,7 +26,7 @@ Inspect the workspace for `.taste-lock/journal.md` and `.taste-lock/rules.json`,
 
 `<skill>` below is the directory holding this `SKILL.md`. Scripts need Python 3.9+ and no other packages.
 
-## 2. Init — bootstrap project memory
+## 2. Init: bootstrap project memory
 
 1. Confirm the project has UI code (components, pages, stylesheets) and the user has opted in. Read [`references/JOURNAL-SCHEMA.md`](references/JOURNAL-SCHEMA.md).
 2. Inspect existing design tokens, CSS/Tailwind config, and core UI components in the project to draft an initial `.taste-lock/journal.md` and `.taste-lock/rules.json` (seeding any clear existing palette, fonts, and surface choices as `LOCKED` entries, or leaving sections ready if starting greenfield).
@@ -38,7 +38,7 @@ Inspect the workspace for `.taste-lock/journal.md` and `.taste-lock/rules.json`,
 
 *Done when:* `.taste-lock/journal.md` and `.taste-lock/rules.json` exist and `--validate` exits `0`.
 
-## 3. Capture — record approved and rejected decisions
+## 3. Capture: record approved and rejected decisions
 
 1. Read [`references/JOURNAL-SCHEMA.md`](references/JOURNAL-SCHEMA.md) and inspect the target component, stylesheet, or `git diff` so the entry captures concrete code or tokens rather than vague adjectives.
 2. Classify each decision:
@@ -51,7 +51,7 @@ Inspect the workspace for `.taste-lock/journal.md` and `.taste-lock/rules.json`,
 
 *Done when:* Every captured decision has a unique ID, concrete anchor, positive target, matching `rules.json` signature (when static), and passing validation.
 
-## 4. Pre-Build Load — load locked baseline and catch prompt conflicts
+## 4. Pre-Build Load: load locked baseline and catch prompt conflicts
 
 Run this step **before** proposing layouts or writing UI code whenever `.taste-lock/journal.md` exists:
 
@@ -65,16 +65,16 @@ Run this step **before** proposing layouts or writing UI code whenever `.taste-l
 
 *Done when:* The locked baseline is in context and any prompt-vs-journal conflict is resolved or explicitly approved by the user.
 
-## 5. Post-Gen Check — two-stage regression gate
+## 5. Post-Gen Check: two-stage regression gate
 
 Run this step **after every UI generation or edit** before presenting work as complete:
 
-1. **Stage 1 — Deterministic scan:**
+1. **Stage 1: Deterministic scan:**
    ```bash
    python "<skill>/scripts/check_taste.py" --project . --diff --since main
    ```
    `--diff` alone only sees uncommitted and untracked files. Add `--since <base>` (the branch or commit the work started from) so files already committed in this task are checked too. Pass `--files <paths...>` for specific files or directories, or `--all` for a full-repo audit.
-2. **Stage 2 — Semantic & visual audit:** Read [`references/REGRESSION-AUDIT.md`](references/REGRESSION-AUDIT.md). Walk every active `TL-Kxx` and `TL-Lxx` entry in `journal.md` against the touched files—and rendered screenshots/DOM if a browser tool is available—to catch disguised equivalents that static patterns miss (layout templates, inline styles such as React `style={{ boxShadow: ... }}`, SVG workarounds, copy tone drift).
+2. **Stage 2: Semantic & visual audit:** Read [`references/REGRESSION-AUDIT.md`](references/REGRESSION-AUDIT.md). Walk every active `TL-Kxx` and `TL-Lxx` entry in `journal.md` against the touched files (and rendered screenshots or DOM if a browser tool is available) to catch disguised equivalents that static patterns miss (layout templates, inline styles such as React `style={{ boxShadow: ... }}`, SVG workarounds, copy tone drift).
 3. If either stage flags a regression:
    - Fix violations introduced in the current task using each rule's `LOCKED` replacement, then re-run `check_taste.py` until clean.
    - If fixing would violate an explicit user instruction in the prompt, flag the conflict (`TL-Kxx`, `file:line`, and replacement option) instead of silently shipping or overriding it.

@@ -14,7 +14,8 @@ Never copy unrequested bans into a project.
 - **Disguised `disguised_patterns`:**
   - `\b(?:radial|conic)-gradient\s*\(` (CSS radial/conic substitute)
   - `\bbg-(?:linear|radial|conic)-` (Tailwind v4 gradient utilities)
-  - `\bblur-(?:2xl|3xl)\b` or `filter:\s*blur\([2-9]\d+px\)` (ambient glow blobs behind sections)
+  - `\bblur-(?:2xl|3xl|\[\d{2,}px\])` or `filter:\s*blur\([2-9]\d+px\)` (ambient glow blobs behind sections, including arbitrary values like `blur-[120px]`)
+  - `\b(?:drop-)?shadow-\[0_0_\d{2,}px` or `box-shadow:\s*0\s+0\s+\d{2,}px` (zero-offset glow halo, for example `shadow-[0_0_40px_rgba(139,92,246,.5)]`)
   - `<(?:linear|radial)Gradient\b` (SVG mesh/wave backdrop)
   - `\bfrom-(?:indigo|purple|violet|fuchsia|pink|blue|cyan)-\d+` paired with `\b(?:via|to)-(?:indigo|purple|violet|fuchsia|pink|blue|cyan)-\d+` (multi-stop gradient classes wrapped across attributes: `scope: "file"`, bounded `.{0,160}`)
 
@@ -75,7 +76,7 @@ Never copy unrequested bans into a project.
 
 ## 7. Palette & pure black/white drift
 
-**Typical rejection:** *"Stop using pure `#ffffff` / `#000000` or default Tailwind indigo/slate—stick to our warm paper and ink palette"*.
+**Typical rejection:** *"Stop using pure `#ffffff` / `#000000` or default Tailwind indigo/slate. Stick to our warm paper and ink palette"*.
 
 - **Enforcement mechanism:** Enable `token_lock.allowed_colors` in `.taste-lock/rules.json` with every approved hex from `LOCKED` entries, plus direct regex bans for frequently sneaking Tailwind color families (for example `\b(?:indigo|violet|purple|slate)-\d{2,3}\b` if Tailwind utility classes bypass hex checks).
 
@@ -97,7 +98,7 @@ Never copy unrequested bans into a project.
 
 ## 10. Structural & editorial copy patterns (Stage 2 primary)
 
-Some rejections cannot be captured cleanly by regex without noisy false positives—for example:
+Some rejections cannot be captured cleanly by regex without noisy false positives, for example:
 - *"No centered 3-line SaaS hero with two side-by-side pill buttons"*
 - *"No fake testimonial strip or vanity metric row"*
 - *"No AI marketing hype ('Elevate', 'Supercharge', 'Seamless')"*

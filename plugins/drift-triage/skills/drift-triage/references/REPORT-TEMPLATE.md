@@ -1,9 +1,9 @@
-# Drift Guard Report Template
+# Drift Triage Report Template
 
 Deliver findings in this structure.
 
 **Verdict rules** (first match wins; Suppressed items never count):
-1. `High Drift`: any Misuse — Extend Existing or Pattern Non-Reuse finding, or more than 5 Drop-in Fix findings.
+1. `High Drift`: any Misuse: Extend Existing or Pattern Non-Reuse finding, or more than 5 Drop-in Fix findings.
 2. `Needs Design Review`: any New Pattern Candidate.
 3. `Minor Drift`: 1–5 Drop-in Fix findings and nothing else.
 4. `Clean`: no findings in any bucket.
@@ -11,7 +11,7 @@ Deliver findings in this structure.
 Two runs on the same diff must reach the same verdict. If a finding's bucket is uncertain, say so in the Decision Queue rather than changing the verdict rule. Omit empty bucket sections so clean areas stay quiet. Never assign an arbitrary numeric score out of 100; lead with concrete triage counts and the decision queue.
 
 ```markdown
-## Drift Guard Verdict: [Clean | Minor Drift | Needs Design Review | High Drift]
+## Drift Triage Verdict: [Clean | Minor Drift | Needs Design Review | High Drift]
 
 [1–2 concise sentences stating scope reviewed, total findings by bucket (e.g., 4 drop-in misuses, 1 component extension, 1 pattern non-reuse, 1 new pattern candidate), and the single highest-leverage action before merge.]
 
@@ -34,24 +34,24 @@ Two runs on the same diff must reach the same verdict. If a finding's bucket is 
 
 ## Findings by Triage Bucket
 
-### Misuse — Drop-in Fix
-- **`file:line`** — `[offending code snippet]`
+### Misuse: Drop-in Fix
+- **`file:line`**: `[offending code snippet]`
   - **Existing system match:** `[token or component path + exact value]`
   - **Fix:** `[exact replacement]`
 
-### Misuse — Extend Existing
-- **`file:line`** — `[duplicate or forked component]`
+### Misuse: Extend Existing
+- **`file:line`**: `[duplicate or forked component]`
   - **Existing primitive:** `[path + current variants/props]`
   - **Why it drifted:** `[missing variant/size/slot]`
   - **Fix:** `[extend shared component and replace local copy]`
 
 ### Pattern Non-Reuse
-- **`file:line`** — `[divergent screen pattern]`
+- **`file:line`**: `[divergent screen pattern]`
   - **Peer screen precedent:** `[peer file:line + composite component used]`
   - **Fix:** `[align layout/error/empty state with shared pattern]`
 
 ### New Pattern Candidates (Needs Design Review)
-- **`file:line`** — `[new component, layout, or unrepresented token need]`
+- **`file:line`**: `[new component, layout, or unrepresented token need]`
   - **Gap:** `[why no existing token/primitive/pattern covers it]`
   - **Design decision:** `[Promote & tokenize X, OR simplify using Y]`
 

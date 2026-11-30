@@ -22,7 +22,7 @@ For every active `KILLED` entry (`TL-Kxx`) in `.taste-lock/journal.md`, inspect 
 If the project runs locally and you have a browser or screenshot tool:
 - Inspect computed styles on touched surfaces (`backgroundImage`, `boxShadow`, `backdropFilter`, `fontFamily`, `borderRadius`, `color`) to verify no runtime CSS, theme preset, or Tailwind plugin injected a killed visual property.
 - Inspect at desktop and mobile widths to confirm layout rules (such as left-aligned hero vs centered template) hold visually.
-- If no browser tool is available, mark visual inspection as `"code-only (not rendered)"` in the check block—never claim visual verification you did not run.
+- If no browser tool is available, mark visual inspection as `"code-only (not rendered)"` in the check block. Never claim visual verification you did not run.
 
 ## 3. Mandatory output block (`Taste Lock Check`)
 
@@ -33,9 +33,9 @@ Include this compact verdict block at the end of every UI generation or audit re
 - **Files checked:** `src/app/pricing/page.tsx`, `src/components/PlanTier.tsx`
 - **Stage 1 (`check_taste.py`):** Passed (0 findings across 2 files)
 - **Stage 2 (Ledger audit):**
-  - `TL-K01` (gradients/glows): Clear — solid `#fbf8ef` and `#f6f2ea` surfaces only.
-  - `TL-K02` (shadowed icon cards): Clear — comparison uses flat 1px bordered rows (`TL-L01`).
-  - `TL-K03` (pill eyebrow): Clear — H1 opens directly with editorial subhead.
+  - `TL-K01` (gradients/glows): Clear. solid `#fbf8ef` and `#f6f2ea` surfaces only.
+  - `TL-K02` (shadowed icon cards): Clear. comparison uses flat 1px bordered rows (`TL-L01`).
+  - `TL-K03` (pill eyebrow): Clear. H1 opens directly with editorial subhead.
 - **Verification scope:** Static scan + code review (not rendered in browser).
 ```
 

@@ -1,5 +1,5 @@
 ---
-name: drift-guard
+name: drift-triage
 description: "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI."
 license: CC-BY-NC-4.0
 metadata:
@@ -7,7 +7,7 @@ metadata:
   version: "1.0.1"
 ---
 
-# Drift Guard
+# Drift Triage
 
 Audit new screens, components, and pull requests against the product's existing design system so AI-generated or rushed UI drift gets caught before merge without needing a Figma file or mockup.
 
@@ -34,9 +34,9 @@ Map the existing design system before judging any target file:
    The script needs only Python 3.9+. If it prints `drift_scan: error: ...`, follow the message (wrong `--root`, not a git repo, or a missing path) instead of guessing.
 2. Read [`references/STACK-DETECTION.md`](references/STACK-DETECTION.md) to handle any stack marked `partial` (for example computed JS Tailwind presets, CSS-in-JS themes, or monorepo packages), or to build the inventory manually when Python cannot run.
 3. Capture four baseline facts:
-   - **Token map:** colors, spacing, typography, radius, and shadows across CSS vars, Tailwind v3/v4 (`@theme`), SCSS, CSS-in-JS, or JSON tokens, plus optional `.driftguard.json` rules.
+   - **Token map:** colors, spacing, typography, radius, and shadows across CSS vars, Tailwind v3/v4 (`@theme`), SCSS, CSS-in-JS, or JSON tokens, plus optional `.drifttriage.json` rules.
    - **Reusable primitive catalog:** shared UI components (`components/ui/`, `primitives/`, workspace UI packages) and wrapped third-party libraries (Radix/shadcn, MUI, Chakra, AntD, Mantine).
-   - **Tailwind palette policy:** when custom semantic color tokens exist without `.driftguard.json` overriding it, treat raw Tailwind default palette classes (`bg-blue-500`, `text-gray-600`) as off-system drift. The scanner resolves each palette class to its hex value (a project token that redefines the step, such as `--color-blue-600` in `@theme`, wins; otherwise Tailwind's v3 or v4 default, matching the detected stack) and reports the nearest semantic token, so `bg-blue-600` can map to `--color-primary` when the values match.
+   - **Tailwind palette policy:** when custom semantic color tokens exist without `.drifttriage.json` overriding it, treat raw Tailwind default palette classes (`bg-blue-500`, `text-gray-600`) as off-system drift. The scanner resolves each palette class to its hex value (a project token that redefines the step, such as `--color-blue-600` in `@theme`, wins; otherwise Tailwind's v3 or v4 default, matching the detected stack) and reports the nearest semantic token, so `bg-blue-600` can map to `--color-primary` when the values match.
    - **Peer screens:** read 2–3 existing screens performing a comparable job (list, form/settings, detail, or modal flow) to anchor composite patterns.
 
 *Done when:* token map, primitive catalog, palette policy, and peer-screen baselines are in context, with any unparsed sources explicitly marked partial.
@@ -58,11 +58,11 @@ Map the existing design system before judging any target file:
 ## 4. Triage: "New pattern or misuse of an existing one?"
 
 Read [`references/CLASSIFICATION-RUBRIC.md`](references/CLASSIFICATION-RUBRIC.md) and classify every candidate into one bucket:
-- **Misuse — Drop-in Fix:** an exact or near-match token, shared primitive, or pattern already handles this case.
-- **Misuse — Extend Existing:** a shared primitive fits the role but lacks one variant, size, or slot, causing a duplicate or call-site style hack.
+- **Misuse: Drop-in Fix:** an exact or near-match token, shared primitive, or pattern already handles this case.
+- **Misuse: Extend Existing:** a shared primitive fits the role but lacks one variant, size, or slot, causing a duplicate or call-site style hack.
 - **Pattern Non-Reuse:** a recurring multi-part flow diverged from peer screens and shared composite components.
 - **New Pattern Candidate (Needs Design Review):** genuinely novel UI concept, unrepresented token role, or new layout pattern not present anywhere in the system; frame the concrete *promote + tokenize vs simplify* choice for the UX lead.
-- **Suppressed / Intentional Exception:** SVG/icon paths, chart/data-viz configs, token definition files, `var(--...)` wrappers, `0`/`1px` hairlines, or `drift-guard-ignore` comments.
+- **Suppressed / Intentional Exception:** SVG/icon paths, chart/data-viz configs, token definition files, `var(--...)` wrappers, `0`/`1px` hairlines, or `drift-triage-ignore` comments.
 
 Verify every cited replacement token, component path, and peer screen exists before writing the report.
 
@@ -72,7 +72,7 @@ Verify every cited replacement token, component path, and peer screen exists bef
 
 Format the response using [`references/REPORT-TEMPLATE.md`](references/REPORT-TEMPLATE.md):
 - Start with the **Verdict** and counts per bucket. Pick the verdict with the first rule that matches, top to bottom (Suppressed items never count):
-  1. **High Drift:** any *Misuse — Extend Existing* or *Pattern Non-Reuse* finding, or more than 5 *Drop-in Fix* findings.
+  1. **High Drift:** any *Misuse: Extend Existing* or *Pattern Non-Reuse* finding, or more than 5 *Drop-in Fix* findings.
   2. **Needs Design Review:** any *New Pattern Candidate*.
   3. **Minor Drift:** 1–5 *Drop-in Fix* findings and nothing else.
   4. **Clean:** no findings in any bucket.

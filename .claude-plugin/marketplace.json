@@ -34,7 +34,7 @@
       "license": "CC-BY-NC-4.0"
     },
     {
-      "name": "drift-guard",
+      "name": "drift-triage",
       "description": "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI.",
       "version": "1.0.1",
       "author": {
@@ -42,7 +42,7 @@
         "email": "shreerajn.work@gmail.com",
         "url": "https://shreerajnarwade.com"
       },
-      "source": "./plugins/drift-guard",
+      "source": "./plugins/drift-triage",
       "category": "design",
       "license": "CC-BY-NC-4.0"
     },

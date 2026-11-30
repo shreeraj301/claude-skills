@@ -9,6 +9,7 @@ marked as static approximation, and flags common agent-blindness traps:
   - UNLABELED_INPUT (inputs relying on placeholder or lacking <label>/aria-label)
   - FAKE_NAVIGATION (<a> without href or non-link nav handlers)
   - UNCONTAINED_DIALOG (custom modal wrappers lacking dialog/aria-modal)
+  - NAMELESS_DIALOG (dialog with no aria-labelledby or aria-label)
   - MISSING_LIVE_REGION (error/status/toast boxes without role=alert|status)
   - DISCONNECTED_FIELD_ERROR (error text not linked via aria-describedby)
   - DISABLED_WITHOUT_REASON (disabled button with no linked explanation)
@@ -606,6 +607,21 @@ def analyze(raw_markup: str) -> dict[str, Any]:
                 "fix": "Convert to native <dialog> or add role=\"dialog\" aria-modal=\"true\" aria-labelledby.",
             })
 
+        # 6b. Dialog with no accessible name: the agent sees `dialog ""` and cannot tell
+        # which modal opened (cart, confirm delete, sign in), so it cannot plan the next step.
+        if (node.tag == "dialog" or node.attr("role") in {"dialog", "alertdialog"}) and not accessible_name(
+            node, id_map, labels
+        ):
+            findings.append({
+                "id": f"F{len(findings) + 1:02d}",
+                "line": node.line,
+                "severity": "MEDIUM",
+                "category": "NAMELESS_DIALOG",
+                "element": format_snippet(node),
+                "summary": "Dialog has no accessible name, so the agent cannot tell which modal opened.",
+                "fix": "Point aria-labelledby at the dialog's visible heading, or add a short aria-label.",
+            })
+
         # 7. Silent error/toast regions
         if node.tag in {"div", "p", "span"} and any(k in class_str for k in ("error-banner", "toast", "alert-banner")):
             if node.attr("role") not in {"alert", "status"} and not node.has_attr("aria-live"):
@@ -685,7 +701,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
     return {
         "mode": "static_html_simulation",
-        "note": "Simulated A11y Tree — static parse without runtime CSS/JS",
+        "note": "Simulated A11y Tree: static parse without runtime CSS/JS",
         "finding_count": len(findings),
         "tree_lines": tree_lines,
         "tree_text": tree_text,
@@ -695,7 +711,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
 def render_markdown(report: dict[str, Any]) -> str:
     lines = [
-        "## [Simulated A11y Tree — static parse without runtime CSS/JS]",
+        "## [Simulated A11y Tree: static parse without runtime CSS/JS]",
         "",
         "```yaml",
         report["tree_text"],

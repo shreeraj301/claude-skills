@@ -27,9 +27,9 @@ Tested on: **OpenAI Codex** (`codex-cli 0.171.0-alpha.13.2`), **Antigravity** (p
 
 ## Files
 
-- [`skills/real-case-study/SKILL.md`](skills/real-case-study/SKILL.md) — Core workflow and YAML frontmatter
-- [`skills/real-case-study/references/`](skills/real-case-study/references) — Interview targets, AI tells, and case-study tells
-- [`skills/real-case-study/CHANGELOG.md`](skills/real-case-study/CHANGELOG.md) — Version history starting at `v1.0.0`
+- [`skills/real-case-study/SKILL.md`](skills/real-case-study/SKILL.md): Core workflow and YAML frontmatter
+- [`skills/real-case-study/references/`](skills/real-case-study/references): Interview targets, AI tells, and case-study tells
+- [`skills/real-case-study/CHANGELOG.md`](skills/real-case-study/CHANGELOG.md): Version history starting at `v1.0.0`
 
 ## License
 
