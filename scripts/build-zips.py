@@ -91,9 +91,12 @@ def build_zip_bytes(skill_dir: pathlib.Path) -> bytes:
     buf = io.BytesIO()
 
     with zipfile.ZipFile(buf, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        # Sort by the POSIX path string: Windows sorts Path objects case-insensitively,
+        # which would put SKILL.md after scripts/ and change the zip between machines.
         dirs = [skill_dir] + sorted(
-            p for p in skill_dir.rglob("*")
-            if p.is_dir() and not any(part in IGNORED_NAMES for part in p.parts)
+            (p for p in skill_dir.rglob("*")
+             if p.is_dir() and not any(part in IGNORED_NAMES for part in p.parts)),
+            key=lambda p: p.relative_to(skill_dir).as_posix(),
         )
         for d in dirs:
             rel = skill_name if d == skill_dir else f"{skill_name}/{d.relative_to(skill_dir).as_posix()}"
@@ -104,8 +107,9 @@ def build_zip_bytes(skill_dir: pathlib.Path) -> bytes:
             zf.writestr(zi, b"")
 
         files = sorted(
-            p for p in skill_dir.rglob("*")
-            if p.is_file() and not any(part in IGNORED_NAMES for part in p.parts)
+            (p for p in skill_dir.rglob("*")
+             if p.is_file() and not any(part in IGNORED_NAMES for part in p.parts)),
+            key=lambda p: p.relative_to(skill_dir).as_posix(),
         )
         for f in files:
             rel = f"{skill_name}/{f.relative_to(skill_dir).as_posix()}"
