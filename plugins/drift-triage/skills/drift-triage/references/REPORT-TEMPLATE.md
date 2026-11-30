@@ -1,4 +1,4 @@
-# Drift Guard Report Template
+# Drift Triage Report Template
 
 Deliver findings in this structure.
 
@@ -11,7 +11,7 @@ Deliver findings in this structure.
 Two runs on the same diff must reach the same verdict. If a finding's bucket is uncertain, say so in the Decision Queue rather than changing the verdict rule. Omit empty bucket sections so clean areas stay quiet. Never assign an arbitrary numeric score out of 100; lead with concrete triage counts and the decision queue.
 
 ```markdown
-## Drift Guard Verdict: [Clean | Minor Drift | Needs Design Review | High Drift]
+## Drift Triage Verdict: [Clean | Minor Drift | Needs Design Review | High Drift]
 
 [1–2 concise sentences stating scope reviewed, total findings by bucket (e.g., 4 drop-in misuses, 1 component extension, 1 pattern non-reuse, 1 new pattern candidate), and the single highest-leverage action before merge.]
 

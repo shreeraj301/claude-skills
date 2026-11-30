@@ -1,5 +1,5 @@
 {
-  "name": "drift-guard",
+  "name": "drift-triage",
   "version": "1.0.1",
   "description": "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI.",
   "author": {

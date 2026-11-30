@@ -65,12 +65,12 @@ Exclude from the main action queue (or summarize briefly under `Suppressed`) so 
 
 ## 3. False-Positive Guardrails (Always Check Before Flagging)
 
-Do **not** flag these as drift unless `.driftguard.json` explicitly opts in:
+Do **not** flag these as drift unless `.drifttriage.json` explicitly opts in:
 1. **Token definition files themselves** (`tokens.*`, `globals.css` `:root`/`@theme`, `tailwind.config.*`, theme provider files).
 2. **Token-backed Tailwind arbitrary syntax:** `p-[var(--card-pad)]`, `text-[length:var(--fs-title)]`, `bg-[color:var(--surface)]`.
 3. **SVG & data-visualization geometry:** `<svg>`, `<path>`, `viewBox`, `d="..."`, `strokeWidth`, chart series palettes inside chart configs (unless hardcoded UI chrome wraps the chart).
 4. **Zero & standard CSS hairlines/layout constants:** `0`, `0px`, `100%`, `50%`, `1px solid`, `100vh`/`100dvh`, `9999px` / `rounded-full` pill radii, CSS reset/normalize rules.
-5. **Explicitly suppressed lines:** comments containing `drift-guard-ignore` (for example `// drift-guard-ignore: third-party widget embed` or `/* drift-guard-ignore */`).
+5. **Explicitly suppressed lines:** comments containing `drift-triage-ignore` (for example `// drift-triage-ignore: third-party widget embed` or `/* drift-triage-ignore */`).
 6. **Legacy untouched lines in PR mode:** when auditing a git diff, never report pre-existing drift in unchanged context lines as new PR drift (you may note pre-existing sibling drift only if relevant to peer-screen comparison).
 
 ## 4. Duplicate Component Structural Heuristics

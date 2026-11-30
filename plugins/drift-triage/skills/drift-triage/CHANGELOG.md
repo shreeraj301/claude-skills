@@ -2,11 +2,12 @@
 
 ## Unreleased
 
+- Renamed from `drift-guard` to `drift-triage`, so it no longer shares a name with another plugin's always-on agent, and the name says what it does: sorts each difference into misuse or new pattern. Install it again as `drift-triage@claude-skills`. Existing `drift-guard-ignore` comments and `.driftguard.json` files still work; new ones can use `drift-triage-ignore` and `.drifttriage.json`.
 - Inline styles now report colours inside shorthands: `background`, `border`, `borderTop` and the other sides, `outline`, `boxShadow`, `fill` and `stroke`. Before, `style={{ background: "#2564eb" }}` was not flagged at all.
 - Tokens and CSS declarations written several to a line (`:root{--a:#fff;--b:16px}` or `.promo{color:#f00;padding:17px}`) are all read. Before, only the first one counted, so compact or minified CSS lost most of its tokens.
 - CSS comments no longer shift the line numbers of the tokens after them.
 - Added fixture tests (`tests/test_scanners.py`) that fail on v1.0.1 and pass now.
-- README explains how drift-guard and taste-lock differ and work together.
+- README explains how drift-triage and taste-lock differ and work together.
 - Replaced em dashes in the skill text. The bucket labels now read `Misuse: Drop-in Fix` and `Misuse: Extend Existing`.
 
 ## v1.0.1 (2026-11-29)
@@ -22,7 +23,7 @@
 
 ## v1.0.0 (2026-11-29)
 
-- Initial release of `drift-guard`.
+- Initial release, as `drift-guard`.
 - Added hybrid inventory and diff scanner (`scripts/drift_scan.py`, Python 3 stdlib only) supporting CSS custom properties, Tailwind v3/v4 (`@theme`), SCSS variables, W3C/Style Dictionary JSON tokens, and component catalogs across React/JSX/TSX, Vue, and Svelte.
 - Added multi-stack discovery and manual fallback rules (`references/STACK-DETECTION.md`).
 - Added the "New pattern or misuse of an existing one?" classification rubric (`references/CLASSIFICATION-RUBRIC.md`).

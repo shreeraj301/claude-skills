@@ -6,7 +6,7 @@
 - The example rule in `JOURNAL-SCHEMA.md` and the signatures in `PATTERN-SIGNATURES.md` now catch arbitrary blur glow orbs (`blur-[120px]`) and zero-offset glow halos (`shadow-[0_0_40px_...]`, `box-shadow: 0 0 40px`).
 - The example gradient-text regex is bounded (`.{0,120}`), as the docs advise.
 - Added fixture tests (`tests/test_scanners.py`).
-- README explains how taste-lock and drift-guard differ and work together.
+- README explains how taste-lock and drift-triage differ and work together.
 - Replaced em dashes in the skill text.
 
 ## v1.1.0 (2026-11-29)

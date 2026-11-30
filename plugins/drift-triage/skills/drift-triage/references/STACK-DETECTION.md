@@ -2,9 +2,9 @@
 
 Use this reference to map a codebase's design system before auditing a screen or PR. Run `python "<skill-dir>/scripts/drift_scan.py" --root . --inventory` from the project root first when shell execution is available; use this guide to inspect anything the script marks `partial` or when running without Python.
 
-## 1. Optional Project Config (`.driftguard.json`)
+## 1. Optional Project Config (`.drifttriage.json`)
 
-Check the repository root for `.driftguard.json` (or `drift-guard.config.json`). Require zero config by default; apply overrides when present:
+Check the repository root for `.drifttriage.json` (or `drift-triage.config.json`; the pre-rename `.driftguard.json` and `drift-guard.config.json` are read too). Require zero config by default; apply overrides when present:
 
 ```json
 {
@@ -33,7 +33,7 @@ Locate and read every active token definition before checking target files.
 ### Tailwind v3 (`tailwind.config.{js,ts,mjs,cjs}`)
 - Inspect `theme` and `theme.extend` for `colors`, `spacing`, `fontSize`, `fontFamily`, `fontWeight`, `lineHeight`, `borderRadius`, `boxShadow`.
 - **Palette strictness rule:**
-  - If the project defines custom/semantic color keys (via `theme.colors`, `theme.extend.colors` with semantic names like `primary`/`surface`/`muted`, or `@theme` `--color-*`), treat default Tailwind palette utilities like `bg-blue-500` or `text-gray-600` as **off-system color drift** unless `.driftguard.json` sets `"tailwindAllowDefaultColors": true`.
+  - If the project defines custom/semantic color keys (via `theme.colors`, `theme.extend.colors` with semantic names like `primary`/`surface`/`muted`, or `@theme` `--color-*`), treat default Tailwind palette utilities like `bg-blue-500` or `text-gray-600` as **off-system color drift** unless `.drifttriage.json` sets `"tailwindAllowDefaultColors": true`.
   - Default Tailwind spacing (`p-4`, `gap-3`, `mt-6`) is allowed unless `theme.spacing` explicitly replaces the scale or arbitrary brackets (`p-[17px]`) are used.
 - When `tailwind.config.*` computes colors via imported functions, plugin presets, or spreads, mark the script's Tailwind extraction as `partial` and read the imported preset directly.
 

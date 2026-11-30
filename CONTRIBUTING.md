@@ -21,9 +21,9 @@ Standard library only. The tests copy each fixture into a temp folder, so nothin
 
 ```text
 tests/fixtures/
-  drift-guard/system/        a small product: compact tokens, a Badge primitive, one peer screen
-  drift-guard/new-screen.tsx one line per known kind of drift
-  drift-guard/one-line.css   several declarations per line
+  drift-triage/system/        a small product: compact tokens, a Badge primitive, one peer screen
+  drift-triage/new-screen.tsx one line per known kind of drift
+  drift-triage/one-line.css   several declarations per line
   taste-lock/project/        journal.md and rules.json from references/JOURNAL-SCHEMA.md, plus a Hero with killed forms
   agent-legible/broken.html  one of each blocker
   agent-legible/fixed.html   the same page, repaired; must audit clean

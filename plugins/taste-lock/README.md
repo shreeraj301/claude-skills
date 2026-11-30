@@ -11,14 +11,14 @@ Gives a project a memory for design decisions. It keeps a journal of what you ap
   2. **A meaning-level review** against every journal entry, for what regex can't see, such as layout templates and tone of copy.
 - **Works across tools.** Optional pointers for `CLAUDE.md`, `AGENTS.md` and Cursor rules load the journal in every session, and an optional Claude Code hook checks each edited file automatically.
 
-## taste-lock or drift-guard?
+## taste-lock or drift-triage?
 
 They answer different questions and work well together.
 
-- **drift-guard** checks new UI against **what the code already does**: existing tokens, components and screens. It needs no setup and is read-only.
+- **drift-triage** checks new UI against **what the code already does**: existing tokens, components and screens. It needs no setup and is read-only.
 - **taste-lock** checks new UI against **what you decided**: choices you approved or rejected, kept in a journal. It needs `.taste-lock/` and grows as you make calls.
 
-Code can be consistent and still be something you rejected, and a new pattern can be off-system and still be something you want. Use drift-guard to review a PR, and taste-lock to keep your calls from being undone.
+Code can be consistent and still be something you rejected, and a new pattern can be off-system and still be something you want. Use drift-triage to review a PR, and taste-lock to keep your calls from being undone.
 
 ## Who it's for
 

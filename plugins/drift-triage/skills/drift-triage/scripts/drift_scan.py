@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Zero-dependency design system inventory and drift scanner for drift-guard."""
+"""Zero-dependency design system inventory and drift scanner for drift-triage."""
 
 from __future__ import annotations
 
@@ -188,8 +188,15 @@ LIBRARY_PACKAGES = {
 }
 
 
+# drift-guard-ignore is the pre-rename spelling; existing comments keep working.
+IGNORE_MARKERS = ("drift-triage-ignore", "drift-guard-ignore")
+
+
 def load_config(root: pathlib.Path) -> dict[str, Any]:
-    """Load optional .driftguard.json or drift-guard.config.json."""
+    """Load optional .drifttriage.json or drift-triage.config.json.
+
+    The pre-rename names (.driftguard.json, drift-guard.config.json) are still read.
+    """
     defaults: dict[str, Any] = {
         "tokenFiles": [],
         "componentDirs": [],
@@ -198,7 +205,7 @@ def load_config(root: pathlib.Path) -> dict[str, Any]:
         "tailwindAllowDefaultSpacing": True,
         "remBasePx": 16.0,
     }
-    for name in (".driftguard.json", "drift-guard.config.json"):
+    for name in (".drifttriage.json", "drift-triage.config.json", ".driftguard.json", "drift-guard.config.json"):
         cfg_path = root / name
         if cfg_path.is_file():
             try:
@@ -937,7 +944,7 @@ def should_skip_line(line: str, in_svg: bool) -> tuple[bool, bool]:
         in_svg = True
     skip = (
         in_svg
-        or "drift-guard-ignore" in low
+        or any(marker in low for marker in IGNORE_MARKERS)
         or line.strip().startswith(("//", "/*", "*", "import ", "export type "))
     )
     if "</svg" in low:
@@ -977,8 +984,9 @@ def scan_lines(
         is_component_def_file = "/components/" in f"/{rel}" or "/ui/" in f"/{rel}"
 
         for line_no, line in numbered_lines:
-            if "drift-guard-ignore" in line.lower():
-                suppressed.append({"file": f"{rel}:{line_no}", "reason": "drift-guard-ignore"})
+            marker = next((m for m in IGNORE_MARKERS if m in line.lower()), None)
+            if marker:
+                suppressed.append({"file": f"{rel}:{line_no}", "reason": marker})
                 continue
             skip, in_svg = should_skip_line(line, in_svg)
             if skip:
@@ -1235,7 +1243,7 @@ def run(args: argparse.Namespace, parser: argparse.ArgumentParser) -> int:
         raise DriftScanError(f"--root {args.root} is not a directory.")
     if (root / "SKILL.md").is_file() and (root / "scripts" / "drift_scan.py").is_file():
         raise DriftScanError(
-            f"--root points at the drift-guard skill folder ({root}), not a project. "
+            f"--root points at the drift-triage skill folder ({root}), not a project. "
             "Run from the project root: python \"<skill-dir>/scripts/drift_scan.py\" --root . ..."
         )
     cfg = load_config(root)

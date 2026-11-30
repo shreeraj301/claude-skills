@@ -19,7 +19,7 @@ import unittest
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FIX = ROOT / "tests" / "fixtures"
-DRIFT = ROOT / "plugins/drift-guard/skills/drift-guard/scripts/drift_scan.py"
+DRIFT = ROOT / "plugins/drift-triage/skills/drift-triage/scripts/drift_scan.py"
 TASTE = ROOT / "plugins/taste-lock/skills/taste-lock/scripts/check_taste.py"
 AUDIT = ROOT / "plugins/agent-legible/skills/agent-legible/scripts/static_audit.py"
 
@@ -37,13 +37,13 @@ def git(cwd: pathlib.Path, *args: str) -> None:
     )
 
 
-class DriftGuardTests(unittest.TestCase):
+class DriftTriageTests(unittest.TestCase):
     """drift_scan.py against a small product: compact tokens, a Badge primitive, one peer screen."""
 
     def setUp(self) -> None:
         self.tmp = pathlib.Path(tempfile.mkdtemp())
         self.repo = self.tmp / "app"
-        shutil.copytree(FIX / "drift-guard/system", self.repo)
+        shutil.copytree(FIX / "drift-triage/system", self.repo)
         git(self.repo, "init", "-q", "-b", "main")
         git(self.repo, "add", "-A")
         git(self.repo, "commit", "-qm", "base")
@@ -59,7 +59,7 @@ class DriftGuardTests(unittest.TestCase):
     def add(self, name: str, dest: str) -> None:
         target = self.repo / dest
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copy(FIX / "drift-guard" / name, target)
+        shutil.copy(FIX / "drift-triage" / name, target)
 
     def findings(self, data: dict) -> dict[str, dict]:
         return {f["raw"]: f for f in data["scan"]["tokenFindings"]}
@@ -88,7 +88,8 @@ class DriftGuardTests(unittest.TestCase):
         self.add("new-screen.tsx", "src/pages/New.tsx")
         raws = set(self.findings(self.scan("--paths", "src/pages/New.tsx")))
         self.assertFalse(any("var(--" in r for r in raws), raws)
-        self.assertNotIn("color: #ff0000", raws)
+        self.assertNotIn("color: #ff0000", raws)  # drift-triage-ignore
+        self.assertNotIn("color: #00ff00", raws)  # drift-guard-ignore, the pre-rename spelling
 
     def test_one_line_css_rules(self) -> None:
         self.add("one-line.css", "src/promo.css")
