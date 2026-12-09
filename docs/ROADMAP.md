@@ -34,4 +34,4 @@ In this order, each through the full standard.
 
 ## Open questions
 
-- The zip check reports `dist/agent-legible.zip` as stale on Windows and on Linux, so it is not a Windows problem as first guessed. The main-branch workflow rebuilds zips after each push; check whether it has been running.
+- The zip check (`python scripts/build-zips.py --check`) compares bytes, and zip bytes differ between Python versions. The workflow builds on Python 3.12, so the check reports "stale" on any other version even when the contents match. The published zips were verified to match the source. Fix: compare contents, or pin the Python version.
