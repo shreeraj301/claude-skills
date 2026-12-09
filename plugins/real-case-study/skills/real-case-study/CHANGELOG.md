@@ -1,5 +1,16 @@
 # Changelog
 
+## v1.1.0 (2026-12-09)
+
+Changes from the first test pass against `docs/SKILL-TESTING.md` (three personas, with and without the skill).
+
+- Added a choice at the start of the interview: full interview in rounds, or a quick version that asks all six targets in one message.
+- Added a "Stopping early" rule: when the user asks to stop or to just write it, write from sourced rows only, name what is missing, and offer the few questions that would add the most.
+- Added one question on confidentiality and naming colleagues. Roles are used until the user says names are fine.
+- The ledger is now shown in full at the start and the end, and as new or changed rows in between.
+- Status labels and the inline tag no longer contain a dash: `Unverified, needs source`, `Illustrative, not measured`, `[illustrative, not measured]`.
+- The delivery now includes a "before you publish" list of things to check and people to ask.
+
 ## v1.0.0 — 2026-11-29
 
 - Initial release of `real-case-study`.

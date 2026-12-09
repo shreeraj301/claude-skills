@@ -10,7 +10,7 @@
     {
       "name": "real-case-study",
       "description": "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": {
         "name": "Shreeraj Narwade",
         "email": "shreerajn.work@gmail.com",
