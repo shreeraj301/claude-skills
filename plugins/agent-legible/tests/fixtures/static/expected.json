@@ -1,0 +1,129 @@
+[
+  {
+    "file": "planted/NAMELESS_CONTROL.html",
+    "kind": "planted",
+    "expect_category": "NAMELESS_CONTROL"
+  },
+  {
+    "file": "planted/DIV_SOUP_CONTROL.html",
+    "kind": "planted",
+    "expect_category": "DIV_SOUP_CONTROL"
+  },
+  {
+    "file": "planted/HOVER_GATED_CONTROL.html",
+    "kind": "planted",
+    "expect_category": "HOVER_GATED_CONTROL"
+  },
+  {
+    "file": "planted/UNLABELED_INPUT.html",
+    "kind": "planted",
+    "expect_category": "UNLABELED_INPUT"
+  },
+  {
+    "file": "planted/FAKE_NAVIGATION.html",
+    "kind": "planted",
+    "expect_category": "FAKE_NAVIGATION"
+  },
+  {
+    "file": "planted/UNCONTAINED_DIALOG.html",
+    "kind": "planted",
+    "expect_category": "UNCONTAINED_DIALOG"
+  },
+  {
+    "file": "planted/MISSING_LIVE_REGION.html",
+    "kind": "planted",
+    "expect_category": "MISSING_LIVE_REGION"
+  },
+  {
+    "file": "planted/DISCONNECTED_FIELD_ERROR.html",
+    "kind": "planted",
+    "expect_category": "DISCONNECTED_FIELD_ERROR"
+  },
+  {
+    "file": "planted/DISABLED_WITHOUT_REASON.html",
+    "kind": "planted",
+    "expect_category": "DISABLED_WITHOUT_REASON"
+  },
+  {
+    "file": "planted/MISSING_MAIN_LANDMARK.html",
+    "kind": "planted",
+    "expect_category": "MISSING_MAIN_LANDMARK"
+  },
+  {
+    "file": "clean/clean-button.html",
+    "kind": "clean"
+  },
+  {
+    "file": "clean/clean-input.html",
+    "kind": "clean"
+  },
+  {
+    "file": "clean/clean-link.html",
+    "kind": "clean"
+  },
+  {
+    "file": "clean/clean-dialog.html",
+    "kind": "clean"
+  },
+  {
+    "file": "clean/clean-select.html",
+    "kind": "clean"
+  },
+  {
+    "file": "lookalike/look-icon-aria-label.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-icon-sr-only.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-role-button.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-labelledby.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-wrapped-label.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-hash-link.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-hover-colour.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "lookalike/look-disabled-explained.html",
+    "kind": "lookalike"
+  },
+  {
+    "file": "variants/MISSING_LIVE_REGION--p-class-error.html",
+    "kind": "variants",
+    "expect_category": "MISSING_LIVE_REGION"
+  },
+  {
+    "file": "variants/MISSING_LIVE_REGION--div-class-toast.html",
+    "kind": "variants",
+    "expect_category": "MISSING_LIVE_REGION"
+  },
+  {
+    "file": "variants/MISSING_LIVE_REGION--bootstrap-alert.html",
+    "kind": "variants",
+    "expect_category": "MISSING_LIVE_REGION"
+  },
+  {
+    "file": "variants/DISCONNECTED_FIELD_ERROR--p-class-error.html",
+    "kind": "variants",
+    "expect_category": "DISCONNECTED_FIELD_ERROR"
+  },
+  {
+    "file": "variants/DISCONNECTED_FIELD_ERROR--id-email-error.html",
+    "kind": "variants",
+    "expect_category": "DISCONNECTED_FIELD_ERROR"
+  }
+]

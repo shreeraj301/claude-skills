@@ -75,6 +75,12 @@ plugins/<skill-name>/
 
 Each skill is listed in `marketplace.json` with `"source": "./plugins/<skill-name>"`, and its entry `name` matches `plugin.json`.
 
+## How these skills are tested
+
+Every skill here is held to one written standard: [`docs/SKILL-TESTING.md`](docs/SKILL-TESTING.md), with a one-page version in [`docs/SKILL-TESTING-CHECKLIST.md`](docs/SKILL-TESTING-CHECKLIST.md). Each skill's results, including what has not been tested, are in a `TESTLOG.md` beside its README. Not every skill has been through the full standard yet; [`docs/ROADMAP.md`](docs/ROADMAP.md) says where each one stands.
+
+`python tools/gatecheck.py <skill-folder>` runs the checks that need no agent. `standard-tests/` holds one correct toy skill and three broken on purpose, used to check that the standard catches what it should.
+
 ## Contact
 
 [shreerajnarwade.com](https://shreerajnarwade.com) · [shreerajn.work@gmail.com](mailto:shreerajn.work@gmail.com)

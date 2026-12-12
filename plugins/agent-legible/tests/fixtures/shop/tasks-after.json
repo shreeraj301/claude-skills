@@ -1,0 +1,7 @@
+{"url":"http://127.0.0.1:4602","viewport":{"width":1280,"height":800},"tasks":[{"id":"checkout-flow","title":"Select size 10, add to cart, submit email","steps":[
+{"action":"click","role":"button","name":"Quick Add","note":"Open options"},
+{"action":"selectOption","label":"Size","value":"10","note":"Pick size"},
+{"action":"click","role":"button","name":"Shopping cart","note":"Open cart"},
+{"action":"fill","label":"Email address","value":"test+agent@example.com","note":"Enter email"},
+{"action":"click","role":"button","name":"Place order","note":"Submit"},
+{"action":"expectVisible","text":"Order placed","note":"Confirmation"}]}]}

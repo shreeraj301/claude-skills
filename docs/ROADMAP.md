@@ -5,15 +5,15 @@ Updated 12 Dec 2026.
 ## Now
 
 - [x] Testing standard and checklist live on `main`
-- [ ] Gate checker and the standard's own test skills: built, waiting for Shreeraj's review before they are pushed
+- [x] Gate checker (`tools/gatecheck.py`) and the standard's own test skills (`standard-tests/`) pushed. Two of three bad skills caught; triggering not caught, see `standard-tests/RESULTS.md`
 - [ ] Gate 3 proven with real skill loading
 - [ ] Read `feat/multi-platform-packaging` and taste-lock's `CROSS-TOOL-SETUP.md` before any portability work
 
 ## In progress: the five public skills, one at a time
 
 - [x] real-case-study v1.1.0 pushed: quick version, stopping rule, confidentiality question, shorter ledger, dash-free tags, "before you publish" list. Results in `plugins/real-case-study/TESTLOG.md`
-- [ ] real-case-study: rerun personas 1 and 2 on v1.1.0, blind voice grading, real triggering test, runs on Codex and Antigravity, confirm or remove the README's "Tested on" line
-- [ ] agent-legible
+- [ ] real-case-study (persona sheets now in `plugins/real-case-study/tests/`): rerun personas 1 and 2 on v1.1.0, blind voice grading, real triggering test, runs on Codex and Antigravity, confirm or remove the README's "Tested on" line
+- [ ] agent-legible: first pass logged in `plugins/agent-legible/TESTLOG.md` (static checker 8 of 10 planted, no false alarms on 13; runner and report work). Four open issues, no fixes made yet. Still needs agent runs and real sites
 - [ ] drift-guard
 - [ ] state-sheet
 - [ ] taste-lock
