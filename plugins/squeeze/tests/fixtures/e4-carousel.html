@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E4 · Intentional nested carousel</title>
+<style>
+  html, body { margin: 0; }
+  #carousel { width: 100%; max-width: 680px; overflow-x: auto; display: flex; gap: 8px; }
+  #carousel img { flex: 0 0 350px; height: 96px; }
+</style>
+<div id="carousel" role="region" aria-label="Scrollable fixture images" tabindex="0">
+  <img alt="One" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 96'%3E%3Crect width='350' height='96' fill='%23c5c8ce'/%3E%3C/svg%3E">
+  <img alt="Two" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 350 96'%3E%3Crect width='350' height='96' fill='%238a93a6'/%3E%3C/svg%3E">
+</div>
+</html>

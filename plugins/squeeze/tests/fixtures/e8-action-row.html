@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Synthetic action row regression</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f5f3ee; color: #121826; font: 16px/1.5 system-ui, sans-serif; }
+  header { border-bottom: 1px solid #8a93a6; padding: 24px; }
+  h1 { font-size: 24px; margin: 0; }
+  header p { margin: 8px 0 0; }
+  #actions { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; padding: 16px; }
+  #actions button { min-height: 48px; padding: 7px; color: #121826; background: #fff; border: 1px solid #8a93a6; font: inherit; }
+  #actions button:last-child { background: #1f4fd8; color: white; }
+  @media(width < 640px) { #actions { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media(640px <= width <= 862px) {
+    html.regression #actions { width: 863px; }
+  }
+  @media(max-width: 862px) {
+    html:not(.regression) #actions { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  }
+</style>
+<header>
+  <h1>Transactions</h1>
+  <p>Synthetic responsive action-row fixture</p>
+</header>
+<div id="actions" aria-label="Transaction actions">
+  <button type="button">Filter</button><button type="button">Categories</button>
+  <button type="button">Export</button><button type="button">Add transaction</button>
+</div>
+</html>

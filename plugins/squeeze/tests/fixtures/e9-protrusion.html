@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inherited and independent overflow</title>
+<style>
+  * { box-sizing: border-box; }
+  html,body { margin: 0; }
+  @supports (display: grid) {
+    @media (715.5px <= width < 716.5px) {
+      #container { width: 730px; }
+      #independent { width: 760px; }
+    }
+  }
+  #inside { max-width: 100%; }
+  div { min-height: 30px; }
+</style>
+<div id="container"><div id="inside"></div><div id="independent"></div></div>
+</html>

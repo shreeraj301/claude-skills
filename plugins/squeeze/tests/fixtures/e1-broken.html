@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>E1 · Independent responsive breaks</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body { font: 16px/1.5 system-ui, sans-serif; color: #121826; background: #f5f3ee; }
+  #depth { min-height: 1800px; }
+  #sticky-header { position: sticky; top: 0; z-index: 1; height: 52px; background: #f5f3ee; }
+  button { font: inherit; line-height: inherit; border: 1px solid; padding: 3px; color: inherit; background: #fff; }
+  #covered { display: block; margin-left: 20px; width: 130px; height: 42px; }
+  #blocker { display: none; position: fixed; z-index: 2; top: 0; left: 20px; width: 130px; height: 42px; background: #8a93a6; }
+  #hero-image { display: block; width: 440px; height: 90px; }
+  #collision { position: relative; height: 64px; margin: 12px 0; }
+  #wordmark, #nav-label { position: absolute; top: 0; width: 140px; height: 36px; }
+  #wordmark { left: 16px; }
+  #nav-label { left: 160px; }
+  #order { margin: 12px 0; padding-left: 16px; }
+  #spill { width: 280px; min-height: 42px; white-space: nowrap; text-align: left; }
+  #target-pair { display: flex; gap: 1px; align-items: center; padding: 16px; }
+  #tiny, #neighbor { width: 42px; height: 34px; padding: 0; }
+  #tiny { background: #c5c8ce; }
+  @media (min-width: 860px) and (max-width: 1000px) { #nav-label { left: 16px; } }
+  @media (max-width: 399px) { #spill { width: 112px; } }
+  @media (min-width: 390px) and (max-width: 390px) { #tiny { width: 20px; height: 20px; } }
+  @media (min-width: 620px) and (max-width: 680px) { #blocker { display: block; } }
+  html.repaired #hero-image { max-width: 100%; }
+  html.repaired #nav-label { left: 160px; }
+  html.repaired #spill { width: 280px; white-space: normal; }
+  html.repaired #tiny { width: 42px; height: 34px; }
+  html.repaired #blocker { display: none; }
+</style>
+<div id="depth">
+  <header id="sticky-header"><button id="covered" type="button">Show details</button></header>
+  <div id="blocker" aria-hidden="true"></div>
+  <main>
+    <img id="hero-image" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 440 90'%3E%3Crect width='440' height='90' fill='%23c5c8ce'/%3E%3C/svg%3E" alt="Fixture image">
+    <nav id="collision" aria-label="Fixture navigation"><div id="wordmark">Squeeze nav</div><div id="nav-label">Squeeze nav</div></nav>
+    <form id="order">
+      <button id="spill" type="submit">Save delivery preferences</button>
+    </form>
+    <div id="target-pair">
+      <button id="tiny" type="button" aria-label="Dismiss notice"></button>
+      <button id="neighbor" type="button" aria-label="Continue"></button>
+    </div>
+  </main>
+</div>
+<script>
+  if (new URLSearchParams(location.search).has('repaired')) document.documentElement.classList.add('repaired');
+  window.fixtureFormSubmissions = 0;
+  document.getElementById('order').addEventListener('submit', event => {
+    event.preventDefault();
+    window.fixtureFormSubmissions += 1;
+  });
+</script>
+</html>

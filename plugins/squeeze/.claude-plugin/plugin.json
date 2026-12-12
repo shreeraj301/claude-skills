@@ -1,0 +1,23 @@
+{
+  "name": "squeeze",
+  "version": "1.1.1",
+  "description": "Sweeps a page from 1920 to 320 px, measures overflow, overlap and clipped text, names the failing widths and likely CSS cause, and re-tests after fixes. Use for responsive layout bugs.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "responsive",
+    "layout",
+    "overflow",
+    "reflow",
+    "wcag",
+    "playwright",
+    "mobile",
+    "vibe-coding"
+  ]
+}
