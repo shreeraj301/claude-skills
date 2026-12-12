@@ -1,6 +1,6 @@
 # Roadmap
 
-Updated 9 Dec 2026.
+Updated 12 Dec 2026.
 
 ## Now
 
@@ -20,7 +20,7 @@ Updated 9 Dec 2026.
 
 ## Next: the four skills in refinement
 
-In this order, each through the full standard.
+Pushed to `main` on 12 Dec 2026 at Shreeraj's request after one real test each (receipts 1.0.1, handoff-set 1.0.1, squeeze 1.1.1, wayfind 1.1.1). Each still needs the full standard, in this order.
 
 - [ ] receipts
 - [ ] handoff-set

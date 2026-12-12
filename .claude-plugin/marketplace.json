@@ -71,6 +71,58 @@
       "source": "./plugins/taste-lock",
       "category": "design",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "receipts",
+      "description": "Checks interview quotes word for word against transcripts, recounts claims like “most users” by participant, and flags paraphrased or misattributed quotes. Use when auditing research synthesis.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/receipts",
+      "category": "research",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "handoff-set",
+      "description": "Turns a coded prototype into a developer handoff: screens, real vs mock data, dead buttons, states, tokens and a Playwright acceptance test. Use when handing a vibe-coded prototype to engineers.",
+      "version": "1.0.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/handoff-set",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "squeeze",
+      "description": "Sweeps a page from 1920 to 320 px, measures overflow, overlap and clipped text, names the failing widths and likely CSS cause, and re-tests after fixes. Use for responsive layout bugs.",
+      "version": "1.1.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/squeeze",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "wayfind",
+      "description": "Audits each screen in a flow for where am I, how do I go forward and what Back does, tests Back in a real browser and flags filler copy. Use when reviewing navigation in a web app.",
+      "version": "1.1.1",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/wayfind",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }
