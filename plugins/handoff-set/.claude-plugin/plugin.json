@@ -1,0 +1,22 @@
+{
+  "name": "handoff-set",
+  "version": "1.0.1",
+  "description": "Turns a coded prototype into a developer handoff: screens, real vs mock data, dead buttons, states, tokens and a Playwright acceptance test. Use when handing a vibe-coded prototype to engineers.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "handoff",
+    "prototype",
+    "design-engineering",
+    "design-qa",
+    "tokens",
+    "playwright",
+    "vibe-coding"
+  ]
+}
