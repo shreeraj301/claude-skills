@@ -1,0 +1,3 @@
+{
+  "greeting": "Hello {firstName}, you have {count} unread messages."
+}
