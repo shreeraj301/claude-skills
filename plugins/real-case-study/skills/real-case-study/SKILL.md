@@ -1,10 +1,10 @@
 ---
 name: real-case-study
-description: "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies."
+description: "Interviews a designer to write a portfolio or UX case study in their voice, digging out cuts, failures and constraints with a sourced claims ledger. Use when writing or auditing case studies."
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.1.0"
+  version: "1.1.1"
 ---
 
 # Real Case Study

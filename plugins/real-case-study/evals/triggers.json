@@ -1,0 +1,156 @@
+{
+  "skill": "real-case-study",
+  "version": "1.1.0",
+  "prompts": [
+    {
+      "id": "f01",
+      "expect": "fire",
+      "prompt": "Help me write a UX portfolio case study for my checkout redesign project."
+    },
+    {
+      "id": "f02",
+      "expect": "fire",
+      "prompt": "I need to turn these rough project notes into a product design case study for hiring managers."
+    },
+    {
+      "id": "f03",
+      "expect": "fire",
+      "prompt": "Rewrite my old portfolio case study—it sounds too generic and AI-generated."
+    },
+    {
+      "id": "f04",
+      "expect": "fire",
+      "prompt": "Interview me about my last design project so we can draft a case study in my voice."
+    },
+    {
+      "id": "f05",
+      "expect": "fire",
+      "prompt": "Audit the metrics in my portfolio write-up and help me turn it into a real case study."
+    },
+    {
+      "id": "f06",
+      "expect": "fire",
+      "prompt": "I'm applying for senior product designer roles and need a case study for my mobile app work."
+    },
+    {
+      "id": "f07",
+      "expect": "fire",
+      "prompt": "Can you help me document the trade-offs, cuts, and failures from my design project for my portfolio?"
+    },
+    {
+      "id": "f08",
+      "expect": "fire",
+      "prompt": "Write a case study about the design system I built, without making up impact numbers."
+    },
+    {
+      "id": "f09",
+      "expect": "fire",
+      "prompt": "I have a rough draft of a UX case study with some unverified percentages—help me fix it."
+    },
+    {
+      "id": "f10",
+      "expect": "fire",
+      "prompt": "Help me write up my internship design project for my website portfolio."
+    },
+    {
+      "id": "f11",
+      "expect": "fire",
+      "prompt": "My portfolio case study reads like a press release. Interview me to make it honest."
+    },
+    {
+      "id": "f12",
+      "expect": "fire",
+      "prompt": "Draft a client pitch case study from my notes, keeping track of which claims are sourced."
+    },
+    {
+      "id": "f13",
+      "expect": "fire",
+      "prompt": "I hate writing portfolio case studies—can you ask me questions and write it in my tone?"
+    },
+    {
+      "id": "f14",
+      "expect": "fire",
+      "prompt": "Turn my thesis design project notes into a readable UX case study."
+    },
+    {
+      "id": "f15",
+      "expect": "fire",
+      "prompt": "Help me build a claims ledger and portfolio write-up for a feature I shipped last quarter."
+    },
+    {
+      "id": "n01",
+      "expect": "no-fire",
+      "prompt": "Check whether the quotes in this research deck match our user interview transcripts."
+    },
+    {
+      "id": "n02",
+      "expect": "no-fire",
+      "prompt": "List all the empty, loading, error, and offline states for this checkout screenshot."
+    },
+    {
+      "id": "n03",
+      "expect": "no-fire",
+      "prompt": "Turn this coded React prototype into a developer handoff with a Playwright test."
+    },
+    {
+      "id": "n04",
+      "expect": "no-fire",
+      "prompt": "Check this PR diff for design token misuse and visual drift against our codebase."
+    },
+    {
+      "id": "n05",
+      "expect": "no-fire",
+      "prompt": "Test my site from 1920px down to 320px for horizontal overflow and clipped text."
+    },
+    {
+      "id": "n06",
+      "expect": "no-fire",
+      "prompt": "Audit the Back button behaviour and navigation flow across these 4 web screens."
+    },
+    {
+      "id": "n07",
+      "expect": "no-fire",
+      "prompt": "Test whether an AI browser agent can complete checkout using only the accessibility tree."
+    },
+    {
+      "id": "n08",
+      "expect": "no-fire",
+      "prompt": "Check this new UI against our .taste-lock/ journal of rejected visual patterns."
+    },
+    {
+      "id": "n09",
+      "expect": "no-fire",
+      "prompt": "Write a Python script to parse a CSV of customer orders and compute monthly totals."
+    },
+    {
+      "id": "n10",
+      "expect": "no-fire",
+      "prompt": "Draft a short thank-you email to a recruiter after my onsite interview."
+    },
+    {
+      "id": "n11",
+      "expect": "no-fire",
+      "prompt": "Summarize this 10-page PDF research paper into five bullet points."
+    },
+    {
+      "id": "n12",
+      "expect": "no-fire",
+      "prompt": "Fix the TypeScript type error on line 42 of src/components/Modal.tsx."
+    },
+    {
+      "id": "n13",
+      "expect": "no-fire",
+      "prompt": "Generate 10 social media captions for our product launch next Tuesday."
+    },
+    {
+      "id": "n14",
+      "expect": "no-fire",
+      "prompt": "Compare React Router and TanStack Router for a medium-sized dashboard app."
+    },
+    {
+      "id": "n15",
+      "expect": "no-fire",
+      "prompt": "Create a SQL migration to add an index on orders.created_at."
+    }
+  ]
+}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.1 (2027-01-01)
+
+- Front-loaded "portfolio or UX case study" into the first sentence of the description so P4 first-sentence-only triggering passes (improved from 26 of 30 to 30 of 30 in simulated eval).
+- Audited README claims and added dated evidence IDs, Tested on, and Not tested lines.
+
 ## v1.1.0 (2026-12-09)
 
 Changes from the first test pass against `docs/SKILL-TESTING.md` (three personas, with and without the skill).
