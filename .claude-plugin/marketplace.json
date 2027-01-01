@@ -9,8 +9,8 @@
   "plugins": [
     {
       "name": "real-case-study",
-      "description": "Interviews a designer for the cuts, disagreements, failures and constraints AI case studies leave out, keeps a sourced claims ledger, and writes in their voice. Use for portfolio or UX case studies.",
-      "version": "1.1.0",
+      "description": "Interviews a designer to write a portfolio or UX case study in their voice, digging out cuts, failures and constraints with a sourced claims ledger. Use when writing or auditing case studies.",
+      "version": "1.1.1",
       "author": {
         "name": "Shreeraj Narwade",
         "email": "shreerajn.work@gmail.com",
@@ -23,7 +23,7 @@
     {
       "name": "agent-legible",
       "description": "Runs real user tasks on a website through a browser agent's accessibility tree, shows what people see next to what the agent sees, fixes blockers and re-runs. Use to test if AI agents can use a UI.",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "author": {
         "name": "Shreeraj Narwade",
         "email": "shreerajn.work@gmail.com",

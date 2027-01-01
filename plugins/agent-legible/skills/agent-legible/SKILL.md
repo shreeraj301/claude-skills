@@ -4,7 +4,7 @@ description: "Runs real user tasks on a website through a browser agent's access
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # Agent Legible
@@ -17,11 +17,11 @@ Determine which runtime mode applies before touching the page or code:
 
 - **Mode A (Live browser + editable codebase):** Playwright or a browser MCP is available and the interface source lives in the workspace. Run → diagnose → fix → re-run → generate Before/After proof.
 - **Mode B (Live browser, read-only URL):** Browser tooling is available without editable source. Run → diagnose → deliver copy-pasteable patches anchored to each stuck element.
-- **Mode C (Static HTML fallback — Claude.ai / no browser):** No browser tool can open the URL, or the user pasted HTML/JSX markup. Analyze pasted code with [`scripts/static_audit.py`](scripts/static_audit.py) (run as `python "<skill-dir>/scripts/static_audit.py" --input snippet.html --format both`) or [`references/HTML-CHECKLIST.md`](references/HTML-CHECKLIST.md) and output a clearly labeled `[Simulated A11y Tree]`.
+- **Mode C (Static HTML fallback, no browser):** No browser tool can open the URL, or the user pasted HTML/JSX markup. Analyze pasted code with [`scripts/static_audit.py`](scripts/static_audit.py) (run as `python "<skill-dir>/scripts/static_audit.py" --input snippet.html --format both`) or [`references/HTML-CHECKLIST.md`](references/HTML-CHECKLIST.md) and output a clearly labeled `[Simulated A11y Tree]`.
 
 Read [`references/BROWSER-BACKENDS.md`](references/BROWSER-BACKENDS.md) when choosing between Playwright scripts and browser MCP tools. `<skill-dir>` below means the folder that contains this SKILL.md; call scripts by that full path so they work from the project root.
 
-The bundled runner needs Node 18+ and Playwright in the project or globally: `npm i -D playwright && npx playwright install chromium`.
+The bundled runner ([`scripts/probe_step.mjs`](scripts/probe_step.mjs)) needs Node 18+ and Playwright in the project or globally: `npm i -D playwright && npx playwright install chromium`.
 
 **Safety boundaries:**
 - Use synthetic test credentials and dummy inputs (for example `test+agent@example.com`).

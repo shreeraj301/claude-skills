@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.2 - 2027-01-01
+
+- Named `scripts/probe_step.mjs` explicitly in `SKILL.md` (clears Gate 1 bundled-script reference check) and removed em dash / agent-specific label in Mode C.
+
 ## v1.0.1 — 2026-11-29
 
 - Description shortened to 197 characters and written in the third person, so Claude.ai accepts the upload.
