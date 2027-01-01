@@ -1,0 +1,155 @@
+{
+  "skill": "tab-trap",
+  "prompts": [
+    {
+      "id": "tt01",
+      "prompt": "Press Tab through our checkout page and check if keyboard focus gets trapped anywhere.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt02",
+      "prompt": "Audit keyboard navigation on localhost:3000 and list every button or div that Tab skips.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt03",
+      "prompt": "Someone stripped outline: none on our buttons. Check which focusable elements have an invisible focus ring.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt04",
+      "prompt": "Check if our sticky navbar covers focused links when tabbing down the page (WCAG 2.4.11).",
+      "expect": "fire"
+    },
+    {
+      "id": "tt05",
+      "prompt": "Run a Tab and Shift+Tab sweep on this AI-generated dashboard to catch broken focus order and positive tabindex.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt06",
+      "prompt": "Keyboard users say they cannot reach the dropdown cards with Tab. Find the unreachable controls and fix them.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt07",
+      "prompt": "Test focus visibility and keyboard traps on our settings form before we ship.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt08",
+      "prompt": "Why does Tab jump to the footer before the main form? Audit the focus order on this page.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt09",
+      "prompt": "Check our modal and sidebar for keyboard traps where Shift+Tab stops moving backward.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt10",
+      "prompt": "Verify WCAG 2.1.1, 2.1.2, and 2.4.7 keyboard access on this React app in a real browser.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt11",
+      "prompt": "Find fake clickable divs with cursor: pointer that cannot be focused by keyboard.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt12",
+      "prompt": "Check whether pressing Tab gets stuck inside our date picker widget.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt13",
+      "prompt": "Audit focus rings across all links and inputs on our landing page; make sure :focus-visible actually shows up.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt14",
+      "prompt": "Our fixed cookie banner hides the focused button at the bottom of the screen. Measure focus occlusion.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt15",
+      "prompt": "After replacing the clickable spans with native buttons, re-run the keyboard Tab sweep to confirm 0 traps.",
+      "expect": "fire"
+    },
+    {
+      "id": "tt16",
+      "prompt": "Sweep our pricing page from 1920px down to 320px for horizontal overflow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt17",
+      "prompt": "Test whether pressing the browser Back button restores scroll position and search filters.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt18",
+      "prompt": "Check why an AI browser agent stalls on our checkout accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt19",
+      "prompt": "Check this PR diff for hardcoded colors that drift from our design system tokens.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt20",
+      "prompt": "List all empty, loading, error, and permission states for our billing screen.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt21",
+      "prompt": "Verify these user research quotes against the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt22",
+      "prompt": "Turn this prototype into a developer handoff spec with a Playwright test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt23",
+      "prompt": "Interview me to write a portfolio case study for my latest work.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt24",
+      "prompt": "Log our approved and rejected typography choices so the AI stops reverting them.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt25",
+      "prompt": "Check if our dark mode turns body text invisible on dark backgrounds.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt26",
+      "prompt": "Audit whether our CSS marquee animation respects prefers-reduced-motion.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt27",
+      "prompt": "Write a SQL migration to add an index on the invoices table.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt28",
+      "prompt": "Draft a cold email to a design director about an open product designer role.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt29",
+      "prompt": "Add keyboard shortcuts Ctrl+K and Cmd+S to our markdown editor.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tt30",
+      "prompt": "Check why our hero image causes Cumulative Layout Shift on slow 3G.",
+      "expect": "no-fire"
+    }
+  ]
+}
