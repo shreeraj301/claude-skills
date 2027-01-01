@@ -1,0 +1,20 @@
+{
+  "name": "copy-lint",
+  "version": "1.0.0",
+  "description": "Audits UI microcopy and error messages for dead-end wording, user blame, raw codes, and vague labels, then rewrites them with a voice guide. Use when reviewing or fixing UI copy and error text.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "ux-writing",
+    "microcopy",
+    "error-messages",
+    "voice-guide",
+    "design-writing"
+  ]
+}
