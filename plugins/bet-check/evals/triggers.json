@@ -1,0 +1,155 @@
+{
+  "skill": "bet-check",
+  "prompts": [
+    {
+      "id": "BC-01",
+      "should_fire": true,
+      "prompt": "Stress-test this feature pitch for uncited user claims, missing kill criteria, and vanity metrics before we build it."
+    },
+    {
+      "id": "BC-02",
+      "should_fire": true,
+      "prompt": "Audit our product discovery brief and design a 1-week Riskiest Assumption Test."
+    },
+    {
+      "id": "BC-03",
+      "should_fire": true,
+      "prompt": "A stakeholder wants us to build AI auto-tagging next sprint. Audit the pitch for solution-first framing and single-option bias."
+    },
+    {
+      "id": "BC-04",
+      "should_fire": true,
+      "prompt": "Check this PRD to separate verified evidence from unverified assumptions and define kill criteria."
+    },
+    {
+      "id": "BC-05",
+      "should_fire": true,
+      "prompt": "Help me map the riskiest assumptions in this roadmap bet and design the cheapest experiment to falsify them."
+    },
+    {
+      "id": "BC-06",
+      "should_fire": true,
+      "prompt": "Review this one-pager before kickoff: are the success metrics just vanity numbers?"
+    },
+    {
+      "id": "BC-07",
+      "should_fire": true,
+      "prompt": "Audit this discovery doc for missing problem framing and missing 'do nothing' alternatives."
+    },
+    {
+      "id": "BC-08",
+      "should_fire": true,
+      "prompt": "Before we commit 3 weeks of engineering to this feature, run an assumption check and write explicit kill criteria."
+    },
+    {
+      "id": "BC-09",
+      "should_fire": true,
+      "prompt": "Our PM wrote 'most users want dark mode PDF exports' with no evidence. Stress-test the brief."
+    },
+    {
+      "id": "BC-10",
+      "should_fire": true,
+      "prompt": "Turn this feature request into an evidence-audited decision brief with a <1-week validation test."
+    },
+    {
+      "id": "BC-11",
+      "should_fire": true,
+      "prompt": "Check if this product bet has real behavioral metrics or just clicks and page views."
+    },
+    {
+      "id": "BC-12",
+      "should_fire": true,
+      "prompt": "Identify the #1 riskiest assumption in this product proposal and how to test it without writing code."
+    },
+    {
+      "id": "BC-13",
+      "should_fire": true,
+      "prompt": "Audit this discovery proposal for single-option bias and ungrounded user claims."
+    },
+    {
+      "id": "BC-14",
+      "should_fire": true,
+      "prompt": "We need a pre-build sanity check on this feature pitch: problem statement, evidence gaps, alternatives, and stop criteria."
+    },
+    {
+      "id": "BC-15",
+      "should_fire": true,
+      "prompt": "Stress-test our Q2 roadmap bet so we don't waste a sprint building something nobody uses."
+    },
+    {
+      "id": "BC-16",
+      "should_fire": false,
+      "prompt": "Audit my UX survey questions and recruitment screener for leading phrasing."
+    },
+    {
+      "id": "BC-17",
+      "should_fire": false,
+      "prompt": "Check my usability test task scenarios for UI button label leaks."
+    },
+    {
+      "id": "BC-18",
+      "should_fire": false,
+      "prompt": "Verify every quote in my interview synthesis against the original VTT transcripts."
+    },
+    {
+      "id": "BC-19",
+      "should_fire": false,
+      "prompt": "Write a portfolio case study interviewing me about my design work."
+    },
+    {
+      "id": "BC-20",
+      "should_fire": false,
+      "prompt": "Sweep my web app from 1920px to 320px for responsive overflow."
+    },
+    {
+      "id": "BC-21",
+      "should_fire": false,
+      "prompt": "Check our React PR for design-system drift."
+    },
+    {
+      "id": "BC-22",
+      "should_fire": false,
+      "prompt": "List all empty, loading, error, and permission states for the billing screen."
+    },
+    {
+      "id": "BC-23",
+      "should_fire": false,
+      "prompt": "Audit our app navigation and Back button behavior."
+    },
+    {
+      "id": "BC-24",
+      "should_fire": false,
+      "prompt": "Build a Playwright handoff test from this prototype."
+    },
+    {
+      "id": "BC-25",
+      "should_fire": false,
+      "prompt": "Check if AI browser agents can read our accessibility tree."
+    },
+    {
+      "id": "BC-26",
+      "should_fire": false,
+      "prompt": "Write a SQL migration to add a feature_flags table in Postgres."
+    },
+    {
+      "id": "BC-27",
+      "should_fire": false,
+      "prompt": "Draft release notes for v2.4 of our mobile app."
+    },
+    {
+      "id": "BC-28",
+      "should_fire": false,
+      "prompt": "Refactor this TypeScript API handler to use Zod validation."
+    },
+    {
+      "id": "BC-29",
+      "should_fire": false,
+      "prompt": "Calculate the monthly burn rate and runway from this CSV of expenses."
+    },
+    {
+      "id": "BC-30",
+      "should_fire": false,
+      "prompt": "Design a hero banner layout in HTML and CSS."
+    }
+  ]
+}
