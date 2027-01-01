@@ -1,0 +1,20 @@
+{
+  "name": "task-probe",
+  "version": "1.0.0",
+  "description": "Audits usability test task scenarios for UI label leaks, step-by-step spoon-feeding, bundled goals, leading hints, and missing pass/fail criteria. Use before running usability sessions.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "ux-research",
+    "usability-testing",
+    "task-scenarios",
+    "prototype-testing",
+    "audit"
+  ]
+}
