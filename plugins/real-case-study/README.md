@@ -35,7 +35,8 @@ Ask for it in plain words, for example "help me write a case study for my checko
 
 Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.1.1, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package and spec checks (`RCS-G1`, `RCS-P1`, `RCS-P2`), simulated 30-prompt triggering and first-sentence check 30 of 30 (`RCS-G3`, `RCS-P4`), 5 held-out targets (`RCS-G5`), blind two-model-family comparison 5 of 5 vs no-skill and 5 of 5 vs cheap baseline on both graders (`RCS-G6-V2`, 10 of 10 agreement), limits and read-only safety (`RCS-G8`, `RCS-G9`), and 3 uncached repeat runs at temperature 0.4 (`RCS-G11-V2`, 3 of 3 passed, 279-char spread).
+- **Verified:** Package and spec checks (`RCS-G1`, `RCS-P1`, `RCS-P2`), simulated 30-prompt triggering and first-sentence check 30 of 30 (`RCS-G3`, `RCS-P4`), 5 held-out targets (`RCS-G5`), limits and read-only safety (`RCS-G8`, `RCS-G9`), and 3 uncached repeat runs at temperature 0.4 (`RCS-G11-V2`, 3 of 3 passed, 279-char spread).
+- **Gate 6 (RCS-G6-V2): passed.** Each comparison used 5 tasks. Against no skill: 5 wins, 0 ties, 0 losses. Against cheap baseline: 5 wins, 0 ties, 0 losses. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 5 of 5 vs no skill, 5 of 5 vs cheap baseline. Raw wins for Grader B: 5 of 5 vs no skill, 5 of 5 vs cheap baseline. Graders agreed on 10 of 10.
 - **Tested on:** Linux, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Windows, macOS, Shreeraj review and real-work chat (Gates 7 and 14), outside users (Gate 15).
 
