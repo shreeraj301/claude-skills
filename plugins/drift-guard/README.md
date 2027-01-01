@@ -65,12 +65,22 @@ The bundled scanner needs Python 3.9+ and nothing else. Without a shell, the ski
    npx skills add shreeraj301/claude-skills --skill drift-guard
    ```
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`DG-G1`, `DG-P1`, `DG-P2`, `DG-P7`), deterministic `scripts/drift_scan.py --check` catching 5 of 5 planted token/spacing/radius defects with 0 clean false positives and 3x identical hashes (`DG-G5`, `DG-G9`, `DG-G11`), simulated triggering and first-sentence check 30 of 30 (`DG-G3`, `DG-P4`), blind two-model-family comparison (`DG-G6`: Grader A 5 of 5 on both, Grader B 5 of 5 vs no-skill and 4 of 5 vs cheap, 9 of 10 agreement, 1 disagreement logged for review), and 3 uncached LLM repeat runs at temp 0.4 (803-char spread).
+- **Tested on:** Linux, Python 3 stdlib, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/drift-guard/SKILL.md`](skills/drift-guard/SKILL.md): the workflow
 - [`skills/drift-guard/scripts/drift_scan.py`](skills/drift-guard/scripts/drift_scan.py): zero-dependency inventory and diff scanner (with `tailwind-default-palette.json`)
 - [`skills/drift-guard/references/`](skills/drift-guard/references): stack detection, classification rubric, report template
 - [`skills/drift-guard/CHANGELOG.md`](skills/drift-guard/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 

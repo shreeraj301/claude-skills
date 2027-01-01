@@ -1,0 +1,155 @@
+{
+  "skill": "state-sheet",
+  "prompts": [
+    {
+      "id": "ss01",
+      "prompt": "Turn this Figma screenshot of our dashboard into a full sheet of loading, empty, error, and offline states.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss02",
+      "prompt": "Before we build this screen, generate every UI state it needs (empty, partial, long text, error, permission denied) with copy and a handoff table.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss03",
+      "prompt": "Here is the happy-path mockup for our invoice list. Spec out all edge states and user recovery paths.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss04",
+      "prompt": "Create a state sheet from this single Figma frame so engineers know what to show for loading, zero data, and timeouts.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss05",
+      "prompt": "Map out every state this profile screen needs before coding, including suggested microcopy and trigger-to-recovery table.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss06",
+      "prompt": "I only designed the ideal state for our search screen. Build a complete state matrix for empty, slow network, long names, and server errors.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss07",
+      "prompt": "Turn this happy-path screen screenshot into a labeled state sheet with copy for design review.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss08",
+      "prompt": "What loading, empty, offline, error, and overflow states does this checkout summary frame need before engineering starts?",
+      "expect": "fire"
+    },
+    {
+      "id": "ss09",
+      "prompt": "Generate a Trigger -> What It Shows -> User Recovery handoff table for all states of this Figma screen.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss10",
+      "prompt": "Spec out all non-happy-path UI states and copy for this notifications drawer before we write code.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss11",
+      "prompt": "Expand this single Figma frame into a complete state sheet covering empty, loading, error, offline, and long-text edge cases.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss12",
+      "prompt": "Give me a state sheet with exact error/empty microcopy for this billing settings screenshot.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss13",
+      "prompt": "Before building this analytics card, list every state it can be in and how the user recovers from each error state.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss14",
+      "prompt": "Take this happy-path mobile screen and design the full set of edge states and handoff table.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss15",
+      "prompt": "Build a state sheet for this new onboarding screen before engineers implement it.",
+      "expect": "fire"
+    },
+    {
+      "id": "ss16",
+      "prompt": "Help me write a real portfolio case study without AI cliches.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss17",
+      "prompt": "Check if our interview summary fabricated or paraphrased user quotes.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss18",
+      "prompt": "Turn my coded React prototype into a developer handoff with a Playwright acceptance test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss19",
+      "prompt": "Sweep this live webpage from 1920px to 320px to catch responsive layout bugs.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss20",
+      "prompt": "Audit what the browser Back button does across our 3-screen flow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss21",
+      "prompt": "Test if an AI browser agent can use our website through the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss22",
+      "prompt": "Audit this PR diff for design token drift and hardcoded hex colors.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss23",
+      "prompt": "Check this component against our .taste-lock/ journal of rejected UI patterns.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss24",
+      "prompt": "Write a GitHub Actions workflow to publish an npm package.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss25",
+      "prompt": "Explain React Server Components vs Client Components.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss26",
+      "prompt": "Sort this list of JSON objects by timestamp in Python.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss27",
+      "prompt": "Draft a polite follow-up email after a design interview.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss28",
+      "prompt": "Convert this SVG icon to a React component.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss29",
+      "prompt": "How do I rebase my feature branch onto main in Git?",
+      "expect": "no-fire"
+    },
+    {
+      "id": "ss30",
+      "prompt": "Write unit tests for a currency formatting function.",
+      "expect": "no-fire"
+    }
+  ]
+}

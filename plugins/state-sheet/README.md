@@ -58,11 +58,21 @@ With the Figma MCP connected it reads the frame directly; otherwise it asks once
    npx skills add shreeraj301/claude-skills --skill state-sheet
    ```
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package and spec checks (`SS-G1`, `SS-P1`, `SS-P2`), simulated triggering and first-sentence check 30 of 30 (`SS-G3`, `SS-P4`), 5 held-out screen specs (`SS-G5`), blind two-model-family comparison (`SS-G6`: Grader A 5 of 5 on both, Grader B 4 of 5 vs no-skill and 5 of 5 vs cheap, 9 of 10 agreement, 1 disagreement logged for review), read-only spec safety (`SS-G9`), and 3 uncached repeat runs at temp 0.4 (`SS-G11`, 35-char spread).
+- **Tested on:** Linux, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Figma MCP canvas rendering, Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/state-sheet/SKILL.md`](skills/state-sheet/SKILL.md): the workflow
 - [`skills/state-sheet/references/`](skills/state-sheet/references): state catalog, copy rules and fixtures, output format
 - [`skills/state-sheet/CHANGELOG.md`](skills/state-sheet/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 
