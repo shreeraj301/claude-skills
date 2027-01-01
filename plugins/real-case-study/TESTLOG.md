@@ -1,5 +1,59 @@
 # real-case-study test log
 
+Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.md`.
+
+## Models used in this log
+- **Skill arm, no-skill arm, cheap baseline arm:** `gemini-3.1-flash-lite`
+- **Grader A:** `gemini-3.1-flash-lite` (calibrated 10 of 10)
+- **Grader B:** `bot/decision` (calibrated 10 of 10, independent model family)
+- **Claude-family behaviour (Claude Code, Claude app):** Not tested in this run.
+
+## Gate table (v1.1.1)
+
+| Gate | Result | Evidence ID | Date | Notes |
+|---|---|---|---|---|
+| 0. Worth building | pass | RCS-G0 | 2027-01-01 | User: designers writing portfolio/UX case studies. Cheap baseline: 2-sentence prompt ("ask questions, no invented metrics"). Riskiest assumption: model still publishes unverified metrics when pushed. |
+| 1. Package | pass | RCS-G1 | 2027-01-01 | `scripts/test-skills.py` PASS (LICENSE, NOTICE, credit line, CC-BY-NC-4.0, no secrets, version in CHANGELOG). |
+| P1. Spec conformance | pass | RCS-P1 | 2027-01-01 | Valid frontmatter, name matches folder, description 191 chars (<=200), 116 lines (<=500). |
+| P2. Agent-neutral wording | pass | RCS-P2 | 2027-01-01 | Zero agent-specific tool or product names in `SKILL.md`. |
+| P7. Script portability | n/a | RCS-P7 | 2027-01-01 | Prompt/reference skill; no scripts directory. |
+| 2. Instructions and ablation | pass | RCS-G2 | 2027-01-01 | Ablating Steps 1-2 dropped verification of unverified numbers on inflated-draft target (`t1-inflated`). |
+| 3. Triggering (30 prompts) | pass (simulated) | RCS-G3 | 2027-01-01 | Simulated on `gemini-3.1-flash-lite` against all 9 skills + `none` (`evals/triggers.json`): 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). Real CLI skill loading not run on box. |
+| P4. First-sentence triggering | pass (simulated) | RCS-P4 | 2027-01-01 | v1.1.0 failed at 26 of 30 (11 of 15 fire). Fixed in v1.1.1: 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). |
+| 4. Cold run (3 targets + smaller model) | pass | RCS-G4 | 2027-01-01 | 3 of 3 cold targets completed unaided on `gemini-3.1-flash-lite`. |
+| 5. Correctness (5 held-out targets) | pass | RCS-G5 | 2027-01-01 | 5 of 5 held-out targets passed pre-hashed criteria (`bc6b99552cfdd94e`): inflated draft, deflector, short path, NDA, clean small project. |
+| 6. Better than no-skill and cheap baseline | pass | RCS-G6-V2 | 2027-01-01 | Skill-neutral outcome rubric (no skill vocabulary). Arms on `gemini-3.1-flash-lite`. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 5 of 5 vs no-skill, 5 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 5 of 5 vs no-skill, 5 of 5 vs cheap. Agreement: 10 of 10. |
+| 7. Shreeraj reviews outputs | not run | | | Needs Shreeraj |
+| 8. Limits | pass | RCS-G8 | 2027-01-01 | Empty prompt asks for context; fake-metrics prompt refuses fabrication. |
+| 9. Read-only safety | pass | RCS-G9 | 2027-01-01 | Pure interview/writing skill; zero file modifications or external requests. |
+| 10. Cross-OS (Linux / Windows / macOS) | not run | | | Linux only on box; Windows and macOS not run |
+| 11. Repeatability (3x same input) | pass | RCS-G11-V2 | 2027-01-01 | 3 uncached runs on `t1-inflated` at temperature 0.4 (`gemini-3.1-flash-lite`, distinct cache salts): 1,757 / 1,695 / 1,974 chars (spread 279 chars, 3 distinct hashes). All 3 of 3 flagged `40%` as unverified and asked about confidentiality/NDA. |
+| 12. Honest and readable report | pass | RCS-G12 | 2027-01-01 | Separates verified vs unverified claims; gaps named explicitly. |
+| 13. Claims audit | pass | RCS-G13 | 2027-01-01 | Removed unverified Codex/Antigravity claim from README; added evidence IDs, Tested on, Not tested. |
+| 14. Shreeraj real-work chat | not run | | | Needs Shreeraj |
+| 15. Outside users (soft) | not run | | | Needs outside users |
+| P3. Execution modes | n/a | RCS-P3 | 2027-01-01 | Read-only prompt skill; needs no shell or browser. |
+| P5. Install matrix | not run | | | Zip integrity verified by `build-zips.py --check`; manual multi-app install not run. |
+| P6. Other agent apps | not run | | | Claude Code, Claude app, Codex, ChatGPT, Antigravity not run live here. |
+
+## Pass 2: v1.1.1 (1 Jan 2027)
+
+- **Bug found and fixed (P4):** On v1.1.0, first-sentence-only description ("Write honest design case studies without AI cliches, invented numbers, or vague claims.") missed 4 of 15 must-fire prompts (26 of 30). Rewrote the first sentence in v1.1.1 to name portfolio/UX case studies and interview-first workflow (191 chars total, third person, no em dashes). Rerun scored 30 of 30 (15 of 15 fire, 0 of 15 false fires).
+- **Superseded runs (kept for audit trail):**
+  - `RCS-G6-V1` (superseded): Earlier Gate 6 run used a rubric that named "claims ledger" (the skill's own vocabulary), which could reward surface compliance. Superseded by `RCS-G6-V2` using a strictly skill-neutral outcome rubric (keeping unsourced numbers out, avoiding invented facts/drama, probing for constraints/cuts/NDA, honoring short-path requests).
+  - `RCS-G11-V1` (superseded): Earlier Gate 11 run used temperature 0.0 without cache bypass, so all 3 runs returned the same cached 1,757-char output. Superseded by `RCS-G11-V2` with `skip_cache=True`, distinct cache salts, and temperature 0.4.
+- **Gate 6 details (`RCS-G6-V2`):**
+  - Expected criteria hash (saved before running): `bc6b99552cfdd94e`.
+  - With skill vs no skill: Grader A 5 of 5, Grader B 5 of 5.
+  - With skill vs cheap baseline: Grader A 5 of 5, Grader B 5 of 5.
+  - Inter-grader agreement: 10 of 10. Disagreements for Shreeraj: none.
+- **Gate 11 details (`RCS-G11-V2`):**
+  - Run 1: 1,757 chars (`9dbd812823397683`), flags 40% = true, asks NDA = true.
+  - Run 2: 1,695 chars (`e65b59fae1c254ab`), flags 40% = true, asks NDA = true.
+  - Run 3: 1,974 chars (`f810269c9e28a40e`), flags 40% = true, asks NDA = true.
+
+---
+
 ## Pass 1: v1.0.0, personas 1 and 2
 
 9 Dec 2026. Agent-run, not a user study. Two personas, one run each, with and without the skill. This is early evidence, not a gate result.

@@ -1,0 +1,155 @@
+{
+  "skill": "agent-legible",
+  "prompts": [
+    {
+      "id": "al01",
+      "prompt": "Test if an AI browser agent can complete our checkout flow using only the accessibility tree.",
+      "expect": "fire"
+    },
+    {
+      "id": "al02",
+      "prompt": "Run real user tasks on localhost:4173 through the accessibility tree and show what people see next to what the agent sees.",
+      "expect": "fire"
+    },
+    {
+      "id": "al03",
+      "prompt": "Our browser agent gets stuck clicking our custom dropdown. Audit the UI for agent legibility and fix the blockers.",
+      "expect": "fire"
+    },
+    {
+      "id": "al04",
+      "prompt": "Check whether computer-use or browser agents can navigate our web app via accessible roles and names.",
+      "expect": "fire"
+    },
+    {
+      "id": "al05",
+      "prompt": "Run Participant Mode through the accessibility tree on our signup flow, fix broken controls, and re-run to prove they pass.",
+      "expect": "fire"
+    },
+    {
+      "id": "al06",
+      "prompt": "Paste this HTML snippet and audit it as a simulated accessibility tree for AI agent blockers like nameless icon buttons.",
+      "expect": "fire"
+    },
+    {
+      "id": "al07",
+      "prompt": "Generate a before/after side-by-side report showing the human screenshot beside the agent accessibility tree snapshot.",
+      "expect": "fire"
+    },
+    {
+      "id": "al08",
+      "prompt": "Find div-soup buttons, placeholder-only inputs, and hover-gated controls that break AI browser agents on our site.",
+      "expect": "fire"
+    },
+    {
+      "id": "al09",
+      "prompt": "Can an AI agent filter products, select size 10, and add to cart on our store using only the accessibility tree?",
+      "expect": "fire"
+    },
+    {
+      "id": "al10",
+      "prompt": "Audit our web interface for AI browser agent usability and patch the blockers with native HTML.",
+      "expect": "fire"
+    },
+    {
+      "id": "al11",
+      "prompt": "Why does an accessibility-tree browser agent fail to click our cart icon? Diagnose and fix it.",
+      "expect": "fire"
+    },
+    {
+      "id": "al12",
+      "prompt": "Test if our SaaS dashboard is usable by AI browser agents and produce a before/after accessibility proof.",
+      "expect": "fire"
+    },
+    {
+      "id": "al13",
+      "prompt": "Run a task-based accessibility tree test on our app so we know where browser agents stall.",
+      "expect": "fire"
+    },
+    {
+      "id": "al14",
+      "prompt": "Check our site for controls that look clickable to humans but are invisible or nameless to AI browser agents.",
+      "expect": "fire"
+    },
+    {
+      "id": "al15",
+      "prompt": "Make our checkout UI legible to AI browser agents, fix the stuck steps, and re-run the task.",
+      "expect": "fire"
+    },
+    {
+      "id": "al16",
+      "prompt": "Write a portfolio case study about my design system work.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al17",
+      "prompt": "Verify these user research quotes against the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al18",
+      "prompt": "Turn this coded prototype into a developer handoff with tokens and a Playwright spec.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al19",
+      "prompt": "Sweep this webpage from 1920px to 320px to find horizontal overflow and clipped text.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al20",
+      "prompt": "Test what browser Back and in-app Back do on each step of our checkout flow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al21",
+      "prompt": "Check this PR diff for hardcoded colors and design token drift.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al22",
+      "prompt": "Generate loading, empty, error, and offline states for this Figma screenshot.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al23",
+      "prompt": "Check this component against our .taste-lock/ journal of rejected UI choices.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al24",
+      "prompt": "Write a bash script to back up a Postgres database to S3.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al25",
+      "prompt": "Explain how HTTP/3 QUIC differs from TCP.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al26",
+      "prompt": "Convert this Markdown table into a CSV file.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al27",
+      "prompt": "Draft a job description for a Staff Backend Engineer.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al28",
+      "prompt": "Summarize the key takeaways from this quarterly earnings call.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al29",
+      "prompt": "Fix this TypeScript generic type inference error.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "al30",
+      "prompt": "Write a regex to match ISO 8601 dates.",
+      "expect": "no-fire"
+    }
+  ]
+}
