@@ -1,0 +1,155 @@
+{
+  "skill": "wayfind",
+  "prompts": [
+    {
+      "id": "wf01",
+      "prompt": "Audit our web app's checkout flow for navigation clarity and test what the Back button does on each step.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf02",
+      "prompt": "Review each screen in this user flow for 'where am I', 'how do I go forward', and Back behaviour.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf03",
+      "prompt": "Users keep getting trapped or losing form state when they press browser Back. Test our flow in a real browser.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf04",
+      "prompt": "Check our multi-step onboarding navigation for back traps, missing titles, and filler instructional copy.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf05",
+      "prompt": "Run a navigation review on localhost:3000 from Projects -> Detail -> Summary and verify Back restores state.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf06",
+      "prompt": "Flag filler copy and unclear forward actions across our web app's navigation flow.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf07",
+      "prompt": "Test both browser Back and our in-app Back button across this 3-screen flow.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf08",
+      "prompt": "Audit our web app navigation: can a user tell where they are and where Back takes them on every screen?",
+      "expect": "fire"
+    },
+    {
+      "id": "wf09",
+      "prompt": "Check if pressing Back in our app skips a screen, loops in a trap, or wipes the search field.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf10",
+      "prompt": "Review navigation wayfinding across our settings and billing screens and flag dead-end or filler copy.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf11",
+      "prompt": "Verify that bfcache or history restore works cleanly when navigating back in our web app.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf12",
+      "prompt": "Walk through this web app flow and audit orientation, forward progress, and Back behaviour.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf13",
+      "prompt": "Our in-app Back link sometimes leaves the app or jumps to the wrong page. Audit the flow in a browser.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf14",
+      "prompt": "Check whether every screen in this flow clearly communicates where the user is and how to proceed.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf15",
+      "prompt": "Review the navigation and back-button behaviour of our web app on desktop and mobile viewports.",
+      "expect": "fire"
+    },
+    {
+      "id": "wf16",
+      "prompt": "Help me write a real UX case study without fluff or fake metrics.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf17",
+      "prompt": "Audit these user interview quotes against the raw transcripts for paraphrases.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf18",
+      "prompt": "Package this coded prototype into a developer handoff with tokens and a Playwright spec.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf19",
+      "prompt": "Sweep this page from 1920 to 320px to find horizontal overflow and clipped text.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf20",
+      "prompt": "Test if an AI browser agent can use our UI through the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf21",
+      "prompt": "Audit this PR diff for design token drift and hardcoded hex colors.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf22",
+      "prompt": "Generate a state sheet of empty, loading, error, and offline states from this Figma frame.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf23",
+      "prompt": "Check my new component against our .taste-lock/ journal of rejected UI patterns.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf24",
+      "prompt": "Write a Dockerfile for a Node 22 Express API.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf25",
+      "prompt": "Explain the difference between OAuth 2.0 and OIDC.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf26",
+      "prompt": "Parse this JSON file and group entries by country in Python.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf27",
+      "prompt": "Create a quarterly budget spreadsheet template.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf28",
+      "prompt": "Refactor this React hook to avoid stale closures.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf29",
+      "prompt": "Write a SQL migration to add an index on created_at.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "wf30",
+      "prompt": "Brainstorm five names for a podcast about architecture.",
+      "expect": "no-fire"
+    }
+  ]
+}

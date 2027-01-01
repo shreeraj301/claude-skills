@@ -1,0 +1,155 @@
+{
+  "skill": "squeeze",
+  "prompts": [
+    {
+      "id": "sq01",
+      "prompt": "Sweep our pricing page from 1920px down to 320px and find where the layout breaks.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq02",
+      "prompt": "There is horizontal overflow on tablet widths around 800px. Find the exact failing widths and CSS cause.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq03",
+      "prompt": "Check this page for responsive layout bugs, overlapping elements, and clipped text across viewport sizes.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq04",
+      "prompt": "Run a responsive width sweep on localhost:3000 and list every width range where cards overlap or overflow.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq05",
+      "prompt": "My navbar clips on narrow desktop screens between 1024 and 1280px. Measure the failing widths.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq06",
+      "prompt": "Test this webpage at every width from desktop to 320px mobile for horizontal scroll and text truncation.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq07",
+      "prompt": "After I fix the flex-wrap rule, re-test the responsive sweep to verify zero layout collisions.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq08",
+      "prompt": "Find responsive CSS breakage between standard breakpoints on our marketing landing page.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq09",
+      "prompt": "Audit this page for squeezed columns, awkward wrapping, and off-screen elements when resizing the viewport.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq10",
+      "prompt": "Can you sweep this URL from 1920 to 320 px and tell me the exact pixel range where the sidebar overlaps?",
+      "expect": "fire"
+    },
+    {
+      "id": "sq11",
+      "prompt": "We have a responsive bug that only shows up around 768px to 820px. Measure and diagnose the CSS cause.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq12",
+      "prompt": "Check if any buttons or headings clip or overflow horizontally when resizing down to 320px.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq13",
+      "prompt": "Run an exhaustive responsive layout check on this HTML page and name the failing widths.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq14",
+      "prompt": "Scan our dashboard CSS for responsive overflow and overlapping grid items across viewport widths.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq15",
+      "prompt": "Measure responsive layout defects across screen widths and verify my CSS patch fixes them.",
+      "expect": "fire"
+    },
+    {
+      "id": "sq16",
+      "prompt": "Write an honest portfolio case study for my mobile banking redesign.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq17",
+      "prompt": "Verify that every quote in our research report appears verbatim in the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq18",
+      "prompt": "Turn my vibe-coded prototype into a developer handoff with a Playwright acceptance test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq19",
+      "prompt": "Audit what happens when a user clicks Back on every step of our checkout flow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq20",
+      "prompt": "Check if an AI browser agent can navigate our app through the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq21",
+      "prompt": "Check this PR diff for design token misuse and visual drift from our component library.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq22",
+      "prompt": "List all loading, empty, error, and offline states needed for this Figma screen.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq23",
+      "prompt": "Record in .taste-lock/ that we rejected neon gradients on hero banners.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq24",
+      "prompt": "Optimize this SQL join query for faster reporting.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq25",
+      "prompt": "Write unit tests for my Python date parser.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq26",
+      "prompt": "Compress these PNG images into WebP format.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq27",
+      "prompt": "How do I configure CORS headers in Cloudflare Workers?",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq28",
+      "prompt": "Summarize this PDF contract into five bullet points.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq29",
+      "prompt": "Translate our onboarding emails into Spanish.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sq30",
+      "prompt": "Set up ESLint and Prettier in a TypeScript monorepo.",
+      "expect": "no-fire"
+    }
+  ]
+}

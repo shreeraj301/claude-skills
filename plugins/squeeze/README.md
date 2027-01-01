@@ -67,6 +67,14 @@ Needs Node 20+, Python 3.9+ and Playwright with Chromium in the project you run 
 
 [phonefix](https://github.com/kp6801-ai/phonefix) and [mobile-ux-fixer](https://github.com/mediawave-dev/mobile-ux-fixer) test a fixed set of device widths. Emil Kowalski's [break-ui](https://github.com/emilkowalski/skills/tree/main/skills/break-ui) stress-tests components with worst-case data. squeeze sweeps the whole width range and measures every failure in between. It does not audit navigation, tokens or content; pair it with [wayfind](../wayfind/README.md) for navigation.
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.1.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`SQ-G1`, `SQ-P1`, `SQ-P2`, `SQ-P7`), real browser eval on Google Chrome across 7 fixture scenarios with 5 to 0 hard ranges on repair and 0 form attempts/navigations (`SQ-G5`, `SQ-G9`), Chromium Design Track audit on `squeeze-strip.html` at 1440 and 390 px (`SQ-D1`: 0 console errors, 0 sideways scroll, 16px body, 1 small target on range slider), simulated triggering and first-sentence check 30 of 30 (`SQ-G3`, `SQ-P4`), and 3 uncached repeat runs at temp 0.4 (`SQ-G11`, 566-char spread). Blind two-model-family comparison (`SQ-G6`): Grader A 5 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 4 of 5 on both (7 of 10 agreement, 3 disagreements logged for review).
+- **Tested on:** Linux, Node 24, Python 3, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, real phones, screen readers, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/squeeze/SKILL.md`](skills/squeeze/SKILL.md): the workflow
@@ -74,6 +82,8 @@ Needs Node 20+, Python 3.9+ and Playwright with Chromium in the project you run 
 - [`skills/squeeze/scripts/`](skills/squeeze/scripts): sweep, checks, CI gate, report and video builders, static fallback
 - [`tests/`](tests): fixtures and evaluation scripts
 - [`skills/squeeze/CHANGELOG.md`](skills/squeeze/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 
