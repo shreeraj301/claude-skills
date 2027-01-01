@@ -1,0 +1,155 @@
+{
+  "skill": "craft-gate",
+  "prompts": [
+    {
+      "id": "cg01",
+      "prompt": "Audit this AI-generated BillingModal.tsx for fake click handlers, Lorem ipsum, and focus traps before I open a PR.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg02",
+      "prompt": "Review these vibe-coded React components for dead buttons, console.log handlers, and visual slop before merge.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg03",
+      "prompt": "Check src/features/onboarding for clickable divs without keyboard handlers, outline-none, and h-screen traps.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg04",
+      "prompt": "Scan our agent-built frontend PR for placeholder copy, visible TODOs in JSX, and fake setTimeout loading delays.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg05",
+      "prompt": "Run a design-engineering craft check on these AI-written components to catch z-[9999], transition-all, and dead href='#'.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg06",
+      "prompt": "Before we merge this AI-generated dashboard, check if any buttons have empty onClick={() => {}} or alert() stubs.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg07",
+      "prompt": "Audit src/components/Hero.tsx for AI visual-slop tells like purple blur-3xl blobs and animate-bounce CTAs.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg08",
+      "prompt": "Check our new frontend components for fake interactivity and leaked John Doe / Acme Corp demo data.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg09",
+      "prompt": "Do a pre-merge code review of these AI-generated UI components for keyboard access, focus rings, and stubbed handlers.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg10",
+      "prompt": "Scan these TSX and CSS files for craft blockers like 100vh clipping, !important hacks, and index-keyed interactive lists.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg11",
+      "prompt": "The coding agent built five screens overnight. Audit the component code for fake wiring and placeholder copy before merge.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg12",
+      "prompt": "Check this frontend PR for dead links, empty onSubmit handlers, and stripped focus outlines.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg13",
+      "prompt": "Review this React settings page for vibe-coded UI engineering bugs and separate mechanical fixes from product decisions.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg14",
+      "prompt": "Run craft-gate on src/components/PricingTable.tsx to catch placeholder data and layout-thrashing transitions.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg15",
+      "prompt": "Inspect these AI-generated Vue and HTML components for stubbed event handlers, visible FIXMEs, and extreme z-index values.",
+      "expect": "fire"
+    },
+    {
+      "id": "cg16",
+      "prompt": "Scan our shared components and tokens to generate an agent-ready DESIGN-SYSTEM-MAP.md.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg17",
+      "prompt": "Compare this PR's colors and spacing against our design tokens to see if it's token drift or a new pattern.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg18",
+      "prompt": "Sweep this live URL from 1920px down to 320px in a real browser to find responsive overflow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg19",
+      "prompt": "Generate a complete state matrix of loading, empty, error, and offline states for this screen.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg20",
+      "prompt": "Test whether a browser agent can read our accessibility tree and complete checkout.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg21",
+      "prompt": "Audit our app's navigation history, Back button behavior, and modal URLs.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg22",
+      "prompt": "Verify that every user quote in our research deck appears verbatim in the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg23",
+      "prompt": "Log our decision to keep sharp 4px corners and reject pill buttons in our taste journal.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg24",
+      "prompt": "Hand off this prototype to engineering with a spec and Playwright test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg25",
+      "prompt": "Interview me to write a portfolio case study about my design work.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg26",
+      "prompt": "Refactor our Python ETL pipeline to batch S3 uploads concurrently.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg27",
+      "prompt": "Debug why our Redis connection pool times out under load in production.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg28",
+      "prompt": "Write a Dockerfile for our Go microservice with a distroless final stage.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg29",
+      "prompt": "Summarize the key takeaways from our Q3 customer churn spreadsheet.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "cg30",
+      "prompt": "Set up OAuth2 PKCE login flow in our backend API.",
+      "expect": "no-fire"
+    }
+  ]
+}
