@@ -1,0 +1,20 @@
+{
+  "name": "bet-check",
+  "version": "1.0.0",
+  "description": "Audits feature pitches and discovery briefs for solution-first framing, uncited user claims, missing kill criteria, single-option bias, and vanity metrics. Use before deciding to build.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "product-discovery",
+    "product-decisions",
+    "assumptions",
+    "rat",
+    "ux-research"
+  ]
+}
