@@ -1,0 +1,92 @@
+{
+  "command": [
+    "python3",
+    "scripts/audit_bet.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p1-solution-first.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_PROBLEM_STATEMENT",
+        "MISSING_KILL_CRITERIA",
+        "SINGLE_OPTION_BIAS",
+        "VANITY_METRIC_ONLY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p2-uncited-claims.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UNCITED_USER_CLAIM"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p3-no-kill-single-opt.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_KILL_CRITERIA",
+        "SINGLE_OPTION_BIAS"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p4-vanity-only.md",
+      "kind": "planted",
+      "expect_hard": [
+        "VANITY_METRIC_ONLY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p5-all-defects.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_PROBLEM_STATEMENT",
+        "UNCITED_USER_CLAIM",
+        "MISSING_KILL_CRITERIA",
+        "SINGLE_OPTION_BIAS",
+        "VANITY_METRIC_ONLY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c1-clean-export.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c2-clean-onboarding.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c3-clean-permissions.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c4-clean-search.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c5-clean-billing.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l1-hypothesis-framed.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l2-cited-sweeping.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l3-paired-metrics.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l4-inline-labels.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l5-explicit-assumption-prefix.md",
+      "kind": "lookalike"
+    }
+  ]
+}
