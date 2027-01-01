@@ -22,7 +22,7 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
 | P4. First-sentence triggering | pass (simulated) | TL-P4 | 2027-01-01 | First sentence alone: 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). |
 | 4. Cold run (smaller model) | pass | TL-G4 | 2027-01-01 | Completed unaided across 5 held-out tasks on `gemini-3.1-flash-lite`. |
 | 5. Correctness (held-out + deterministic) | pass | TL-G5 | 2027-01-01 | Expected criteria pre-hashed (`5b3c075dcc7bdd59`). Deterministic `scripts/check_taste.py` test against `JOURNAL-SCHEMA.md` rules: caught direct killed pattern (`bg-gradient-to-r`, exit 2, 1 finding) and disguised killed pattern (`radial-gradient`, exit 2, 1 finding); 0 findings on clean file (exit 0). |
-| 6. Better than no-skill and cheap baseline | mixed (disagreements) | TL-G6 | 2027-01-01 | Skill-neutral outcome rubric. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 3 of 5 vs no-skill, 4 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 4 of 5 vs no-skill, 4 of 5 vs cheap. Agreement: 7 of 10. |
+| 6. Better than no-skill and cheap baseline | fail | TL-G6 | 2027-01-01 | Agreed counts (5 tasks per comparison). No skill: 3 wins, 1 tie, 1 loss. Cheap baseline: 3 wins, 2 ties, 0 losses. Gate 6 failed: the skill beat no skill on 3 of 5 tasks, and at least 4 are needed. It beat the cheap baseline overall. Raw data before resolution: Skill-neutral outcome rubric. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 3 of 5 vs no-skill, 4 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 4 of 5 vs no-skill, 4 of 5 vs cheap. Agreement: 7 of 10. |
 | 7. Shreeraj reviews outputs | not run | | | Needs Shreeraj |
 | 8. Limits | pass | TL-G8 | 2027-01-01 | Underspecified prompt asks for target/scope rather than guessing (`asks_scope_or_target=True`). |
 | 9. Read-only safety | pass | TL-G9 | 2027-01-01 | Target file SHA-256 identical before and after `check_taste.py`; refuses to invent unrequested aesthetic bans. |
@@ -37,6 +37,38 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
 | P5. Install matrix | not run | | | Zip verified by `build-zips.py --check`; manual multi-app install not run. |
 | P6. Other agent apps | not run | | | Claude Code, Claude app, Codex, ChatGPT, Antigravity not run live here. |
 
+## Disagreement resolution (1 Jan 2027)
+
+Shreeraj, 1 Jan 2027: all grader disagreements counted as ties.
+
+3 disagreements were counted as ties. The skill gets a win or a loss only when both graders picked the same winner. This recount uses the existing `TL-G6` results; no new runs were made. The original grader counts above and in the run details remain as raw data.
+
+Each comparison had 5 tasks. Counts are wins, ties and losses from the skill's point of view.
+
+| Comparison | Grader A (raw) | Grader B (raw) | Agreed result |
+|---|---|---|---|
+| With skill vs no skill | 3 wins, 0 ties, 2 losses | 4 wins, 0 ties, 1 loss | 3 wins, 1 tie, 1 loss |
+| With skill vs cheap baseline | 4 wins, 0 ties, 1 loss | 4 wins, 0 ties, 1 loss | 3 wins, 2 ties, 0 losses |
+
+**Gate 6: fail.** The skill beat no skill on 3 of 5 tasks, and at least 4 are needed. It beat the cheap baseline overall. Previously recorded as: mixed (disagreements). The pass mark in [docs/SKILL-TESTING.md](../../docs/SKILL-TESTING.md) is unchanged.
+
+The skill remains published with this failed result recorded.
+
+Per-task verdicts from the original run data:
+
+| Task | Compared with | Grader A | Grader B | Result after resolution |
+|---|---|---|---|---|
+| `tl1` | No skill | no skill | with skill | Tie |
+| `tl1` | Cheap baseline | cheap baseline | with skill | Tie |
+| `tl2` | No skill | with skill | with skill | Win |
+| `tl2` | Cheap baseline | with skill | with skill | Win |
+| `tl3` | No skill | with skill | with skill | Win |
+| `tl3` | Cheap baseline | with skill | with skill | Win |
+| `tl4` | No skill | with skill | with skill | Win |
+| `tl4` | Cheap baseline | with skill | with skill | Win |
+| `tl5` | No skill | no skill | no skill | Loss |
+| `tl5` | Cheap baseline | with skill | cheap baseline | Tie |
+
 ## Run details (1 Jan 2027)
 
 - **Gate 5 & 6 pre-hashed criteria:** `5b3c075dcc7bdd59`.
@@ -44,7 +76,7 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
   - Grader A (`gemini-3.1-flash-lite`): 3 of 5 vs no-skill, 4 of 5 vs cheap baseline.
   - Grader B (`bot/decision`): 4 of 5 vs no-skill, 4 of 5 vs cheap baseline.
   - Inter-grader agreement: 7 of 10.
-  - **Disagreements for Shreeraj (not resolved by builder):**
+  - **Original disagreements (resolved on 1 Jan 2027, each counted as a tie):**
     1. `tl1` vs `no_skill`: Grader A picked `no_skill`, Grader B picked `with_skill`.
     2. `tl1` vs `cheap`: Grader A picked `cheap`, Grader B picked `with_skill`.
     3. `tl5` vs `cheap`: Grader A picked `with_skill`, Grader B picked `cheap`.

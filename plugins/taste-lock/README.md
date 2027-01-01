@@ -66,9 +66,10 @@ The scanner needs Python 3.9+ and nothing else. **On Claude.ai** (no shell, no s
 
 ## Testing and limits
 
-Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.1.0, standard `docs/SKILL-TESTING.md` draft 0.6).
+Automated tests logged in [TESTLOG.md](TESTLOG.md) (v1.1.0, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package, spec, and portability checks (`TL-G1`, `TL-P1`, `TL-P2`, `TL-P7`), deterministic `scripts/check_taste.py` catching direct and disguised killed patterns with 0 clean false positives and 3x identical hashes (`TL-G5`, `TL-G9`, `TL-G11`), simulated triggering and first-sentence check 30 of 30 (`TL-G3`, `TL-P4`), and 3 uncached LLM repeat runs at temp 0.4 (324-char spread). Blind two-model-family comparison (`TL-G6`): Grader A 3 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 4 of 5 on both (7 of 10 agreement, 3 disagreements logged for review).
+- **Verified:** Package, spec, and portability checks (`TL-G1`, `TL-P1`, `TL-P2`, `TL-P7`), deterministic `scripts/check_taste.py` catching direct and disguised killed patterns with 0 clean false positives and 3x identical hashes (`TL-G5`, `TL-G9`, `TL-G11`), simulated triggering and first-sentence check 30 of 30 (`TL-G3`, `TL-P4`), and 3 uncached LLM repeat runs at temp 0.4 (324-char spread).
+- **Gate 6 (TL-G6): failed.** Each comparison used 5 tasks. Against no skill: 3 wins, 1 tie, 1 loss. Against cheap baseline: 3 wins, 2 ties, 0 losses. 3 disagreements counted as ties, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 3 of 5 vs no skill, 4 of 5 vs cheap baseline. Raw wins for Grader B: 4 of 5 vs no skill, 4 of 5 vs cheap baseline. Graders agreed on 7 of 10.
 - **Tested on:** Linux, Python 3 stdlib, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Live Claude Code PostToolUse hook run, Claude-family live runs, Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
 

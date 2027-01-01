@@ -62,7 +62,8 @@ With the Figma MCP connected it reads the frame directly; otherwise it asks once
 
 Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package and spec checks (`SS-G1`, `SS-P1`, `SS-P2`), simulated triggering and first-sentence check 30 of 30 (`SS-G3`, `SS-P4`), 5 held-out screen specs (`SS-G5`), blind two-model-family comparison (`SS-G6`: Grader A 5 of 5 on both, Grader B 4 of 5 vs no-skill and 5 of 5 vs cheap, 9 of 10 agreement, 1 disagreement logged for review), read-only spec safety (`SS-G9`), and 3 uncached repeat runs at temp 0.4 (`SS-G11`, 35-char spread).
+- **Verified:** Package and spec checks (`SS-G1`, `SS-P1`, `SS-P2`), simulated triggering and first-sentence check 30 of 30 (`SS-G3`, `SS-P4`), 5 held-out screen specs (`SS-G5`), read-only spec safety (`SS-G9`), and 3 uncached repeat runs at temp 0.4 (`SS-G11`, 35-char spread).
+- **Gate 6 (SS-G6): passed.** Each comparison used 5 tasks. Against no skill: 4 wins, 1 tie, 0 losses. Against cheap baseline: 5 wins, 0 ties, 0 losses. 1 disagreement counted as a tie, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 5 of 5 vs no skill, 5 of 5 vs cheap baseline. Raw wins for Grader B: 4 of 5 vs no skill, 5 of 5 vs cheap baseline. Graders agreed on 9 of 10.
 - **Tested on:** Linux, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Figma MCP canvas rendering, Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
 
