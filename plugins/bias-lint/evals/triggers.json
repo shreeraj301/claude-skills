@@ -1,0 +1,155 @@
+{
+  "skill": "bias-lint",
+  "prompts": [
+    {
+      "id": "BL-01",
+      "should_fire": true,
+      "prompt": "Audit my UX survey questions for leading wording and double-barreled items before I send it out."
+    },
+    {
+      "id": "BL-02",
+      "should_fire": true,
+      "prompt": "Check this recruitment screener to see if it gives away the qualifying answers."
+    },
+    {
+      "id": "BL-03",
+      "should_fire": true,
+      "prompt": "Review my user interview guide for Mom Test violations and hypothetical questions."
+    },
+    {
+      "id": "BL-04",
+      "should_fire": true,
+      "prompt": "Can you lint this questionnaire for imbalanced Likert scales and overlapping age ranges?"
+    },
+    {
+      "id": "BL-05",
+      "should_fire": true,
+      "prompt": "Before we field our onboarding survey, check if any questions are biased or loaded."
+    },
+    {
+      "id": "BL-06",
+      "should_fire": true,
+      "prompt": "Fix the closed yes/no questions in this discovery interview script so they ask about past behavior."
+    },
+    {
+      "id": "BL-07",
+      "should_fire": true,
+      "prompt": "Look at these 12 survey items and flag anything that asks two things at once."
+    },
+    {
+      "id": "BL-08",
+      "should_fire": true,
+      "prompt": "Our screener is attracting fake testers. Audit the screener questions and rewrite the giveaways."
+    },
+    {
+      "id": "BL-09",
+      "should_fire": true,
+      "prompt": "Check if our post-signup survey has leading phrasing or broken response buckets."
+    },
+    {
+      "id": "BL-10",
+      "should_fire": true,
+      "prompt": "Run a bias check on this draft customer interview discussion guide."
+    },
+    {
+      "id": "BL-11",
+      "should_fire": true,
+      "prompt": "Audit this NPS follow-up questionnaire for loaded adjectives and missing opt-outs."
+    },
+    {
+      "id": "BL-12",
+      "should_fire": true,
+      "prompt": "We drafted a participant screener for a banking study. Check it for bias and giveaway phrasing."
+    },
+    {
+      "id": "BL-13",
+      "should_fire": true,
+      "prompt": "Rewrite the hypothetical 'would you pay' questions in my discovery guide into behavioral recall prompts."
+    },
+    {
+      "id": "BL-14",
+      "should_fire": true,
+      "prompt": "Check these frequency ranges (1-3, 3-5, 5-10) and rating scales in our UX survey."
+    },
+    {
+      "id": "BL-15",
+      "should_fire": true,
+      "prompt": "Pre-flight check this research questionnaire for wording bias before we launch it."
+    },
+    {
+      "id": "BL-16",
+      "should_fire": false,
+      "prompt": "Check if the quotes in my research summary actually match the interview transcripts."
+    },
+    {
+      "id": "BL-17",
+      "should_fire": false,
+      "prompt": "Write a portfolio case study based on my redesign of the checkout flow."
+    },
+    {
+      "id": "BL-18",
+      "should_fire": false,
+      "prompt": "Audit this landing page for responsive overflow from 1920px down to 320px."
+    },
+    {
+      "id": "BL-19",
+      "should_fire": false,
+      "prompt": "Check our React PR for design-system token drift."
+    },
+    {
+      "id": "BL-20",
+      "should_fire": false,
+      "prompt": "Generate all empty, loading, and error states for the billing settings screen."
+    },
+    {
+      "id": "BL-21",
+      "should_fire": false,
+      "prompt": "Audit our app navigation and browser Back button behavior."
+    },
+    {
+      "id": "BL-22",
+      "should_fire": false,
+      "prompt": "Transcribe this MP4 video of a user interview into a VTT file."
+    },
+    {
+      "id": "BL-23",
+      "should_fire": false,
+      "prompt": "Calculate the statistical significance of our A/B test conversion rates in Python."
+    },
+    {
+      "id": "BL-24",
+      "should_fire": false,
+      "prompt": "Write a SQL query to find users who churned after 14 days."
+    },
+    {
+      "id": "BL-25",
+      "should_fire": false,
+      "prompt": "Draft a cold email inviting beta users to a 30-minute call."
+    },
+    {
+      "id": "BL-26",
+      "should_fire": false,
+      "prompt": "Summarize these 10 customer support tickets into top bug categories."
+    },
+    {
+      "id": "BL-27",
+      "should_fire": false,
+      "prompt": "Turn this Figma prototype into a developer handoff spec with a Playwright test."
+    },
+    {
+      "id": "BL-28",
+      "should_fire": false,
+      "prompt": "Check if my web app accessibility tree is readable by AI browser agents."
+    },
+    {
+      "id": "BL-29",
+      "should_fire": false,
+      "prompt": "Create a Postgres migration to add a survey_responses table."
+    },
+    {
+      "id": "BL-30",
+      "should_fire": false,
+      "prompt": "Proofread this blog post about our Q4 product launch for typos."
+    }
+  ]
+}
