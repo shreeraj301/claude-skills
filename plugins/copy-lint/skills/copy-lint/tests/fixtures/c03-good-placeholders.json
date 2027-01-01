@@ -1,0 +1,4 @@
+{
+  "deleted_one": "Deleted {count} file from {workspace}.",
+  "deleted_many": "Deleted {count} files from {workspace}."
+}
