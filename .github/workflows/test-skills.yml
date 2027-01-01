@@ -17,5 +17,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+      # On pushes to main, the "Build and release skill zips" workflow rebuilds dist/ in a
+      # separate [skip ci] commit, so the pushed commit can carry stale zips. Rebuild them
+      # here first so this job tests the skills, not the race. PRs still check zip freshness.
+      - name: Rebuild zips in the runner (push only)
+        if: github.event_name != 'pull_request'
+        run: python scripts/build-zips.py
       - name: Run unified skill test runner (quick + deterministic unit tests)
         run: python scripts/test-skills.py --quick
