@@ -1,0 +1,155 @@
+{
+  "skill": "dark-check",
+  "prompts": [
+    {
+      "id": "dc01",
+      "prompt": "Audit our app in dark mode and find any text that becomes unreadable or fails WCAG contrast.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc02",
+      "prompt": "Half our cards stay bright white when the OS switches to dark mode. Find every stuck-light surface.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc03",
+      "prompt": "Check if our form input borders vanish below 3:1 contrast in dark mode.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc04",
+      "prompt": "Render localhost:3000 in both light and dark themes and report contrast regressions.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc05",
+      "prompt": "Our SVG icons disappear on dark backgrounds because of hardcoded dark fills. Scan the page in dark mode.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc06",
+      "prompt": "The AI restyled our SaaS dashboard and dark mode lost its body copy. Audit dark mode contrast.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc07",
+      "prompt": "Check WCAG 1.4.3 and 1.4.11 contrast in prefers-color-scheme: dark for our settings page.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc08",
+      "prompt": "Find hardcoded bg-white and text-gray-900 classes that break dark theme.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc09",
+      "prompt": "Compare light and dark theme renders on our pricing page to catch invisible text and white flashbang panels.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc10",
+      "prompt": "Run a dark mode QA sweep with --dark-class dark on our Tailwind app.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc11",
+      "prompt": "Verify our dark mode inputs and selects still have visible 3:1 boundaries against the dark card surface.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc12",
+      "prompt": "Check whether our page actually adapts when prefers-color-scheme: dark is enabled.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc13",
+      "prompt": "Find dark-on-dark inline SVG icons and low-contrast muted labels in dark mode.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc14",
+      "prompt": "After switching to CSS custom properties for dark theme, re-verify zero dark-mode contrast failures.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc15",
+      "prompt": "Audit dark mode readability on our code blocks and tables.",
+      "expect": "fire"
+    },
+    {
+      "id": "dc16",
+      "prompt": "Press Tab through the checkout page and find keyboard traps and invisible focus rings.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc17",
+      "prompt": "Check if our CSS marquee animation stops under prefers-reduced-motion: reduce.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc18",
+      "prompt": "Sweep our landing page from 1920px to 320px for horizontal overflow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc19",
+      "prompt": "Test whether browser Back restores scroll position and filter state.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc20",
+      "prompt": "Check why an AI browser agent cannot click our icon buttons in the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc21",
+      "prompt": "Review this PR diff against our design-system tokens.json for token drift.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc22",
+      "prompt": "Write a state sheet of all empty, loading, error, and offline states for the inbox screen.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc23",
+      "prompt": "Verify these interview quotes against the raw research transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc24",
+      "prompt": "Create a developer handoff package from this prototype with a Playwright test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc25",
+      "prompt": "Interview me about my recent work to draft a portfolio case study.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc26",
+      "prompt": "Record our approved and rejected UI taste decisions so future prompts respect them.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc27",
+      "prompt": "Write a Python script to convert PNG screenshots to WebP.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc28",
+      "prompt": "Design a brand color palette from scratch for a fintech startup.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc29",
+      "prompt": "Fix the Docker build failing on npm ci in GitHub Actions.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dc30",
+      "prompt": "Summarize the quarterly revenue numbers from this CSV.",
+      "expect": "no-fire"
+    }
+  ]
+}
