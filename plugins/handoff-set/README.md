@@ -74,6 +74,14 @@ Browser mode needs Node 20+, Playwright, Playwright Test and Chromium (`npm i -D
 
 [dev-handoff](https://github.com/ishaksyed1905/dev-handoff-skill) is an adjacent inspection workflow and [screen-by-screen](https://github.com/KondratevDenis/screen-by-screen) does measured design review. handoff-set focuses on separating real from mock data and turning the approved prototype into an acceptance test.
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`HS-G1`, `HS-P1`, `HS-P2`, `HS-P7`), real browser eval on Google Chrome at 1440 and 390 px with 148 self-assertions, 6 paired drift snags, and 0 writes (`HS-G5`, `HS-G9`), simulated 30-prompt triggering and first-sentence check 29 of 30 (`HS-G3`, `HS-P4`), and 3 uncached repeat runs at temp 0.4 (`HS-G11`, 607-char spread). Blind two-model-family comparison (`HS-G6`): Grader A 4 of 5 vs no-skill and 3 of 5 vs cheap; Grader B 4 of 5 vs no-skill and 5 of 5 vs cheap (6 of 10 agreement, 4 disagreements logged for review).
+- **Tested on:** Linux, Node 24, Python 3, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/handoff-set/SKILL.md`](skills/handoff-set/SKILL.md): the workflow
@@ -81,6 +89,8 @@ Browser mode needs Node 20+, Playwright, Playwright Test and Chromium (`npm i -D
 - [`skills/handoff-set/scripts/`](skills/handoff-set/scripts): source scan, browser inventory, click-through, spec generator, match check and report builder
 - [`tests/`](tests): fixture server and evaluation scripts
 - [`skills/handoff-set/CHANGELOG.md`](skills/handoff-set/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 

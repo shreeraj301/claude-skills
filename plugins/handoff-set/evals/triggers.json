@@ -1,0 +1,155 @@
+{
+  "skill": "handoff-set",
+  "prompts": [
+    {
+      "id": "hs01",
+      "prompt": "I built a vibe-coded React prototype and need to hand it off to our frontend engineers.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs02",
+      "prompt": "Turn this coded Next.js prototype into a proper developer handoff package with tokens and states.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs03",
+      "prompt": "Audit my coded prototype to separate real API calls from mock data and dead buttons before engineering takes over.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs04",
+      "prompt": "Generate a Playwright acceptance test and screen inventory from this approved web prototype.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs05",
+      "prompt": "Engineers are asking what is actually built vs stubbed in this prototype. Make a handoff spec.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs06",
+      "prompt": "Create a developer handoff from my Lovable/v0 prototype showing every screen, state, and design token.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs07",
+      "prompt": "Can you inspect this prototype repo and list all screens, mock data, dead controls, and a replayable acceptance test?",
+      "expect": "fire"
+    },
+    {
+      "id": "hs08",
+      "prompt": "Package this coded prototype for engineering handoff so they don't copy my scaffolding.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs09",
+      "prompt": "Build a handoff bundle for this coded web app prototype with desktop and mobile acceptance checks.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs10",
+      "prompt": "My prototype is approved by stakeholders. Turn it into a construction spec and Playwright contract for devs.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs11",
+      "prompt": "Extract the real tokens, screen states, and stubbed flows from this coded prototype for developer handoff.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs12",
+      "prompt": "I need a developer handoff from a coded prototype, including which buttons are just placeholders.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs13",
+      "prompt": "Document every route, state, mock dataset, and token in this prototype so engineers can rebuild it cleanly.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs14",
+      "prompt": "Prepare a handoff set for our engineering team from this coded web prototype.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs15",
+      "prompt": "Compare the engineers' new build against our coded prototype acceptance spec to find visual drift.",
+      "expect": "fire"
+    },
+    {
+      "id": "hs16",
+      "prompt": "Write a portfolio UX case study about my checkout redesign.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs17",
+      "prompt": "Check if our user research summary paraphrased quotes from the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs18",
+      "prompt": "Sweep this landing page from 1920px to 320px to find horizontal overflow and clipped text.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs19",
+      "prompt": "Test what the browser Back button does on every step of our settings flow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs20",
+      "prompt": "Test whether an AI browser agent can complete checkout using only the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs21",
+      "prompt": "Review this PR diff for hardcoded colors and design system token drift.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs22",
+      "prompt": "Turn this single Figma screenshot into a sheet of loading, empty, error, and offline states.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs23",
+      "prompt": "Update our .taste-lock/ journal to ban pill badges on cards.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs24",
+      "prompt": "Write a Python script to convert CSV files to JSON.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs25",
+      "prompt": "Explain how CSS Grid auto-fit works.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs26",
+      "prompt": "Set up a GitHub Actions workflow to run pytest on pull requests.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs27",
+      "prompt": "Help me write a cold email to a design agency.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs28",
+      "prompt": "Summarize the differences between REST and GraphQL.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs29",
+      "prompt": "Debug this PostgreSQL query that is doing a full table scan.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "hs30",
+      "prompt": "Draft release notes for version 2.4 of our mobile app.",
+      "expect": "no-fire"
+    }
+  ]
+}
