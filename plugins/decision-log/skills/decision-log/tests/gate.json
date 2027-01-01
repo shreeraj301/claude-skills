@@ -1,0 +1,119 @@
+{
+  "command": [
+    "python3",
+    "scripts/check_ddr.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p01-missing-header.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_HEADER_FIELDS"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p02-invalid-status.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_HEADER_FIELDS"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p03-tbd-decision.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_PROBLEM_OR_DECISION"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p04-one-alternative.md",
+      "kind": "planted",
+      "expect_hard": [
+        "INSUFFICIENT_ALTERNATIVES"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p05-alt-no-reason.md",
+      "kind": "planted",
+      "expect_hard": [
+        "INSUFFICIENT_ALTERNATIVES"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p06-weasel-evidence.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UNGROUNDED_CLAIM"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p07-untagged-evidence.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UNGROUNDED_CLAIM"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p08-no-tradeoffs.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_TRADEOFFS"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p09-vague-revisit.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_REVERSAL_TRIGGER"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p10-missing-revisit.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_REVERSAL_TRIGGER"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c01-drawer.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c02-proposed.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c03-superseded.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c04-reverted.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c05-alt-headings.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l01-word-tbd-in-revisit-not-decision.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l02-assumption-only-tagged.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l03-three-alternatives.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l04-verified-support-ticket.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l05-plain-header-no-bold.md",
+      "kind": "lookalike"
+    }
+  ]
+}
