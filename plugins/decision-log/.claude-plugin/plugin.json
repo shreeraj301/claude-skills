@@ -1,0 +1,20 @@
+{
+  "name": "decision-log",
+  "version": "1.0.0",
+  "description": "Extracts and audits lightweight Design Decision Records from threads, notes, or PRs, checking rationale, rejected options, evidence, and reversal triggers. Use to document or check design decisions.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "design-decisions",
+    "ddr",
+    "design-rationale",
+    "documentation",
+    "design-writing"
+  ]
+}
