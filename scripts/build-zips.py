@@ -101,6 +101,15 @@ def build_zip_bytes(skill_dir: pathlib.Path) -> bytes:
     return buf.getvalue()
 
 
+def zip_content_map(raw: bytes) -> dict[str, bytes]:
+    """Return a deterministic map of archive member names to uncompressed bytes."""
+    with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
+        return {
+            info.filename: zf.read(info.filename)
+            for info in sorted(zf.infolist(), key=lambda item: item.filename)
+        }
+
+
 def verify_zip_bytes(raw: bytes, skill_name: str) -> None:
     with zipfile.ZipFile(io.BytesIO(raw), "r") as zf:
         bad = zf.testzip()
@@ -149,7 +158,7 @@ def main() -> int:
             if not out_path.is_file():
                 print(f"Missing {out_path}; run python scripts/build-zips.py", file=sys.stderr)
                 return 1
-            if out_path.read_bytes() != zip_bytes:
+            if zip_content_map(out_path.read_bytes()) != zip_content_map(zip_bytes):
                 print(f"Stale {out_path}; run python scripts/build-zips.py", file=sys.stderr)
                 return 1
             print(f"OK {out_path.relative_to(repo_root)} ({len(zip_bytes)} bytes)")
