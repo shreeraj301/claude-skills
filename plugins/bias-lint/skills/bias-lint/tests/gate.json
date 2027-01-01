@@ -1,0 +1,96 @@
+{
+  "command": [
+    "python3",
+    "scripts/lint_questions.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p1-leading-hypo.md",
+      "kind": "planted",
+      "expect_hard": [
+        "LEADING_PHRASING",
+        "HYPOTHETICAL_SPECULATION"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p2-double-barreled.md",
+      "kind": "planted",
+      "expect_hard": [
+        "DOUBLE_BARRELED"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p3-screener-giveaway.md",
+      "kind": "planted",
+      "expect_hard": [
+        "SCREENER_GIVEAWAY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p4-scales-ranges.md",
+      "kind": "planted",
+      "expect_hard": [
+        "IMBALANCED_SCALE",
+        "OVERLAPPING_RANGE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p5-interview-traps.md",
+      "kind": "planted",
+      "expect_hard": [
+        "CLOSED_INTERVIEW_TRAP",
+        "HYPOTHETICAL_SPECULATION"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p6-combined.md",
+      "kind": "planted",
+      "expect_hard": [
+        "LEADING_PHRASING",
+        "DOUBLE_BARRELED",
+        "SCREENER_GIVEAWAY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c1-clean-survey.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c2-clean-screener.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c3-clean-interview.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c4-clean-mixed.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c5-clean-likert.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l1-balanced-bipolar.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l2-screener-logistics.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l3-idioms-not-double.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l4-past-behavior-paid.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l5-closed-in-survey.md",
+      "kind": "lookalike"
+    }
+  ]
+}
