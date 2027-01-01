@@ -1,0 +1,155 @@
+{
+  "skill": "taste-lock",
+  "prompts": [
+    {
+      "id": "tl01",
+      "prompt": "Initialize a .taste-lock/ journal for this project so rejected UI patterns don't keep coming back.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl02",
+      "prompt": "Log in .taste-lock/ that we rejected neon gradients and pill badges, and approved 1px hairline borders.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl03",
+      "prompt": "Check my newly generated hero section against .taste-lock/ to make sure no rejected patterns snuck back in.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl04",
+      "prompt": "Load our project's .taste-lock/ journal of approved and rejected UI choices before building the new settings card.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl05",
+      "prompt": "Catch disguised versions of our killed UI patterns (like fake glassmorphism or subtle rainbow gradients) in this component.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl06",
+      "prompt": "We keep telling the AI not to use bouncing animations or drop-shadow cards. Record these rejections in a per-project taste journal.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl07",
+      "prompt": "Audit src/components/Pricing.tsx against .taste-lock/rules.json for any recurring rejected design patterns.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl08",
+      "prompt": "Add a LOCKED entry to .taste-lock/ for our editorial serif headings and a KILLED entry for floating chat bubbles.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl09",
+      "prompt": "Run a post-generation check against our .taste-lock/ journal before we commit this UI.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl10",
+      "prompt": "Keep a per-project journal of our approved and rejected UI taste decisions so future sessions respect them.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl11",
+      "prompt": "Check if this new modal reintroduces any UI choices we previously killed in .taste-lock/.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl12",
+      "prompt": "Review .taste-lock/journal.md and verify our new dashboard doesn't violate any rejected patterns.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl13",
+      "prompt": "I want to lock our warm cream palette and kill purple SaaS gradients in this repo's taste journal.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl14",
+      "prompt": "Detect if the AI disguised a rejected pattern we logged in .taste-lock/ under a different class name.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl15",
+      "prompt": "Update .taste-lock/ to revoke our old ban on sticky headers and lock our new compact header style.",
+      "expect": "fire"
+    },
+    {
+      "id": "tl16",
+      "prompt": "Write a portfolio case study for my checkout redesign.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl17",
+      "prompt": "Verify that all quotes in our research synthesis match the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl18",
+      "prompt": "Turn this coded prototype into a developer handoff with tokens and a Playwright spec.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl19",
+      "prompt": "Sweep this landing page from 1920px to 320px for responsive overflow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl20",
+      "prompt": "Audit our web app's Back button behaviour and navigation clarity.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl21",
+      "prompt": "Test whether an AI browser agent can complete our signup flow via the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl22",
+      "prompt": "Check this PR diff against our codebase design tokens for spacing and color drift.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl23",
+      "prompt": "Turn this single Figma frame into a sheet of loading, empty, error, and offline states.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl24",
+      "prompt": "Write a Python decorator that retries a function on network errors.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl25",
+      "prompt": "Explain how WebSockets differ from Server-Sent Events.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl26",
+      "prompt": "Optimize this Dockerfile to reduce final image size.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl27",
+      "prompt": "Summarize this meeting transcript into action items.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl28",
+      "prompt": "Create a SQL query to find duplicate email addresses in a users table.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl29",
+      "prompt": "Write a Jest test for a debounce utility function.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "tl30",
+      "prompt": "Recommend three books about industrial design history.",
+      "expect": "no-fire"
+    }
+  ]
+}

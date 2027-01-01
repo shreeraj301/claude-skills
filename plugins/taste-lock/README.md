@@ -64,12 +64,22 @@ The scanner needs Python 3.9+ and nothing else. **On Claude.ai** (no shell, no s
    npx skills add shreeraj301/claude-skills --skill taste-lock
    ```
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.1.0, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`TL-G1`, `TL-P1`, `TL-P2`, `TL-P7`), deterministic `scripts/check_taste.py` catching direct and disguised killed patterns with 0 clean false positives and 3x identical hashes (`TL-G5`, `TL-G9`, `TL-G11`), simulated triggering and first-sentence check 30 of 30 (`TL-G3`, `TL-P4`), and 3 uncached LLM repeat runs at temp 0.4 (324-char spread). Blind two-model-family comparison (`TL-G6`): Grader A 3 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 4 of 5 on both (7 of 10 agreement, 3 disagreements logged for review).
+- **Tested on:** Linux, Python 3 stdlib, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Live Claude Code PostToolUse hook run, Claude-family live runs, Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/taste-lock/SKILL.md`](skills/taste-lock/SKILL.md): the workflow
 - [`skills/taste-lock/scripts/check_taste.py`](skills/taste-lock/scripts/check_taste.py): zero-dependency scanner, validator and Claude Code hook
 - [`skills/taste-lock/references/`](skills/taste-lock/references): journal schema, disguised-pattern signatures, regression audit, cross-tool setup
 - [`skills/taste-lock/CHANGELOG.md`](skills/taste-lock/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 
