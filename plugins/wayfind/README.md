@@ -69,6 +69,14 @@ The runner needs Node 20+, Python 3.9+ and Chromium through Playwright (`npm i -
 
 Use [state-sheet](../state-sheet/README.md) to design the states and [agent-legible](../agent-legible/README.md) to check whether AI agents can operate them. Visual review skills such as Hallmark cover how a screen looks; wayfind is scoped to a named human flow, what Back does, supporting copy, and before/after proof.
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.1.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`WF-G1`, `WF-P1`, `WF-P2`, `WF-P7`), unit suite plus real browser eval on Google Chrome at 1440 and 390 px across all 5 flow variants including bfcache off vs available (`WF-G5`, `WF-D1`), simulated triggering and first-sentence check 30 of 30 (`WF-G3`, `WF-P4`), read-only safety (`WF-G9`), and 3 uncached repeat runs at temp 0.4 (`WF-G11`, 622-char spread). Blind two-model-family comparison (`WF-G6`): Grader A 4 of 5 vs no-skill and 3 of 5 vs cheap; Grader B 5 of 5 on both (7 of 10 agreement, 3 disagreements logged for review).
+- **Tested on:** Linux, Node 24, Python 3, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, real phones, screen readers, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/wayfind/SKILL.md`](skills/wayfind/SKILL.md): the workflow
@@ -76,6 +84,8 @@ Use [state-sheet](../state-sheet/README.md) to design the states and [agent-legi
 - [`skills/wayfind/scripts/`](skills/wayfind/scripts): browser probe, HTML-only audit, text classifier and report builder
 - [`tests/`](tests): fixtures and evaluation scripts
 - [`skills/wayfind/CHANGELOG.md`](skills/wayfind/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 

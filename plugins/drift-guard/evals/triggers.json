@@ -1,0 +1,155 @@
+{
+  "skill": "drift-guard",
+  "prompts": [
+    {
+      "id": "dg01",
+      "prompt": "Check this PR diff against our codebase's design tokens and components to catch UI drift.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg02",
+      "prompt": "Review this vibe-coded screen for hardcoded hex colors, arbitrary spacing, and off-system components.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg03",
+      "prompt": "Audit our new billing page against peer screens and design tokens, and sort findings into misuse vs new pattern.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg04",
+      "prompt": "An AI coding tool just built three new modals. Check them for design system drift before we merge.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg05",
+      "prompt": "Scan our git diff for raw pixel values, rogue border radii, and one-off button styles that bypass our tokens.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg06",
+      "prompt": "Does this new React component drift from our existing design system tokens and peer screens?",
+      "expect": "fire"
+    },
+    {
+      "id": "dg07",
+      "prompt": "Review this AI-built UI pull request for token misuse vs genuine new patterns without needing a Figma file.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg08",
+      "prompt": "Run a design-system drift check on src/components/NewInvoice.tsx against our tokens.css.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg09",
+      "prompt": "We merged a few rushed frontend PRs. Audit the recent diff for color, typography, and spacing drift.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg10",
+      "prompt": "Check if this newly generated dashboard screen breaks our design tokens or duplicates existing components.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg11",
+      "prompt": "Triage the UI drift in this branch into token misuse vs intentional new pattern.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg12",
+      "prompt": "Audit this AI-generated settings page against our codebase's design system before merge.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg13",
+      "prompt": "Find hardcoded hex values and off-scale padding in this PR that should use our existing CSS variables.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg14",
+      "prompt": "Compare this new card component to our peer screens and design tokens to catch visual drift.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg15",
+      "prompt": "Check our vibe-coded frontend changes for design system drift.",
+      "expect": "fire"
+    },
+    {
+      "id": "dg16",
+      "prompt": "Help me write an honest UX case study for my portfolio.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg17",
+      "prompt": "Audit this research report against interview transcripts for misquoted users.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg18",
+      "prompt": "Turn this coded prototype into a developer handoff with a Playwright acceptance test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg19",
+      "prompt": "Sweep this page from 1920px to 320px to catch horizontal overflow and overlapping text.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg20",
+      "prompt": "Test what the Back button does on every step of our checkout flow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg21",
+      "prompt": "Test if an AI browser agent can complete signup using only the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg22",
+      "prompt": "Create a state sheet of loading, empty, error, and offline states from this Figma frame.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg23",
+      "prompt": "Update our .taste-lock/ journal to record that we rejected glassmorphism cards.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg24",
+      "prompt": "Write a Python script to scrape RSS feeds.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg25",
+      "prompt": "Explain how B-tree indexes work in SQLite.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg26",
+      "prompt": "Help me plan a 4-day itinerary for Kyoto.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg27",
+      "prompt": "Write a cover letter for a Product Designer role.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg28",
+      "prompt": "Configure nginx as a reverse proxy with WebSocket support.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg29",
+      "prompt": "Calculate the compound annual growth rate for these revenue numbers.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "dg30",
+      "prompt": "Debug this Git merge conflict in package-lock.json.",
+      "expect": "no-fire"
+    }
+  ]
+}
