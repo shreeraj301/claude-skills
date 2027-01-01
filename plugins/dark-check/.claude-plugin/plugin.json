@@ -1,0 +1,21 @@
+{
+  "name": "dark-check",
+  "description": "Audits dark mode in a real browser by rendering light and dark themes to catch invisible text, WCAG contrast regressions, stuck-light surfaces, vanishing input borders, and dark-on-dark SVGs.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "dark-mode",
+    "contrast",
+    "wcag",
+    "accessibility",
+    "frontend",
+    "css",
+    "playwright"
+  ]
+}
