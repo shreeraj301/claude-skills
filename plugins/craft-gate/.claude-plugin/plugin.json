@@ -1,0 +1,22 @@
+{
+  "name": "craft-gate",
+  "version": "1.1.0",
+  "description": "Audits AI-generated UI component code for fake handlers, placeholder data, fragile focus or layout traps, and visual slop before merge. Use when reviewing agent-built components or frontend PRs.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "code-review",
+    "frontend",
+    "ui",
+    "design-engineering",
+    "react",
+    "components",
+    "quality"
+  ]
+}
