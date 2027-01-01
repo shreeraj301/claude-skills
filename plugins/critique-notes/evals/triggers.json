@@ -1,0 +1,155 @@
+{
+  "skill": "critique-notes",
+  "prompts": [
+    {
+      "id": "t01",
+      "prompt": "Give me specific, honest design critique notes on this onboarding wireframe without sugarcoating.",
+      "should_fire": true
+    },
+    {
+      "id": "t02",
+      "prompt": "Audit my async design review draft before I post it in Figma so it isn't vague or prescriptive.",
+      "should_fire": true
+    },
+    {
+      "id": "t03",
+      "prompt": "Turn these messy stakeholder comments ('feels off', 'make it pop') into structured Observe-Impact-Question critique notes.",
+      "should_fire": true
+    },
+    {
+      "id": "t04",
+      "prompt": "Review this low-fidelity checkout flow and separate blocking usability problems from open questions.",
+      "should_fire": true
+    },
+    {
+      "id": "t05",
+      "prompt": "I need blunt, goal-anchored design feedback on our billing settings screen. Skip the AI flattery.",
+      "should_fire": true
+    },
+    {
+      "id": "t06",
+      "prompt": "Check this design critique doc for stage mismatches (we are still in wireframe stage, no color nitpicks).",
+      "should_fire": true
+    },
+    {
+      "id": "t07",
+      "prompt": "Help me write constructive async design critique for a junior designer's mobile navigation prototype.",
+      "should_fire": true
+    },
+    {
+      "id": "t08",
+      "prompt": "My AI design review came back saying 'Looks great! Super clean!'. Redo the critique with concrete observations and user impact.",
+      "should_fire": true
+    },
+    {
+      "id": "t09",
+      "prompt": "Lint our team's design review notes in review.md for unanchored opinions and vague praise.",
+      "should_fire": true
+    },
+    {
+      "id": "t10",
+      "prompt": "Prep structured design critique feedback for tomorrow's design review of the multi-currency wallet concept.",
+      "should_fire": true
+    },
+    {
+      "id": "t11",
+      "prompt": "Rewrite my blunt Slack reactions ('too busy', 'move the button left') into proper design critique notes.",
+      "should_fire": true
+    },
+    {
+      "id": "t12",
+      "prompt": "Critique this ship-ready export modal against the analyst's goal of exporting filtered rows cleanly.",
+      "should_fire": true
+    },
+    {
+      "id": "t13",
+      "prompt": "Give me a structured design review of this dashboard spec: blocking issues, polish, and open questions.",
+      "should_fire": true
+    },
+    {
+      "id": "t14",
+      "prompt": "Review this critique draft and flag any notes that jump straight to a redesign command without stating the problem.",
+      "should_fire": true
+    },
+    {
+      "id": "t15",
+      "prompt": "Write design feedback on this password reset flow anchored to user goals rather than personal taste.",
+      "should_fire": true
+    },
+    {
+      "id": "n01",
+      "prompt": "Rewrite the error messages in src/locales/en.json so they stop saying 'Something went wrong'.",
+      "should_fire": false
+    },
+    {
+      "id": "n02",
+      "prompt": "Write a portfolio case study about my redesign of the invoice workflow.",
+      "should_fire": false
+    },
+    {
+      "id": "n03",
+      "prompt": "Extract a Design Decision Record from this Slack thread explaining why we picked a drawer over a modal.",
+      "should_fire": false
+    },
+    {
+      "id": "n04",
+      "prompt": "Verify that every participant quote in our research report matches the interview transcripts.",
+      "should_fire": false
+    },
+    {
+      "id": "n05",
+      "prompt": "Check this PR for design-system CSS token drift against our component library.",
+      "should_fire": false
+    },
+    {
+      "id": "n06",
+      "prompt": "Sweep this live URL from 1920px to 320px for horizontal overflow bugs.",
+      "should_fire": false
+    },
+    {
+      "id": "n07",
+      "prompt": "List all empty, loading, error, and permission states for the invoices page.",
+      "should_fire": false
+    },
+    {
+      "id": "n08",
+      "prompt": "Do a code review of this Python FastAPI endpoint for SQL injection vulnerabilities.",
+      "should_fire": false
+    },
+    {
+      "id": "n09",
+      "prompt": "Test whether an AI browser agent can complete checkout using only the accessibility tree.",
+      "should_fire": false
+    },
+    {
+      "id": "n10",
+      "prompt": "Generate a Playwright handoff test and token spec from my HTML prototype.",
+      "should_fire": false
+    },
+    {
+      "id": "n11",
+      "prompt": "Log our approved typography and rejected color choices into our visual taste journal.",
+      "should_fire": false
+    },
+    {
+      "id": "n12",
+      "prompt": "Audit our app's Back button and deep-link navigation behavior.",
+      "should_fire": false
+    },
+    {
+      "id": "n13",
+      "prompt": "Write a press release announcing our Series A funding round.",
+      "should_fire": false
+    },
+    {
+      "id": "n14",
+      "prompt": "Optimize this PostgreSQL query so it stops doing a full table scan.",
+      "should_fire": false
+    },
+    {
+      "id": "n15",
+      "prompt": "Draft a performance review for a senior backend engineer.",
+      "should_fire": false
+    }
+  ]
+}
