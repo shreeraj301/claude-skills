@@ -1,0 +1,119 @@
+{
+  "command": [
+    "python3",
+    "scripts/scan_copy.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p01-dead-end.json",
+      "kind": "planted",
+      "expect_hard": [
+        "DEAD_END_ERROR"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p02-dead-end-invalid.json",
+      "kind": "planted",
+      "expect_hard": [
+        "DEAD_END_ERROR"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p03-user-blame-failed.json",
+      "kind": "planted",
+      "expect_hard": [
+        "USER_BLAME"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p04-user-blame-forgot.json",
+      "kind": "planted",
+      "expect_hard": [
+        "USER_BLAME"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p05-tech-leak-econn.json",
+      "kind": "planted",
+      "expect_hard": [
+        "RAW_TECH_LEAK"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p06-tech-leak-http500.json",
+      "kind": "planted",
+      "expect_hard": [
+        "RAW_TECH_LEAK"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p07-vague-cta-click.html",
+      "kind": "planted",
+      "expect_hard": [
+        "VAGUE_CTA"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p08-vague-cta-submit.html",
+      "kind": "planted",
+      "expect_hard": [
+        "VAGUE_CTA"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p09-plural-hack.json",
+      "kind": "planted",
+      "expect_hard": [
+        "PLACEHOLDER_BROKEN"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p10-unclosed-placeholder.json",
+      "kind": "planted",
+      "expect_hard": [
+        "PLACEHOLDER_BROKEN"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c01-good-error.json",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c02-good-buttons.html",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c03-good-placeholders.json",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c04-good-empty-state.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c05-good-validation.json",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l01-comment-with-error.ts",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l02-word-submit-in-prose.json",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l03-valid-json-braces.json",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l04-error-word-in-neutral-copy.json",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l05-ok-inside-word.html",
+      "kind": "lookalike"
+    }
+  ]
+}
