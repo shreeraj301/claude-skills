@@ -1,0 +1,156 @@
+{
+  "skill": "receipts",
+  "version": "1.0.1",
+  "prompts": [
+    {
+      "id": "f01",
+      "expect": "fire",
+      "prompt": "Audit this UX research summary against the raw user interview transcripts."
+    },
+    {
+      "id": "f02",
+      "expect": "fire",
+      "prompt": "Check every quote in our discovery deck word for word against the interview transcripts."
+    },
+    {
+      "id": "f03",
+      "expect": "fire",
+      "prompt": "Recount 'most users' and 'many participants' claims in this research report by actual participant."
+    },
+    {
+      "id": "f04",
+      "expect": "fire",
+      "prompt": "Flag any paraphrased, spliced, or misattributed user quotes in my synthesis doc."
+    },
+    {
+      "id": "f05",
+      "expect": "fire",
+      "prompt": "Verify that none of the quotes in our research readout were actually said by the interviewer."
+    },
+    {
+      "id": "f06",
+      "expect": "fire",
+      "prompt": "Build a grounded interview synthesis from these 8 transcripts where every finding cites verbatim quotes."
+    },
+    {
+      "id": "f07",
+      "expect": "fire",
+      "prompt": "Did P03 actually say this quote in transcript_03.txt, or did our summary paraphrase it?"
+    },
+    {
+      "id": "f08",
+      "expect": "fire",
+      "prompt": "Check if our research slides drop important 'but' context after the user quotes."
+    },
+    {
+      "id": "f09",
+      "expect": "fire",
+      "prompt": "Count how many unique participants support each theme in this qualitative research summary."
+    },
+    {
+      "id": "f10",
+      "expect": "fire",
+      "prompt": "Verify our customer interview quotes and make a redacted copy we can share with stakeholders."
+    },
+    {
+      "id": "f11",
+      "expect": "fire",
+      "prompt": "My PM wrote 'almost everyone hated the modal'—check that claim against our 6 interview transcripts."
+    },
+    {
+      "id": "f12",
+      "expect": "fire",
+      "prompt": "Audit these user research findings for unverified quotes and vague quantifiers."
+    },
+    {
+      "id": "f13",
+      "expect": "fire",
+      "prompt": "Cross-check the quotes in synthesis.md against the VTT/text transcripts in transcripts/."
+    },
+    {
+      "id": "f14",
+      "expect": "fire",
+      "prompt": "Check whether the same participant was counted twice in our interview synthesis counts."
+    },
+    {
+      "id": "f15",
+      "expect": "fire",
+      "prompt": "Run a verbatim quote check on this usability testing report before we present it."
+    },
+    {
+      "id": "n01",
+      "expect": "no-fire",
+      "prompt": "Interview me to write a portfolio UX case study about my checkout redesign."
+    },
+    {
+      "id": "n02",
+      "expect": "no-fire",
+      "prompt": "List every empty, loading, error, and offline state for this Figma screenshot."
+    },
+    {
+      "id": "n03",
+      "expect": "no-fire",
+      "prompt": "Turn my coded React prototype into a developer handoff with a Playwright test."
+    },
+    {
+      "id": "n04",
+      "expect": "no-fire",
+      "prompt": "Check this PR diff for design token misuse and drift against peer screens."
+    },
+    {
+      "id": "n05",
+      "expect": "no-fire",
+      "prompt": "Sweep my landing page from 1920px to 320px for responsive overflow bugs."
+    },
+    {
+      "id": "n06",
+      "expect": "no-fire",
+      "prompt": "Test the Back button and navigation flow across these 4 screens in a browser."
+    },
+    {
+      "id": "n07",
+      "expect": "no-fire",
+      "prompt": "Check whether an AI agent can complete checkout using only the accessibility tree."
+    },
+    {
+      "id": "n08",
+      "expect": "no-fire",
+      "prompt": "Check this new UI against our .taste-lock/ journal of rejected styles."
+    },
+    {
+      "id": "n09",
+      "expect": "no-fire",
+      "prompt": "Write a SQL query to group sales receipts by store and month."
+    },
+    {
+      "id": "n10",
+      "expect": "no-fire",
+      "prompt": "Parse these expense receipt PDFs and export totals to CSV."
+    },
+    {
+      "id": "n11",
+      "expect": "no-fire",
+      "prompt": "Write a job description for a senior UX researcher."
+    },
+    {
+      "id": "n12",
+      "expect": "no-fire",
+      "prompt": "Draft 10 interview questions for our upcoming user research study."
+    },
+    {
+      "id": "n13",
+      "expect": "no-fire",
+      "prompt": "Fix the CSS flexbox alignment in Header.tsx."
+    },
+    {
+      "id": "n14",
+      "expect": "no-fire",
+      "prompt": "Translate this English marketing brochure into Spanish."
+    },
+    {
+      "id": "n15",
+      "expect": "no-fire",
+      "prompt": "Generate a regex to validate email addresses in TypeScript."
+    }
+  ]
+}

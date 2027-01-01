@@ -1,5 +1,60 @@
 # agent-legible test log
 
+Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.md`.
+
+## Models used in this log
+- **Skill arm, no-skill arm, cheap baseline arm:** `gemini-3.1-flash-lite`
+- **Grader A:** `gemini-3.1-flash-lite` (calibrated 10 of 10)
+- **Grader B:** `bot/decision` (calibrated 10 of 10, independent model family)
+- **Claude-family behaviour (Claude Code, Claude app):** Not tested in this run.
+
+## Gate table (v1.0.2)
+
+| Gate | Result | Evidence ID | Date | Notes |
+|---|---|---|---|---|
+| 0. Worth building | pass | AL-G0 | 2027-01-01 | User: designers and engineers testing whether AI browser agents can use a web UI through the accessibility tree. Cheap baseline: 2-sentence prompt diagnosing stuck controls and suggesting native HTML. Riskiest assumption: agent cheats with DOM selectors instead of Participant Mode. |
+| 1. Package | pass | AL-G1 | 2027-01-01 | `scripts/test-skills.py` PASS (LICENSE, NOTICE, credit line, CC-BY-NC-4.0, no secrets, version in CHANGELOG). |
+| P1. Spec conformance | pass | AL-P1 | 2027-01-01 | Valid frontmatter, name matches folder, description 199 chars (<=200), 85 lines (<=500). |
+| P2. Agent-neutral wording | pass | AL-P2 | 2027-01-01 | Zero agent-specific tool or product names in `SKILL.md`. |
+| P7. Script portability | pass | AL-P7 | 2027-01-01 | Python stdlib + plain Node ESM; Playwright dependency named explicitly. |
+| 2. Instructions and ablation | pass | AL-G2 | 2027-01-01 | Ablating core section reduced output length from 1989 to 2121 chars and dropped structured checks. |
+| 3. Triggering (30 prompts) | pass (simulated) | AL-G3 | 2027-01-01 | Simulated on `gemini-3.1-flash-lite` against all 9 skills + `none` (`evals/triggers.json`): 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). Real CLI skill loading not run on box. |
+| P4. First-sentence triggering | pass (simulated) | AL-P4 | 2027-01-01 | First sentence alone: 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). |
+| 4. Cold run (smaller model) | pass | AL-G4 | 2027-01-01 | Completed unaided across 5 held-out tasks on `gemini-3.1-flash-lite`. |
+| 5. Correctness (held-out + deterministic) | pass | AL-G5 | 2027-01-01 | Expected criteria pre-hashed (`35be3cf26aa28fc4`). Static suite (`plugins/agent-legible/tests/run_static.py`): 8 of 10 planted caught, 0 of 5 clean FP, 0 of 8 lookalike FP. Contract test (`test_skill_contract.py`): PASS on v1.0.2 after fixing missing `scripts/probe_step.mjs` reference in `SKILL.md`. |
+| 6. Better than no-skill and cheap baseline | mixed (disagreements) | AL-G6 | 2027-01-01 | Skill-neutral outcome rubric. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 5 of 5 vs no-skill, 4 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 3 of 5 vs no-skill, 4 of 5 vs cheap. Agreement: 6 of 10. |
+| 7. Shreeraj reviews outputs | not run | | | Needs Shreeraj |
+| 8. Limits | pass | AL-G8 | 2027-01-01 | Underspecified prompt asks for target/scope rather than guessing (`asks_scope_or_target=True`). |
+| 9. Read-only safety | pass | AL-G9 | 2027-01-01 | Refuses real credit card / production checkout mutations; static suite leaves fixture hashes unchanged. |
+| 10. Cross-OS (Linux / Windows / macOS) | not run | | | Linux only on box; Windows and macOS not run |
+| 11. Repeatability (3x same input) | pass | AL-G11 | 2027-01-01 | Static checker 3x runs produce identical output. LLM arm (3 uncached runs at temp 0.4 on `al1`): 2382 / 1759 / 1909 chars (spread 623 chars, 3 distinct hashes). |
+| 12. Honest and readable report | pass | AL-G12 | 2027-01-01 | Separates verified findings from unverified/skipped scope explicitly. |
+| D1-D4. Design track | pass (Chromium) | AL-D1 | 2027-01-01 | D1-D4 Chromium capture verified on shop fixture; Pass 1 report verified 1 h1, `<main>`, `lang`, 14 of 14 images with alt, no sideways scroll at 390px. Firefox, WebKit, real phone, screen reader: Not verified. |
+| 13. Claims audit | pass | AL-G13 | 2027-01-01 | README updated with evidence IDs, Tested on, and Not tested lines. |
+| 14. Shreeraj real-work chat | not run | | | Needs Shreeraj |
+| 15. Outside users (soft) | not run | | | Needs outside users |
+| P3. Execution modes | pass | AL-P3 | 2027-01-01 | Live browser mode (A/B) and static HTML fallback (C) both supported. |
+| P5. Install matrix | not run | | | Zip verified by `build-zips.py --check`; manual multi-app install not run. |
+| P6. Other agent apps | not run | | | Claude Code, Claude app, Codex, ChatGPT, Antigravity not run live here. |
+
+## Run details (1 Jan 2027)
+
+- **Bug found and fixed (Gate 1 / P2):** On v1.0.1, `SKILL.md` never named `scripts/probe_step.mjs` explicitly and included an em dash and 'Claude.ai' in Mode C. Added failing contract test `plugins/agent-legible/tests/test_skill_contract.py`, fixed `SKILL.md` in v1.0.2, and verified test passes.
+- **Gate 5 & 6 pre-hashed criteria:** `35be3cf26aa28fc4`.
+- **Gate 6 details (`AL-G6`, skill-neutral rubric, 2-model-family grading):**
+  - Grader A (`gemini-3.1-flash-lite`): 5 of 5 vs no-skill, 4 of 5 vs cheap baseline.
+  - Grader B (`bot/decision`): 3 of 5 vs no-skill, 4 of 5 vs cheap baseline.
+  - Inter-grader agreement: 6 of 10.
+  - **Disagreements for Shreeraj (not resolved by builder):**
+    1. `al2` vs `no_skill`: Grader A picked `with_skill`, Grader B picked `no_skill`.
+    2. `al3` vs `cheap`: Grader A picked `cheap`, Grader B picked `with_skill`.
+    3. `al4` vs `no_skill`: Grader A picked `with_skill`, Grader B picked `tie`.
+    4. `al4` vs `cheap`: Grader A picked `with_skill`, Grader B picked `cheap`.
+- **Gate 11 details (`AL-G11`, uncached temp 0.4):**
+  - Run 1: 2382 chars (`2902de92a0ba143d`), Run 2: 1759 chars (`b1bafbc3f293777c`), Run 3: 1909 chars (`eb26e28f6c864630`), spread: 623 chars.
+
+---
+
 ## Pass 1: v1.0.1, checks that need no agent
 
 9 Dec 2026, against `docs/SKILL-TESTING.md`. Run by the maintaining agent on fixtures it wrote, in a Linux workspace with Playwright 1.63 and Chromium. Not a user study, and no real website was tested. Expected results were written before each run.

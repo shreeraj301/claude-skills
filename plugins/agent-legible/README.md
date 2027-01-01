@@ -72,12 +72,22 @@ FFmpeg is needed only for the optional video export. Mode C needs nothing.
    npx skills add shreeraj301/claude-skills --skill agent-legible
    ```
 
+## Testing and limits
+
+Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.2, standard `docs/SKILL-TESTING.md` draft 0.6).
+
+- **Verified:** Package, spec, and portability checks (`AL-G1`, `AL-P1`, `AL-P2`, `AL-P7`), contract test (`test_skill_contract.py`), static suite 8 of 10 planted caught with 0 of 5 clean and 0 of 8 lookalike false positives (`AL-G5`), simulated triggering and first-sentence check 30 of 30 (`AL-G3`, `AL-P4`), read-only safety (`AL-G9`), and 3 uncached repeat runs at temp 0.4 (`AL-G11`, 623-char spread). Blind two-model-family comparison (`AL-G6`): Grader A 5 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 3 of 5 vs no-skill and 4 of 5 vs cheap (6 of 10 agreement, 4 disagreements logged for review).
+- **Tested on:** Linux, Python 3, Node 24, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
+- **Not tested:** Live public websites, Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, screen readers, Windows, macOS, Gates 7, 14, and 15.
+
 ## Files
 
 - [`skills/agent-legible/SKILL.md`](skills/agent-legible/SKILL.md): the workflow
 - [`skills/agent-legible/scripts/`](skills/agent-legible/scripts): `probe_step.mjs` (Playwright task runner), `build_report.py` (before/after HTML report), `export_comparison.py` (optional video), `static_audit.py` (no-browser fallback)
 - [`skills/agent-legible/references/`](skills/agent-legible/references): browser backends, failure types and fixes, HTML checklist
 - [`skills/agent-legible/CHANGELOG.md`](skills/agent-legible/CHANGELOG.md): version history
+
+- [`TESTLOG.md`](TESTLOG.md): Gate table, run logs, and evidence IDs
 
 ## License
 
