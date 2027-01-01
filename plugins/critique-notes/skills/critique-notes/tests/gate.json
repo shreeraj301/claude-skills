@@ -1,0 +1,119 @@
+{
+  "command": [
+    "python3",
+    "scripts/lint_critique.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p01-flattery-great.md",
+      "kind": "planted",
+      "expect_hard": [
+        "SYCOPHANTIC_PRAISE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p02-flattery-love.md",
+      "kind": "planted",
+      "expect_hard": [
+        "SYCOPHANTIC_PRAISE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p03-vague-off.md",
+      "kind": "planted",
+      "expect_hard": [
+        "VAGUE_ADJECTIVE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p04-vague-pop.md",
+      "kind": "planted",
+      "expect_hard": [
+        "VAGUE_ADJECTIVE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p05-prescription-cmd.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UNANCHORED_PRESCRIPTION"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p06-prescription-iwould.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UNANCHORED_PRESCRIPTION"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p07-stage-mismatch-shadow.md",
+      "kind": "planted",
+      "expect_hard": [
+        "STAGE_MISMATCH"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p08-stage-mismatch-hex.md",
+      "kind": "planted",
+      "expect_hard": [
+        "STAGE_MISMATCH"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p09-missing-structure.md",
+      "kind": "planted",
+      "expect_hard": [
+        "MISSING_STRUCTURE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p10-no-anchor.md",
+      "kind": "planted",
+      "expect_hard": [
+        "NO_OBSERVATION_ANCHOR"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c01-clean-visual.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c02-clean-wireframe.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c03-clean-flow.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c04-clean-concept.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c05-clean-shipready.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l01-visual-stage-shadow-ok.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l02-word-clean-in-data.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l03-open-questions-short.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l04-none-in-polish.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l05-positive-anchored.md",
+      "kind": "lookalike"
+    }
+  ]
+}
