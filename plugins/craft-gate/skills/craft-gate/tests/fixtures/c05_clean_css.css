@@ -1,0 +1,2 @@
+.btn { transition: background-color 150ms ease; z-index: 20; height: 100dvh; }
+.btn:focus-visible { outline: 2px solid var(--color-action); }
