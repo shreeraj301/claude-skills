@@ -123,6 +123,45 @@
       "source": "./plugins/wayfind",
       "category": "design",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "copy-lint",
+      "description": "Audits UI microcopy and error messages for dead-end wording, user blame, raw codes, and vague labels, then rewrites them with a voice guide. Use when reviewing or fixing UI copy and error text.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/copy-lint",
+      "category": "productivity",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "critique-notes",
+      "description": "Writes specific, goal-anchored design critique notes without AI flattery, and audits critique drafts for vague praise, stage mismatches, or unanchored opinions. Use for design reviews and feedback.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/critique-notes",
+      "category": "productivity",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "decision-log",
+      "description": "Extracts and audits lightweight Design Decision Records from threads, notes, or PRs, checking rationale, rejected options, evidence, and reversal triggers. Use to document or check design decisions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/decision-log",
+      "category": "productivity",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }
