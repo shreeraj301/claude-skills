@@ -1,0 +1,129 @@
+{
+  "command": [
+    "python3",
+    "scripts/craft_scan.py",
+    "{target}",
+    "--json"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p01_noop_handler.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "NOOP_HANDLER"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p02_debug_handler.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "DEBUG_HANDLER"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p03_dead_href.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "DEAD_HREF"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p04_placeholder_copy.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "PLACEHOLDER_COPY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p05_jsx_todo_visible.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "JSX_TODO_VISIBLE"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p06_fake_loading_delay.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "FAKE_LOADING_DELAY"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p07_clickable_div.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "CLICKABLE_DIV"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p08_outline_none.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "OUTLINE_NONE_NO_FOCUS"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p09_z_index_and_h_screen.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "VIEWPORT_H_SCREEN",
+        "Z_INDEX_WAR"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p10_transition_all_and_slop.tsx",
+      "kind": "planted",
+      "expect_hard": [
+        "SLOP_GRADIENT_BLOB",
+        "TRANSITION_ALL"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c01_clean_button.tsx",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c02_clean_layout.tsx",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c03_clean_anchor.tsx",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c04_clean_list.tsx",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c05_clean_css.css",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l01_commented_lorem_and_todo.tsx",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l02_accessible_div_button.tsx",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l03_outline_none_with_focus_visible.tsx",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l04_debounced_timeout_with_cleanup.tsx",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l05_normal_z_and_anchor_id.tsx",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/p11_vue_empty_arrow_handler.vue",
+      "kind": "planted",
+      "expect_hard": [
+        "NOOP_HANDLER"
+      ]
+    }
+  ]
+}
