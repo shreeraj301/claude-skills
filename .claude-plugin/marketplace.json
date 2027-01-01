@@ -201,6 +201,45 @@
       "source": "./plugins/still-motion",
       "category": "design",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "bias-lint",
+      "description": "Audits UX surveys, participant screeners, and interview guides for leading phrasing, hypotheticals, double-barreled items, screener giveaways, and broken scales. Use before fielding research.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/bias-lint",
+      "category": "research",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "task-probe",
+      "description": "Audits usability test task scenarios for UI label leaks, step-by-step spoon-feeding, bundled goals, leading hints, and missing pass/fail criteria. Use before running usability sessions.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/task-probe",
+      "category": "research",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "bet-check",
+      "description": "Audits feature pitches and discovery briefs for solution-first framing, uncited user claims, missing kill criteria, single-option bias, and vanity metrics. Use before deciding to build.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/bet-check",
+      "category": "research",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }
