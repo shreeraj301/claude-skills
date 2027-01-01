@@ -1,0 +1,21 @@
+{
+  "name": "still-motion",
+  "description": "Audits UI animations in a real browser under reduced-motion preferences to find ignored prefers-reduced-motion, unpausable infinite loops, layout-thrashing keyframes, and forced smooth scroll.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "motion",
+    "animation",
+    "reduced-motion",
+    "accessibility",
+    "wcag",
+    "frontend",
+    "playwright"
+  ]
+}
