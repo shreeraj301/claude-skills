@@ -1,0 +1,155 @@
+{
+  "skill": "decision-log",
+  "prompts": [
+    {
+      "id": "t01",
+      "prompt": "Turn this 40-message Slack thread into a Design Decision Record so we stop re-debating why we picked a drawer over a modal.",
+      "should_fire": true
+    },
+    {
+      "id": "t02",
+      "prompt": "Extract the UX design decisions and rejected alternatives from these Figma review comments.",
+      "should_fire": true
+    },
+    {
+      "id": "t03",
+      "prompt": "Write a lightweight DDR documenting why we removed the multi-step wizard in onboarding, including reversal triggers.",
+      "should_fire": true
+    },
+    {
+      "id": "t04",
+      "prompt": "Audit our docs/decisions folder to check if any design decision records are missing rejected options or evidence tags.",
+      "should_fire": true
+    },
+    {
+      "id": "t05",
+      "prompt": "Document why we chose inline table editing instead of a detail page, separating verified evidence from assumptions.",
+      "should_fire": true
+    },
+    {
+      "id": "t06",
+      "prompt": "Capture the design rationale from yesterday's product review notes into a clean decision record.",
+      "should_fire": true
+    },
+    {
+      "id": "t07",
+      "prompt": "We keep getting asked why the search bar lives in the header instead of the sidebar. Write a DDR from this PR discussion.",
+      "should_fire": true
+    },
+    {
+      "id": "t08",
+      "prompt": "Check DDR-004.md for vague reversal triggers, missing tradeoffs, or ungrounded claims.",
+      "should_fire": true
+    },
+    {
+      "id": "t09",
+      "prompt": "Build an index of all our Design Decision Records in docs/ddr/ and validate each one.",
+      "should_fire": true
+    },
+    {
+      "id": "t10",
+      "prompt": "Split these messy meeting notes into two separate Design Decision Records with rejected alternatives and risks.",
+      "should_fire": true
+    },
+    {
+      "id": "t11",
+      "prompt": "Help me log why we deferred dark mode until Q3 as a formal design decision with a 'Revisit If' condition.",
+      "should_fire": true
+    },
+    {
+      "id": "t12",
+      "prompt": "Summarize the tradeoffs and rejected options from this design critique thread into a permanent DDR.",
+      "should_fire": true
+    },
+    {
+      "id": "t13",
+      "prompt": "Our team made three interaction choices in Slack today. Turn them into structured design decision records.",
+      "should_fire": true
+    },
+    {
+      "id": "t14",
+      "prompt": "Document the rationale behind capping free workspaces at 3 projects so future PMs know what constraints drove it.",
+      "should_fire": true
+    },
+    {
+      "id": "t15",
+      "prompt": "Write a Design Decision Record for switching from tabs to a segmented control on mobile settings.",
+      "should_fire": true
+    },
+    {
+      "id": "n01",
+      "prompt": "Give me specific design critique notes on this onboarding wireframe.",
+      "should_fire": false
+    },
+    {
+      "id": "n02",
+      "prompt": "Audit our error messages in en.json for 'Something went wrong' and rewrite them.",
+      "should_fire": false
+    },
+    {
+      "id": "n03",
+      "prompt": "Write a portfolio case study about my billing redesign project.",
+      "should_fire": false
+    },
+    {
+      "id": "n04",
+      "prompt": "Record our approved font pairings and rejected button shadows in our visual taste journal.",
+      "should_fire": false
+    },
+    {
+      "id": "n05",
+      "prompt": "Verify that every participant quote in this UX research summary matches the interview transcripts.",
+      "should_fire": false
+    },
+    {
+      "id": "n06",
+      "prompt": "Check this pull request for design-system CSS token drift.",
+      "should_fire": false
+    },
+    {
+      "id": "n07",
+      "prompt": "List all empty, loading, error, and permission states for the invoices screen.",
+      "should_fire": false
+    },
+    {
+      "id": "n08",
+      "prompt": "Sweep our landing page from 1920px to 320px for horizontal overflow.",
+      "should_fire": false
+    },
+    {
+      "id": "n09",
+      "prompt": "Test whether the Back button and breadcrumbs work across our checkout flow.",
+      "should_fire": false
+    },
+    {
+      "id": "n10",
+      "prompt": "Generate a Playwright handoff test from my HTML prototype.",
+      "should_fire": false
+    },
+    {
+      "id": "n11",
+      "prompt": "Write a Kubernetes deployment manifest for our staging cluster.",
+      "should_fire": false
+    },
+    {
+      "id": "n12",
+      "prompt": "Draft a weekly status update email for my engineering manager.",
+      "should_fire": false
+    },
+    {
+      "id": "n13",
+      "prompt": "Debug why our React useEffect hook is firing twice in strict mode.",
+      "should_fire": false
+    },
+    {
+      "id": "n14",
+      "prompt": "Write a user-facing release note announcing version 2.4 of our mobile app.",
+      "should_fire": false
+    },
+    {
+      "id": "n15",
+      "prompt": "Create a SQL migration to add an index on the invoices.created_at column.",
+      "should_fire": false
+    }
+  ]
+}
