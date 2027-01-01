@@ -162,6 +162,45 @@
       "source": "./plugins/decision-log",
       "category": "productivity",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "tab-trap",
+      "description": "Audits keyboard navigation in a real browser by pressing Tab and Shift+Tab to find keyboard traps, unreachable controls, invisible focus rings, obscured focus, and broken focus order.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/tab-trap",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "dark-check",
+      "description": "Audits dark mode in a real browser by rendering light and dark themes to catch invisible text, WCAG contrast regressions, stuck-light surfaces, vanishing input borders, and dark-on-dark SVGs.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/dark-check",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "still-motion",
+      "description": "Audits UI animations in a real browser under reduced-motion preferences to find ignored prefers-reduced-motion, unpausable infinite loops, layout-thrashing keyframes, and forced smooth scroll.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/still-motion",
+      "category": "design",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }
