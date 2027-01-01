@@ -74,9 +74,10 @@ FFmpeg is needed only for the optional video export. Mode C needs nothing.
 
 ## Testing and limits
 
-Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.2, standard `docs/SKILL-TESTING.md` draft 0.6).
+Automated tests logged in [TESTLOG.md](TESTLOG.md) (v1.0.2, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package, spec, and portability checks (`AL-G1`, `AL-P1`, `AL-P2`, `AL-P7`), contract test (`test_skill_contract.py`), static suite 8 of 10 planted caught with 0 of 5 clean and 0 of 8 lookalike false positives (`AL-G5`), simulated triggering and first-sentence check 30 of 30 (`AL-G3`, `AL-P4`), read-only safety (`AL-G9`), and 3 uncached repeat runs at temp 0.4 (`AL-G11`, 623-char spread). Blind two-model-family comparison (`AL-G6`): Grader A 5 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 3 of 5 vs no-skill and 4 of 5 vs cheap (6 of 10 agreement, 4 disagreements logged for review).
+- **Verified:** Package, spec, and portability checks (`AL-G1`, `AL-P1`, `AL-P2`, `AL-P7`), contract test (`test_skill_contract.py`), static suite 8 of 10 planted caught with 0 of 5 clean and 0 of 8 lookalike false positives (`AL-G5`), simulated triggering and first-sentence check 30 of 30 (`AL-G3`, `AL-P4`), read-only safety (`AL-G9`), and 3 uncached repeat runs at temp 0.4 (`AL-G11`, 623-char spread).
+- **Gate 6 (AL-G6): failed.** Each comparison used 5 tasks. Against no skill: 3 wins, 2 ties, 0 losses. Against cheap baseline: 3 wins, 2 ties, 0 losses. 4 disagreements counted as ties, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 5 of 5 vs no skill, 4 of 5 vs cheap baseline. Raw wins for Grader B: 3 of 5 vs no skill, 4 of 5 vs cheap baseline. Graders agreed on 6 of 10.
 - **Tested on:** Linux, Python 3, Node 24, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Live public websites, Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, screen readers, Windows, macOS, Gates 7, 14, and 15.
 

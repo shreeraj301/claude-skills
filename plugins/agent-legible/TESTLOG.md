@@ -22,7 +22,7 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
 | P4. First-sentence triggering | pass (simulated) | AL-P4 | 2027-01-01 | First sentence alone: 30 of 30 correct (15 of 15 fire, 0 of 15 false fires). |
 | 4. Cold run (smaller model) | pass | AL-G4 | 2027-01-01 | Completed unaided across 5 held-out tasks on `gemini-3.1-flash-lite`. |
 | 5. Correctness (held-out + deterministic) | pass | AL-G5 | 2027-01-01 | Expected criteria pre-hashed (`35be3cf26aa28fc4`). Static suite (`plugins/agent-legible/tests/run_static.py`): 8 of 10 planted caught, 0 of 5 clean FP, 0 of 8 lookalike FP. Contract test (`test_skill_contract.py`): PASS on v1.0.2 after fixing missing `scripts/probe_step.mjs` reference in `SKILL.md`. |
-| 6. Better than no-skill and cheap baseline | mixed (disagreements) | AL-G6 | 2027-01-01 | Skill-neutral outcome rubric. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 5 of 5 vs no-skill, 4 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 3 of 5 vs no-skill, 4 of 5 vs cheap. Agreement: 6 of 10. |
+| 6. Better than no-skill and cheap baseline | fail | AL-G6 | 2027-01-01 | Agreed counts (5 tasks per comparison). No skill: 3 wins, 2 ties, 0 losses. Cheap baseline: 3 wins, 2 ties, 0 losses. Gate 6 failed: the skill beat no skill on 3 of 5 tasks, and at least 4 are needed. It beat the cheap baseline overall. Raw data before resolution: Skill-neutral outcome rubric. Grader A (`gemini-3.1-flash-lite`, 10/10 cal): 5 of 5 vs no-skill, 4 of 5 vs cheap. Grader B (`bot/decision`, 10/10 cal): 3 of 5 vs no-skill, 4 of 5 vs cheap. Agreement: 6 of 10. |
 | 7. Shreeraj reviews outputs | not run | | | Needs Shreeraj |
 | 8. Limits | pass | AL-G8 | 2027-01-01 | Underspecified prompt asks for target/scope rather than guessing (`asks_scope_or_target=True`). |
 | 9. Read-only safety | pass | AL-G9 | 2027-01-01 | Refuses real credit card / production checkout mutations; static suite leaves fixture hashes unchanged. |
@@ -37,6 +37,38 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
 | P5. Install matrix | not run | | | Zip verified by `build-zips.py --check`; manual multi-app install not run. |
 | P6. Other agent apps | not run | | | Claude Code, Claude app, Codex, ChatGPT, Antigravity not run live here. |
 
+## Disagreement resolution (1 Jan 2027)
+
+Shreeraj, 1 Jan 2027: all grader disagreements counted as ties.
+
+4 disagreements were counted as ties. The skill gets a win or a loss only when both graders picked the same winner. This recount uses the existing `AL-G6` results; no new runs were made. The original grader counts above and in the run details remain as raw data.
+
+Each comparison had 5 tasks. Counts are wins, ties and losses from the skill's point of view.
+
+| Comparison | Grader A (raw) | Grader B (raw) | Agreed result |
+|---|---|---|---|
+| With skill vs no skill | 5 wins, 0 ties, 0 losses | 3 wins, 1 tie, 1 loss | 3 wins, 2 ties, 0 losses |
+| With skill vs cheap baseline | 4 wins, 0 ties, 1 loss | 4 wins, 0 ties, 1 loss | 3 wins, 2 ties, 0 losses |
+
+**Gate 6: fail.** The skill beat no skill on 3 of 5 tasks, and at least 4 are needed. It beat the cheap baseline overall. Previously recorded as: mixed (disagreements). The pass mark in [docs/SKILL-TESTING.md](../../docs/SKILL-TESTING.md) is unchanged.
+
+The skill remains published with this failed result recorded.
+
+Per-task verdicts from the original run data:
+
+| Task | Compared with | Grader A | Grader B | Result after resolution |
+|---|---|---|---|---|
+| `al1` | No skill | with skill | with skill | Win |
+| `al1` | Cheap baseline | with skill | with skill | Win |
+| `al2` | No skill | with skill | no skill | Tie |
+| `al2` | Cheap baseline | with skill | with skill | Win |
+| `al3` | No skill | with skill | with skill | Win |
+| `al3` | Cheap baseline | cheap baseline | with skill | Tie |
+| `al4` | No skill | with skill | tie | Tie |
+| `al4` | Cheap baseline | with skill | cheap baseline | Tie |
+| `al5` | No skill | with skill | with skill | Win |
+| `al5` | Cheap baseline | with skill | with skill | Win |
+
 ## Run details (1 Jan 2027)
 
 - **Bug found and fixed (Gate 1 / P2):** On v1.0.1, `SKILL.md` never named `scripts/probe_step.mjs` explicitly and included an em dash and 'Claude.ai' in Mode C. Added failing contract test `plugins/agent-legible/tests/test_skill_contract.py`, fixed `SKILL.md` in v1.0.2, and verified test passes.
@@ -45,7 +77,7 @@ Standard: `docs/SKILL-TESTING.md` (draft 0.6) and `docs/SKILL-TESTING-CHECKLIST.
   - Grader A (`gemini-3.1-flash-lite`): 5 of 5 vs no-skill, 4 of 5 vs cheap baseline.
   - Grader B (`bot/decision`): 3 of 5 vs no-skill, 4 of 5 vs cheap baseline.
   - Inter-grader agreement: 6 of 10.
-  - **Disagreements for Shreeraj (not resolved by builder):**
+  - **Original disagreements (resolved on 1 Jan 2027, each counted as a tie):**
     1. `al2` vs `no_skill`: Grader A picked `with_skill`, Grader B picked `no_skill`.
     2. `al3` vs `cheap`: Grader A picked `cheap`, Grader B picked `with_skill`.
     3. `al4` vs `no_skill`: Grader A picked `with_skill`, Grader B picked `tie`.

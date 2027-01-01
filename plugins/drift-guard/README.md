@@ -69,7 +69,8 @@ The bundled scanner needs Python 3.9+ and nothing else. Without a shell, the ski
 
 Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package, spec, and portability checks (`DG-G1`, `DG-P1`, `DG-P2`, `DG-P7`), deterministic `scripts/drift_scan.py --check` catching 5 of 5 planted token/spacing/radius defects with 0 clean false positives and 3x identical hashes (`DG-G5`, `DG-G9`, `DG-G11`), simulated triggering and first-sentence check 30 of 30 (`DG-G3`, `DG-P4`), blind two-model-family comparison (`DG-G6`: Grader A 5 of 5 on both, Grader B 5 of 5 vs no-skill and 4 of 5 vs cheap, 9 of 10 agreement, 1 disagreement logged for review), and 3 uncached LLM repeat runs at temp 0.4 (803-char spread).
+- **Verified:** Package, spec, and portability checks (`DG-G1`, `DG-P1`, `DG-P2`, `DG-P7`), deterministic `scripts/drift_scan.py --check` catching 5 of 5 planted token/spacing/radius defects with 0 clean false positives and 3x identical hashes (`DG-G5`, `DG-G9`, `DG-G11`), simulated triggering and first-sentence check 30 of 30 (`DG-G3`, `DG-P4`), and 3 uncached LLM repeat runs at temp 0.4 (803-char spread).
+- **Gate 6 (DG-G6): passed.** Each comparison used 5 tasks. Against no skill: 5 wins, 0 ties, 0 losses. Against cheap baseline: 4 wins, 1 tie, 0 losses. 1 disagreement counted as a tie, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 5 of 5 vs no skill, 5 of 5 vs cheap baseline. Raw wins for Grader B: 5 of 5 vs no skill, 4 of 5 vs cheap baseline. Graders agreed on 9 of 10.
 - **Tested on:** Linux, Python 3 stdlib, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Windows, macOS, Gates 7, 14, and 15.
 
