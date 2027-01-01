@@ -1,0 +1,21 @@
+{
+  "name": "bias-lint",
+  "version": "1.0.0",
+  "description": "Audits UX surveys, participant screeners, and interview guides for leading phrasing, hypotheticals, double-barreled items, screener giveaways, and broken scales. Use before fielding research.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "ux-research",
+    "surveys",
+    "screeners",
+    "interviews",
+    "bias",
+    "lint"
+  ]
+}
