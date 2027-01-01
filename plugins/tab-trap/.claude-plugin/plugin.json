@@ -1,0 +1,21 @@
+{
+  "name": "tab-trap",
+  "description": "Audits keyboard navigation in a real browser by pressing Tab and Shift+Tab to find keyboard traps, unreachable controls, invisible focus rings, obscured focus, and broken focus order.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "accessibility",
+    "keyboard",
+    "focus",
+    "wcag",
+    "frontend",
+    "qa",
+    "playwright"
+  ]
+}
