@@ -1,0 +1,20 @@
+{
+  "name": "critique-notes",
+  "version": "1.0.0",
+  "description": "Writes specific, goal-anchored design critique notes without AI flattery, and audits critique drafts for vague praise, stage mismatches, or unanchored opinions. Use for design reviews and feedback.",
+  "author": {
+    "name": "Shreeraj Narwade",
+    "email": "shreerajn.work@gmail.com",
+    "url": "https://shreerajnarwade.com"
+  },
+  "homepage": "https://github.com/shreeraj301/claude-skills",
+  "repository": "https://github.com/shreeraj301/claude-skills",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "design-critique",
+    "design-review",
+    "feedback",
+    "ux-review",
+    "design-writing"
+  ]
+}
