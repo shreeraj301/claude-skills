@@ -240,6 +240,19 @@
       "source": "./plugins/bet-check",
       "category": "research",
       "license": "CC-BY-NC-4.0"
+    },
+    {
+      "name": "craft-gate",
+      "description": "Audits AI-generated UI component code for fake handlers, placeholder data, fragile focus or layout traps, and visual slop before merge. Use when reviewing agent-built components or frontend PRs.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Shreeraj Narwade",
+        "email": "shreerajn.work@gmail.com",
+        "url": "https://shreerajnarwade.com"
+      },
+      "source": "./plugins/craft-gate",
+      "category": "development",
+      "license": "CC-BY-NC-4.0"
     }
   ]
 }
