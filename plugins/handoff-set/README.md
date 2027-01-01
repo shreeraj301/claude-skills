@@ -76,9 +76,10 @@ Browser mode needs Node 20+, Playwright, Playwright Test and Chromium (`npm i -D
 
 ## Testing and limits
 
-Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+Automated tests logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package, spec, and portability checks (`HS-G1`, `HS-P1`, `HS-P2`, `HS-P7`), real browser eval on Google Chrome at 1440 and 390 px with 148 self-assertions, 6 paired drift snags, and 0 writes (`HS-G5`, `HS-G9`), simulated 30-prompt triggering and first-sentence check 29 of 30 (`HS-G3`, `HS-P4`), and 3 uncached repeat runs at temp 0.4 (`HS-G11`, 607-char spread). Blind two-model-family comparison (`HS-G6`): Grader A 4 of 5 vs no-skill and 3 of 5 vs cheap; Grader B 4 of 5 vs no-skill and 5 of 5 vs cheap (6 of 10 agreement, 4 disagreements logged for review).
+- **Verified:** Package, spec, and portability checks (`HS-G1`, `HS-P1`, `HS-P2`, `HS-P7`), real browser eval on Google Chrome at 1440 and 390 px with 148 self-assertions, 6 paired drift snags, and 0 writes (`HS-G5`, `HS-G9`), simulated 30-prompt triggering and first-sentence check 29 of 30 (`HS-G3`, `HS-P4`), and 3 uncached repeat runs at temp 0.4 (`HS-G11`, 607-char spread).
+- **Gate 6 (HS-G6): failed.** Each comparison used 5 tasks. Against no skill: 3 wins, 2 ties, 0 losses. Against cheap baseline: 3 wins, 2 ties, 0 losses. 4 disagreements counted as ties, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 4 of 5 vs no skill, 3 of 5 vs cheap baseline. Raw wins for Grader B: 4 of 5 vs no skill, 5 of 5 vs cheap baseline. Graders agreed on 6 of 10.
 - **Tested on:** Linux, Node 24, Python 3, Google Chrome via Playwright, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, Firefox, WebKit, Windows, macOS, Gates 7, 14, and 15.
 

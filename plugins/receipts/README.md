@@ -47,9 +47,10 @@ Needs Python 3.9+. On Claude.ai, files you upload leave your machine, so check c
 
 ## Testing and limits
 
-Full automated pass logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
+Automated tests logged in [TESTLOG.md](TESTLOG.md) (v1.0.1, standard `docs/SKILL-TESTING.md` draft 0.6).
 
-- **Verified:** Package, spec, and portability checks (`REC-G1`, `REC-P1`, `REC-P2`, `REC-P7`), bundled unit suite 14 of 14 and Gate 5 fixture pack 10 of 10 planted caught with 0 of 5 clean and 0 of 5 lookalike false positives (`REC-G5`), simulated 30-prompt triggering and first-sentence check 30 of 30 (`REC-G3`, `REC-P4`), read-only SHA-256 check (`REC-G9`), 3x deterministic script repeatability plus 3 uncached LLM repeat runs at temp 0.4 (`REC-G11-V2`). Blind two-model-family comparison (`REC-G6-V2`): Grader A 3 of 5 vs no-skill and 4 of 5 vs cheap; Grader B 5 of 5 on both (7 of 10 agreement, 3 disagreements logged for review).
+- **Verified:** Package, spec, and portability checks (`REC-G1`, `REC-P1`, `REC-P2`, `REC-P7`), bundled unit suite 14 of 14 and Gate 5 fixture pack 10 of 10 planted caught with 0 of 5 clean and 0 of 5 lookalike false positives (`REC-G5`), simulated 30-prompt triggering and first-sentence check 30 of 30 (`REC-G3`, `REC-P4`), read-only SHA-256 check (`REC-G9`), 3x deterministic script repeatability plus 3 uncached LLM repeat runs at temp 0.4 (`REC-G11-V2`).
+- **Gate 6 (REC-G6-V2): failed.** Each comparison used 5 tasks. Against no skill: 3 wins, 2 ties, 0 losses. Against cheap baseline: 4 wins, 1 tie, 0 losses. 3 disagreements counted as ties, as decided by Shreeraj on 1 Jan 2027. The pass mark is at least 4 of 5 wins against no skill, plus beating or matching the cheap baseline. Raw wins for Grader A: 3 of 5 vs no skill, 4 of 5 vs cheap baseline. Raw wins for Grader B: 5 of 5 vs no skill, 5 of 5 vs cheap baseline. Graders agreed on 7 of 10.
 - **Tested on:** Linux, Python 3 stdlib, `gemini-3.1-flash-lite` (arms and Grader A), `bot/decision` (Grader B).
 - **Not tested:** Claude-family live runs (Claude Code, Claude app), Codex, ChatGPT, Antigravity, audio or unlabelled transcripts, Windows, macOS, Gates 7, 14, and 15.
 
