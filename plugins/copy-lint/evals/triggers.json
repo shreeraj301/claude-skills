@@ -1,0 +1,155 @@
+{
+  "skill": "copy-lint",
+  "prompts": [
+    {
+      "id": "t01",
+      "prompt": "Audit the error messages in src/locales/en.json and rewrite any 'Something went wrong' strings.",
+      "should_fire": true
+    },
+    {
+      "id": "t02",
+      "prompt": "Our checkout form has robotic validation copy and vague Submit buttons. Can you clean up the UI microcopy?",
+      "should_fire": true
+    },
+    {
+      "id": "t03",
+      "prompt": "Check these toast notifications and modal labels against our calm, direct voice guide.",
+      "should_fire": true
+    },
+    {
+      "id": "t04",
+      "prompt": "Users say our error dialogs sound blaming and leak HTTP 500 codes. Fix the copy without breaking {placeholders}.",
+      "should_fire": true
+    },
+    {
+      "id": "t05",
+      "prompt": "Review the empty states and button text in our settings components for vague labels like Click here or OK.",
+      "should_fire": true
+    },
+    {
+      "id": "t06",
+      "prompt": "Rewrite these 12 developer-written error strings so each one explains what happened and what to do next.",
+      "should_fire": true
+    },
+    {
+      "id": "t07",
+      "prompt": "Scan our i18n JSON file for dead-end errors, '(s)' plural hacks, and banned terminology.",
+      "should_fire": true
+    },
+    {
+      "id": "t08",
+      "prompt": "Help me tighten the confirmation modal copy for deleting a workspace so the button isn't just 'OK'.",
+      "should_fire": true
+    },
+    {
+      "id": "t09",
+      "prompt": "Audit all user-facing microcopy in CheckoutForm.tsx and give me a before/after table.",
+      "should_fire": true
+    },
+    {
+      "id": "t10",
+      "prompt": "Our app says 'You failed to enter a valid card number'. Rewrite our form errors to be neutral and helpful.",
+      "should_fire": true
+    },
+    {
+      "id": "t11",
+      "prompt": "Check this copy deck of onboarding tooltips and error banners against our glossary.",
+      "should_fire": true
+    },
+    {
+      "id": "t12",
+      "prompt": "Find every raw technical error message or vague CTA in our frontend strings before we ship.",
+      "should_fire": true
+    },
+    {
+      "id": "t13",
+      "prompt": "Turn these generic API failure messages into clear UX microcopy with concrete recovery steps.",
+      "should_fire": true
+    },
+    {
+      "id": "t14",
+      "prompt": "Run a microcopy lint pass on our notification strings and make sure template variables stay intact.",
+      "should_fire": true
+    },
+    {
+      "id": "t15",
+      "prompt": "Our destructive dialog buttons just say 'Yes' and 'No'. Rewrite the dialog copy and labels.",
+      "should_fire": true
+    },
+    {
+      "id": "n01",
+      "prompt": "Write a portfolio case study about my checkout redesign project.",
+      "should_fire": false
+    },
+    {
+      "id": "n02",
+      "prompt": "Check whether these interview quotes in my UX research summary actually appear in the transcript.",
+      "should_fire": false
+    },
+    {
+      "id": "n03",
+      "prompt": "Give me a design critique on this wireframe for a mobile budgeting dashboard.",
+      "should_fire": false
+    },
+    {
+      "id": "n04",
+      "prompt": "Document why we chose a drawer instead of a modal in a design decision record.",
+      "should_fire": false
+    },
+    {
+      "id": "n05",
+      "prompt": "Audit this webpage for horizontal overflow from 1920px down to 320px.",
+      "should_fire": false
+    },
+    {
+      "id": "n06",
+      "prompt": "List all empty, loading, error, and permission states we need to design for the billing screen.",
+      "should_fire": false
+    },
+    {
+      "id": "n07",
+      "prompt": "Check if this PR introduces design-system token drift compared to our existing components.",
+      "should_fire": false
+    },
+    {
+      "id": "n08",
+      "prompt": "Write a 1,500-word SEO blog post about the future of AI in product design.",
+      "should_fire": false
+    },
+    {
+      "id": "n09",
+      "prompt": "Fix the TypeScript compiler error in src/utils/formatDate.ts.",
+      "should_fire": false
+    },
+    {
+      "id": "n10",
+      "prompt": "Translate our English marketing brochure into Spanish and French.",
+      "should_fire": false
+    },
+    {
+      "id": "n11",
+      "prompt": "Test whether the Back button and breadcrumbs work properly across our app's navigation.",
+      "should_fire": false
+    },
+    {
+      "id": "n12",
+      "prompt": "Draft a cold outreach email to a design director asking for a coffee chat.",
+      "should_fire": false
+    },
+    {
+      "id": "n13",
+      "prompt": "Refactor this Python script to use asyncio instead of threads.",
+      "should_fire": false
+    },
+    {
+      "id": "n14",
+      "prompt": "Summarize the key takeaways from this 40-minute product strategy meeting.",
+      "should_fire": false
+    },
+    {
+      "id": "n15",
+      "prompt": "Write unit tests for the payment webhook retry logic in Express.",
+      "should_fire": false
+    }
+  ]
+}
