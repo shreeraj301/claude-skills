@@ -1,0 +1,90 @@
+{
+  "command": [
+    "python3",
+    "scripts/audit_tasks.py",
+    "{target}"
+  ],
+  "fixtures": [
+    {
+      "path": "tests/fixtures/p1-label-leak.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UI_LABEL_LEAK"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p2-spoonfeed-path.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UI_LABEL_LEAK",
+        "STEP_BY_STEP_SPOONFEED"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p3-leading-missing.md",
+      "kind": "planted",
+      "expect_hard": [
+        "LEADING_OUTCOME_HINT",
+        "MISSING_SUCCESS_CRITERIA"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p4-bundled.md",
+      "kind": "planted",
+      "expect_hard": [
+        "BUNDLED_MULTI_GOAL"
+      ]
+    },
+    {
+      "path": "tests/fixtures/p5-all-defects.md",
+      "kind": "planted",
+      "expect_hard": [
+        "UI_LABEL_LEAK",
+        "STEP_BY_STEP_SPOONFEED",
+        "LEADING_OUTCOME_HINT",
+        "BUNDLED_MULTI_GOAL",
+        "MISSING_SUCCESS_CRITERIA"
+      ]
+    },
+    {
+      "path": "tests/fixtures/c1-clean-billing.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c2-clean-share.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c3-clean-address.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c4-clean-cancel.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/c5-clean-search.md",
+      "kind": "clean"
+    },
+    {
+      "path": "tests/fixtures/l1-moderator-setup.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l2-time-context.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l3-natural-context.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l4-generic-words.md",
+      "kind": "lookalike"
+    },
+    {
+      "path": "tests/fixtures/l5-probe-language.md",
+      "kind": "lookalike"
+    }
+  ]
+}
