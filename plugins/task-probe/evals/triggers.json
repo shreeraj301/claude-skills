@@ -1,0 +1,155 @@
+{
+  "skill": "task-probe",
+  "prompts": [
+    {
+      "id": "TP-01",
+      "should_fire": true,
+      "prompt": "Audit my usability test tasks to see if they leak UI button labels or spoon-feed steps."
+    },
+    {
+      "id": "TP-02",
+      "should_fire": true,
+      "prompt": "Check this unmoderated usability test script for leading task wording and missing pass/fail criteria."
+    },
+    {
+      "id": "TP-03",
+      "should_fire": true,
+      "prompt": "Review these 6 prototype testing scenarios before we run sessions tomorrow."
+    },
+    {
+      "id": "TP-04",
+      "should_fire": true,
+      "prompt": "Our usability tasks say 'click Settings > Billing' and tell users the answer. Audit and rewrite them."
+    },
+    {
+      "id": "TP-05",
+      "should_fire": true,
+      "prompt": "Turn this feature checklist into leak-free usability test scenarios with observable success rubrics."
+    },
+    {
+      "id": "TP-06",
+      "should_fire": true,
+      "prompt": "Check if any of these usability tasks bundle multiple goals into one prompt."
+    },
+    {
+      "id": "TP-07",
+      "should_fire": true,
+      "prompt": "Audit our moderated usability study script against this list of UI navigation labels."
+    },
+    {
+      "id": "TP-08",
+      "should_fire": true,
+      "prompt": "Are these usability test tasks accidentally giving away where to click?"
+    },
+    {
+      "id": "TP-09",
+      "should_fire": true,
+      "prompt": "Pre-flight check this UserTesting task script for spoon-feeding and missing completion criteria."
+    },
+    {
+      "id": "TP-10",
+      "should_fire": true,
+      "prompt": "Rewrite these usability test tasks so they are goal-based scenarios instead of step-by-step instructions."
+    },
+    {
+      "id": "TP-11",
+      "should_fire": true,
+      "prompt": "Add observable pass, partial, and fail criteria to my usability test plan and fix leading hints."
+    },
+    {
+      "id": "TP-12",
+      "should_fire": true,
+      "prompt": "Check this prototype test script for UI label leaks before we recruit 5 participants."
+    },
+    {
+      "id": "TP-13",
+      "should_fire": true,
+      "prompt": "Our usability tasks keep getting 100% pass rates because the prompts are too directive. Audit them."
+    },
+    {
+      "id": "TP-14",
+      "should_fire": true,
+      "prompt": "Split these chained usability test prompts into independent single-goal tasks with start states."
+    },
+    {
+      "id": "TP-15",
+      "should_fire": true,
+      "prompt": "Review my usability test scenarios for wording leaks and leading outcome hints."
+    },
+    {
+      "id": "TP-16",
+      "should_fire": false,
+      "prompt": "Audit my UX survey Likert scale and recruitment screener for overlapping age buckets."
+    },
+    {
+      "id": "TP-17",
+      "should_fire": false,
+      "prompt": "Verify every quote in my research report against the interview VTT transcripts."
+    },
+    {
+      "id": "TP-18",
+      "should_fire": false,
+      "prompt": "Write a Playwright end-to-end test for the checkout form."
+    },
+    {
+      "id": "TP-19",
+      "should_fire": false,
+      "prompt": "Sweep my landing page from 1920px to 320px for horizontal overflow."
+    },
+    {
+      "id": "TP-20",
+      "should_fire": false,
+      "prompt": "Check our app navigation and browser Back button states."
+    },
+    {
+      "id": "TP-21",
+      "should_fire": false,
+      "prompt": "Design all empty, loading, and error states for the invoicing screen."
+    },
+    {
+      "id": "TP-22",
+      "should_fire": false,
+      "prompt": "Interview me to write a portfolio case study about my mobile app redesign."
+    },
+    {
+      "id": "TP-23",
+      "should_fire": false,
+      "prompt": "Check our PR for design-system color and spacing drift."
+    },
+    {
+      "id": "TP-24",
+      "should_fire": false,
+      "prompt": "Draft a PRD for a new team permissions feature."
+    },
+    {
+      "id": "TP-25",
+      "should_fire": false,
+      "prompt": "Write unit tests in Jest for our date formatting utility."
+    },
+    {
+      "id": "TP-26",
+      "should_fire": false,
+      "prompt": "Audit our web app accessibility tree for AI browser agents."
+    },
+    {
+      "id": "TP-27",
+      "should_fire": false,
+      "prompt": "Summarize the notes from yesterday's sprint retrospective."
+    },
+    {
+      "id": "TP-28",
+      "should_fire": false,
+      "prompt": "Create a recruitment email inviting power users to a 30-minute usability session."
+    },
+    {
+      "id": "TP-29",
+      "should_fire": false,
+      "prompt": "Fix the CSS flexbox alignment bug in the navbar component."
+    },
+    {
+      "id": "TP-30",
+      "should_fire": false,
+      "prompt": "Compare Stripe and Paddle pricing for a SaaS billing integration."
+    }
+  ]
+}
