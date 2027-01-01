@@ -1,0 +1,155 @@
+{
+  "skill": "still-motion",
+  "prompts": [
+    {
+      "id": "sm01",
+      "prompt": "Audit our animated landing page under prefers-reduced-motion: reduce and list animations that still run.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm02",
+      "prompt": "Check if our infinite logo marquee has a pause control for WCAG 2.2.2.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm03",
+      "prompt": "Our CSS keyframes animate left and width and feel janky. Audit for layout-thrashing animations.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm04",
+      "prompt": "Check whether html scroll-behavior: smooth gets disabled when reduced motion is turned on.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm05",
+      "prompt": "Test this AI-generated hero section for vestibular-triggering large-area motion under reduced-motion preferences.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm06",
+      "prompt": "Scan localhost:3000 in both normal and prefers-reduced-motion: reduce modes to catch ignored motion preferences.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm07",
+      "prompt": "Find any auto-playing videos or infinite CSS loops that have no pause or stop button.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm08",
+      "prompt": "Verify WCAG 2.3.3 animation from interactions and reduced-motion safety before launch.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm09",
+      "prompt": "Which CSS @keyframes in our app animate margin, top, or height instead of transform and opacity?",
+      "expect": "fire"
+    },
+    {
+      "id": "sm10",
+      "prompt": "Our background pulse and bounce animations keep moving even when OS Reduce Motion is enabled. Audit and fix them.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm11",
+      "prompt": "Run a motion accessibility audit on this portfolio site.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm12",
+      "prompt": "Check if our Web Animations API transitions respect prefers-reduced-motion.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm13",
+      "prompt": "Find unpausable infinite animations lasting over 5 seconds on our homepage.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm14",
+      "prompt": "After adding @media (prefers-reduced-motion: reduce) resets, re-run the motion audit to verify 0 active animations.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm15",
+      "prompt": "Audit smooth scrolling and parallax hero transforms for users with vestibular disorders.",
+      "expect": "fire"
+    },
+    {
+      "id": "sm16",
+      "prompt": "Press Tab through the checkout page and find keyboard traps and invisible focus rings.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm17",
+      "prompt": "Audit our app in dark mode and catch unreadable text and white flashbang cards.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm18",
+      "prompt": "Sweep our pricing page from 1920px down to 320px for horizontal overflow.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm19",
+      "prompt": "Test whether pressing browser Back restores scroll position and search filters.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm20",
+      "prompt": "Check why an AI browser agent stalls on unlabeled buttons in the accessibility tree.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm21",
+      "prompt": "Check this PR diff for hardcoded colors that drift from our design system tokens.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm22",
+      "prompt": "List all empty, loading, error, and permission states for our billing screen.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm23",
+      "prompt": "Verify these user research quotes against the interview transcripts.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm24",
+      "prompt": "Turn this prototype into a developer handoff spec with a Playwright test.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm25",
+      "prompt": "Interview me to write a portfolio case study for my latest work.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm26",
+      "prompt": "Log our approved and rejected UI choices so future edits respect them.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm27",
+      "prompt": "Write a GSAP scroll-triggered 3D hero animation from scratch.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm28",
+      "prompt": "Export this Figma frame as an SVG icon set.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm29",
+      "prompt": "Debug why our PostgreSQL connection pool times out under load.",
+      "expect": "no-fire"
+    },
+    {
+      "id": "sm30",
+      "prompt": "Check our robots.txt and sitemap.xml for SEO crawl errors.",
+      "expect": "no-fire"
+    }
+  ]
+}
