@@ -4,7 +4,7 @@ description: "Turns one Figma frame or screenshot into a sheet of every state th
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.0.1"
+  version: "1.0.2"
 ---
 
 # State Sheet
