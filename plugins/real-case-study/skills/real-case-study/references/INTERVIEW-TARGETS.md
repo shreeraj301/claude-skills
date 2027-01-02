@@ -59,7 +59,7 @@ The hard calls that worked, or that you still believe in even if they didn't pro
 - "The final design addressed user needs" → Pick one decision. Why that way and not another? What was the trade-off?
 
 **A good answer sounds like:**
-> "I pushed for a single text input instead of a multi-step form. Engineering said it was harder to validate. I'd still defend it because our users were filling this out on their phones between meetings — every extra tap was a drop-off."
+> "I pushed for a single text input instead of a multi-step form. Engineering said it was harder to validate. I'd still defend it because our users were filling this out on their phones between meetings: every extra tap was a drop-off."
 
 ## 6. What you'd do differently
 

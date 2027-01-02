@@ -1,6 +1,6 @@
 {
   "name": "drift-guard",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Checks a PR, diff or new screen against the codebase's design tokens, components and peer screens, and sorts drift into misuse or new pattern. Use when reviewing AI-built or vibe-coded UI.",
   "author": {
     "name": "Shreeraj Narwade",

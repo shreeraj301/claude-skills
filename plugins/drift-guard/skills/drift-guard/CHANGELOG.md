@@ -1,6 +1,10 @@
 # Changelog
 
-## v1.0.1 — 2026-11-29
+## 1.0.2 (2027-01-02)
+
+- Replaced em dashes in the skill instructions, references, and changelog with plain punctuation.
+
+## v1.0.1 - 2026-11-29
 
 - Description shortened to 188 characters and written in the third person, so Claude.ai accepts the upload.
 - Script commands now read `python "<skill-dir>/scripts/drift_scan.py" --root . ...`, so they work from the project root. The script also stops with a clear message if `--root` points at the skill folder itself.
@@ -11,7 +15,7 @@
 - Defined "near": within 2px for lengths and an RGB distance of 30 for colours. Values further away (up to 8px or 75) are labelled `closest only` and are not drop-in fixes.
 - NOTICE: removed a dead link.
 
-## v1.0.0 — 2026-11-29
+## v1.0.0 - 2026-11-29
 
 - Initial release of `drift-guard`.
 - Added hybrid inventory and diff scanner (`scripts/drift_scan.py`, Python 3 stdlib only) supporting CSS custom properties, Tailwind v3/v4 (`@theme`), SCSS variables, W3C/Style Dictionary JSON tokens, and component catalogs across React/JSX/TSX, Vue, and Svelte.

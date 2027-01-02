@@ -4,7 +4,7 @@ description: "Interviews a designer to write a portfolio or UX case study in the
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # Real Case Study
@@ -35,12 +35,12 @@ People with ten minutes pick the quick version and still get a real case study; 
 
 In the full interview, ask 1–3 questions per round whose prerequisites are settled, wait for the user's reply, and adapt follow-ups to what they just told you. Either way, cover all six targets:
 
-1. **Real constraints** — time, headcount, budget, tech debt, org politics, dependencies
-2. **What was cut and why** — dropped scope, who made the call, whether you agreed
-3. **Who disagreed and how it got resolved** — stakeholders, PMs, engineers, users, and what shifted
-4. **What failed or was a dead end** — tested ideas that flopped, wasted time, wrong hypotheses
-5. **Decisions you'd still defend** — hard trade-offs and why you stand by them
-6. **What you'd do differently** — specific hindsight anchored to a moment from earlier rounds
+1. **Real constraints**: time, headcount, budget, tech debt, org politics, dependencies
+2. **What was cut and why**: dropped scope, who made the call, whether you agreed
+3. **Who disagreed and how it got resolved**: stakeholders, PMs, engineers, users, and what shifted
+4. **What failed or was a dead end**: tested ideas that flopped, wasted time, wrong hypotheses
+5. **Decisions you'd still defend**: hard trade-offs and why you stand by them
+6. **What you'd do differently**: specific hindsight anchored to a moment from earlier rounds
 
 Push past **deflections** ("we iterated based on feedback", "we aligned as a team", "tight timelines", "limited resources", "scoped the MVP") until each answer names real people/roles, specific artifacts, counts, or concrete changes.
 
@@ -51,7 +51,7 @@ Maintain two trackers live across every round:
   | # | Claim | Source | Status |
   |---|---|---|---|
   | 1 | Conversion rose from 11% to 14% | User: Stripe cohort export, Q4 2025 | Sourced |
-  | 2 | Team of 4 engineers | Older draft — user says they worked solo | Cut |
+  | 2 | Team of 4 engineers | Older draft: user says they worked solo | Cut |
   | 3 | Fewer onboarding support tickets | User couldn't pull count | Illustrative, not measured |
 
   Show the full ledger in your first reply and again with the final draft. In between, show only rows that are new or changed, so the table does not bury the questions.
