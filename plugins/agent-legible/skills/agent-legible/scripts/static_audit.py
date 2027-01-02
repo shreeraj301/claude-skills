@@ -658,7 +658,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
     # Inspect embedded <style> blocks for :hover visibility rules
     for style_line, css in builder.style_blocks:
-        if re.search(r":hover[^{]*\{[^}]*(display\s*:\s*(block|flex|grid)|opacity\s*:\s*1|visibility\s*:\s*visible)", css, re.I):
+        if re.search(r":hover[^{]*\{[^}]*(display\s*:\s*(?:block|inline|inline-block|flex|inline-flex|grid|inline-grid)|opacity\s*:\s*1|visibility\s*:\s*visible)", css, re.I):
             findings.append({
                 "id": f"F{len(findings) + 1:02d}",
                 "line": style_line,
@@ -685,7 +685,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
     return {
         "mode": "static_html_simulation",
-        "note": "Simulated A11y Tree — static parse without runtime CSS/JS",
+        "note": "Simulated A11y Tree: static parse without runtime CSS/JS",
         "finding_count": len(findings),
         "tree_lines": tree_lines,
         "tree_text": tree_text,
@@ -695,7 +695,7 @@ def analyze(raw_markup: str) -> dict[str, Any]:
 
 def render_markdown(report: dict[str, Any]) -> str:
     lines = [
-        "## [Simulated A11y Tree — static parse without runtime CSS/JS]",
+        "## [Simulated A11y Tree: static parse without runtime CSS/JS]",
         "",
         "```yaml",
         report["tree_text"],

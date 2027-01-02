@@ -4,7 +4,7 @@ description: "Runs real user tasks on a website through a browser agent's access
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.0.2"
+  version: "1.0.3"
 ---
 
 # Agent Legible
