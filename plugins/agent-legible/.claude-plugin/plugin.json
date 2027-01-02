@@ -1,6 +1,6 @@
 {
   "name": "agent-legible",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Runs real user tasks on a website through a browser agent's accessibility tree, shows what people see next to what the agent sees, fixes blockers and re-runs. Use to test if AI agents can use a UI.",
   "author": {
     "name": "Shreeraj Narwade",

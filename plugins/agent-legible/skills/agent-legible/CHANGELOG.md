@@ -1,10 +1,15 @@
 # Changelog
 
+## 1.0.3 (2027-01-02)
+
+- The static audit now detects hover-only controls that appear with `display: inline`, `inline-flex`, `inline-block`, or `inline-grid`.
+- Replaced em dashes in the changelog and the static audit output with plain punctuation.
+
 ## 1.0.2 - 2027-01-01
 
 - Named `scripts/probe_step.mjs` explicitly in `SKILL.md` (clears Gate 1 bundled-script reference check) and removed em dash / agent-specific label in Mode C.
 
-## v1.0.1 — 2026-11-29
+## v1.0.1 - 2026-11-29
 
 - Description shortened to 197 characters and written in the third person, so Claude.ai accepts the upload.
 - `probe_step.mjs run` now keeps going after a `STUCK` step, so one run lists every blocker in a task. Failures after the first are marked `after_stuck`. `--stop-on-stuck` restores the old behaviour.
@@ -19,7 +24,7 @@
 - `build_report.py` labels `after_stuck` steps and treats `WRONG_TARGET`, `LOOP` and `ERROR` as failures.
 - NOTICE: removed a dead link.
 
-## v1.0.0 — 2026-11-29
+## v1.0.0 - 2026-11-29
 
 - Initial release of `agent-legible`.
 - Added strict Participant Mode workflow: drives live browser tasks strictly via accessibility-tree primitives, pairing per-step screenshots with `ariaSnapshot` / CDP `AXTree` dumps.
