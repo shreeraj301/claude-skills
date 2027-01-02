@@ -18,7 +18,7 @@ Audits keyboard navigation in a real browser by pressing Tab and Shift+Tab to fi
 
 ## Why I made it
 
-Static accessibility linters like axe-core miss the exact keyboard failures AI coding assistants ship most often: `outline: none` with no replacement ring, clickable `<div>` cards that look like buttons, sticky headers covering focused links, and custom widgets that trap Tab. I wanted a read-only browser sweep that actually presses Tab and Shift+Tab, reports exact selectors and causes, and verifies native HTML/CSS fixes.
+The tools that read your code miss the keyboard problems AI ships most: no focus ring, a card that only works with a mouse, a header that covers the link you're on, a widget you can't tab out of. I wanted something that presses tab for real, all the way through, and says where it got stuck and why.
 
 ## What it solves
 

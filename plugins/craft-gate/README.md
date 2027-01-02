@@ -17,7 +17,7 @@ Audits AI-generated UI component code for fake handlers, placeholder data, fragi
 
 ## Why I made it
 
-Coding agents make UI look finished in screenshots even when buttons do nothing, focus rings are deleted, forms fake a 1.5-second spinner with `setTimeout`, and `Lorem ipsum` hides in a secondary tab. Linters rarely catch vibe-coded UX defects, and reading every line of a 600-line AI PR by hand is slow. I wanted one fast gate that catches the repeatable defects deterministically and hands the reviewer only the real decisions.
+Coding agents make a screen look finished in a screenshot. Then you click: the button does nothing, the spinner is a timer, and there is lorem ipsum in the second tab. Finding that by hand in a 600-line pull request is slow. I wanted one pass that finds the fake parts and leaves the real decisions to the reviewer.
 
 ## What it solves
 

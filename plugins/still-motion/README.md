@@ -18,7 +18,7 @@ Audits UI animations in a real browser under reduced-motion preferences to find 
 
 ## Why I made it
 
-AI-generated sites love infinite marquees, bouncing badges, parallax heroes, and smooth scrolling, and almost never wire `@media (prefers-reduced-motion: reduce)` or pause buttons. Worse, they often animate `left`, `top`, or `width` and cause jank. I wanted a read-only Chromium check that actually flips the OS reduced-motion setting, inspects live Web Animations, and verifies safe fixes that keep final content visible.
+AI-made pages love things that move: marquees, bouncing badges, parallax. Almost none of them listen when someone has asked their computer for less motion. I wanted a check that turns that setting on in a real browser and lists what keeps moving anyway.
 
 ## What it solves
 

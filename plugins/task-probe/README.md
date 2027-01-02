@@ -16,7 +16,7 @@ Audits usability test task scenarios for UI label leaks, step-by-step spoon-feed
 
 ## Why I made it
 
-Most bad usability tests fail before the first participant joins. A task that says "Click Workspace Settings and use Quick Filter to easily find your invoice" tests whether a user can read English, not whether the interface works. I wanted a fast local checker that flags label leaks, spoon-feeding, and missing rubrics automatically and rewrites them into clean behavioral scenarios.
+A task that says "click workspace settings and find your invoice" only tests whether someone can read. That test has failed before the first person sits down. I wanted a check that spots when a task gives the answer away, and rewrites it as a goal someone would really have.
 
 ## What it solves
 

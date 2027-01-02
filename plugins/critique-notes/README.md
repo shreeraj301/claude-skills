@@ -17,7 +17,7 @@ Writes specific, goal-anchored design critique notes without AI flattery, and au
 
 ## Why I made it
 
-Default AI design reviews either flatter ("Looks super clean!") or fire off 15 unanchored redesign commands ("Make the button blue, add a shadow") regardless of whether you are looking at a rough wireframe or a final screen. `critique-notes` turns critique into a repeatable, goal-anchored discipline backed by a local linter.
+Ask AI to review a design and it either says "looks super clean!" or hands you fifteen orders, whether you showed it a rough wireframe or a finished screen. Neither helps. I wanted notes that point at something on the screen, say what it does to the person using it, and end in a question.
 
 ## What it solves
 

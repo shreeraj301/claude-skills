@@ -16,7 +16,7 @@ Audits UX surveys, participant screeners, and interview guides for leading phras
 
 ## Why I made it
 
-AI tools draft research scripts fast, and they quietly slip in leading phrasing ("how easy was it"), hypotheticals ("would you pay for this"), Yes/No screener giveaways, and lopsided scales. Once a bad survey or screener goes out, the data is poisoned and you cannot fix it in synthesis. I wanted a fast pre-flight linter that catches structural wording defects deterministically and rewrites them cleanly.
+AI drafts a survey in seconds, and it slips in questions like "how easy was it?" and "would you pay for this?". Once those go out, the answers are bent and no analysis can straighten them. I wanted a check before the first person is asked, with a fairer question to use instead.
 
 ## What it solves
 

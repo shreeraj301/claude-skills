@@ -18,7 +18,7 @@ Audits dark mode in a real browser by rendering light and dark themes to catch i
 
 ## Why I made it
 
-AI coding tools regularly generate clean light-mode UIs that silently break in dark mode: hardcoded `text-gray-900` text, `bg-white` cards with no `dark:` token, inputs whose borders melt into `#121826`, and inline SVGs stuck on `fill="#111"`. Static token checkers cannot compute effective alpha-composited contrast or compare light vs dark renders. I wanted a real dual-theme browser check that measures every regression and points to semantic token fixes.
+AI builds a clean light page, and dark mode breaks without anyone noticing: dark text on a dark card, a white panel that never switched, an input with no edge. You only see it by looking at both. I wanted a check that renders both in a real browser and measures what got worse.
 
 ## What it solves
 

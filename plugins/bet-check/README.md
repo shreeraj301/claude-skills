@@ -16,7 +16,7 @@ Audits feature pitches and discovery briefs for solution-first framing, uncited 
 
 ## Why I made it
 
-Most wasted design and engineering weeks start with a confident one-pager that says "most users want X", skips the current workaround, evaluates only one solution, measures clicks, and has no rule for when to stop. I wanted a fast pre-build stress test that flags those structural blind spots deterministically and turns the riskiest guess into a one-week experiment.
+Most wasted design weeks start with a confident one-pager. It says most users want something, looks at one solution, measures clicks and never says when to stop. I wanted a check that runs before the build, finds the guess everything rests on, and turns it into a test you can run in a week.
 
 ## What it solves
 

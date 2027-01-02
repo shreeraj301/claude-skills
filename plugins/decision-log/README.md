@@ -17,7 +17,7 @@ Extracts lightweight Design Decision Records from messy threads, notes, or PRs, 
 
 ## Why I made it
 
-Engineers have Architecture Decision Records (ADRs), while product design rationale usually lives in someone's head or a buried Figma comment. Six months later a new teammate asks "why isn't this a modal?" and nobody remembers the constraint that killed it. `decision-log` makes capturing a real DDR take two minutes and checks that it actually holds water.
+Engineers write their decisions down. Design decisions mostly live in someone's head, or in a comment nobody can find. Six months later a new teammate asks why this isn't a modal, and nobody remembers. I wanted writing one down to take two minutes, with what was turned down and when to look at it again.
 
 ## What it solves
 
