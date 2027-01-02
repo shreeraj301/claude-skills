@@ -4,7 +4,7 @@ description: "Sweeps a page from 1920 to 320 px, measures overflow, overlap and 
 license: CC-BY-NC-4.0
 metadata:
   author: "Shreeraj Narwade (https://shreerajnarwade.com)"
-  version: "1.1.1"
+  version: "1.1.2"
 ---
 
 # squeeze
