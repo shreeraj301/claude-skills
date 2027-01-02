@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2 (2027-01-02)
+
+- The report slider and navigation buttons now have a minimum height of 44px, and the navigation buttons are at least 44px wide.
+- The static scanner no longer flags clean `minmax(0, 1fr)` grids.
+
 ## 1.1.1 (2026-12-12)
 
 - Description rewritten in the third person with a clear trigger.

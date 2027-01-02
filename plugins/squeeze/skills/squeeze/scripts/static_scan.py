@@ -14,7 +14,7 @@ CSS_RULES = [
      "Fixed width or minimum", "Check whether the container can shrink below that value.", lambda m: float(m[1]) > 320),
     (r"\b100(?:d|s|l)?vw\b", "Viewport width unit", "Check scrollbar gutters, horizontal padding and borders.", None),
     (r"(?<![-\w])white-space\s*:\s*nowrap\b", "Non-wrapping label", "Allow wrapping or verify the full label at narrow widths.", None),
-    (r"grid-template-columns\s*:[^;}]*\b1fr\b", "Grid automatic minimum",
+    (r"grid-template-columns\s*:[^;}]+", "Grid automatic minimum",
      "Check min-content constraints. A track may need minmax(0, 1fr).", lambda m: bool(re.search(r"\b1fr\b", re.sub(r"minmax\(\s*0(?:px)?\s*,\s*1fr\s*\)", "", m[0], flags=re.I), re.I))),
     (r"overflow-x\s*:\s*(?:hidden|clip)\b",
      "Clipped horizontal overflow", "Check whether this hides real content, especially on html or body.", None),
@@ -112,7 +112,7 @@ def scan(source, kind):
 
 
 def literal(value):
-    return escape(" ".join(str(value).split())).replace("\x60", "&#96;").replace("—", "-")
+    return escape(" ".join(str(value).split())).replace("\x60", "&#96;").replace("\u2014", "-")
 
 
 def report(found):

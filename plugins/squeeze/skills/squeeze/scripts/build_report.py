@@ -14,8 +14,8 @@ CSS = """*{box-sizing:border-box}body{background:#f5f3ee;color:#121826;
 font:16px/1.5 system-ui,sans-serif;max-width:1200px;margin:auto;padding:clamp(1rem,5vw,3rem)}
 h1,h2{line-height:1.15}a{color:#1f4fd8}code,.mono{font-family:ui-monospace,monospace}
 nav{display:flex;align-items:center;gap:1rem;flex-wrap:wrap}
-nav button{border:1px solid #121826;background:transparent;padding:.5rem .8rem;color:#121826}
-nav input{flex:1 1 10rem;accent-color:#1f4fd8}.card{margin-top:1.5rem;border:1px solid #8a93a6;padding:1rem}
+nav button{border:1px solid #121826;background:transparent;padding:.5rem .8rem;min-height:44px;min-width:44px;color:#121826}
+nav input{flex:1 1 10rem;min-height:44px;padding:10px 0;accent-color:#1f4fd8}.card{margin-top:1.5rem;border:1px solid #8a93a6;padding:1rem}
 .images{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,235px),1fr));gap:1rem}
 figure{margin:0;min-width:0}img{display:block;max-width:100%;height:auto;margin:.5rem 0;border:1px solid #8a93a6}
 svg{display:block;width:100%}[hidden]{display:none}"""
@@ -58,7 +58,7 @@ def data_png(path):
 
 def md(value):
     # Render page-provided strings as literal Markdown text, not injected markup.
-    value = " ".join(str(value if value is not None else "").split()).replace("—", "-")
+    value = " ".join(str(value if value is not None else "").split()).replace("\u2014", "-")
     return re.sub(r"([\\\x60*_{}\[\]()!|#])", r"\\\1", escape(value))
 
 
