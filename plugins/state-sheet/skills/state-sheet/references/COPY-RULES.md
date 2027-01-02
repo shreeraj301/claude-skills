@@ -25,7 +25,7 @@ Read the screenshot or Figma frame carefully before writing a word:
 - **Empty (First Use):** `[No <objects> yet]` + `[1-sentence explanation of what appears here]` + `[Verb + object CTA]`.
 - **Empty (No Results):** `[No <objects> matching "<query>"]` (or active filters) + `[Check spelling or widen your filters]` + `[Clear filters]`.
 - **Load Error:** `[Couldn't load <object>]` + `[Brief plain reason if helpful]` + `[Try again]`.
-- **Action Error:** `[Couldn't <action> — your edits are still here]` + `[Specific next step or Retry]`.
+- **Action Error:** `[Couldn't <action>: your edits are still here]` + `[Specific next step or Retry]`.
 - **Offline:** `[You're offline]` + `[Showing saved data from <time> / Reconnect to <action>]` + `[Retry]`.
 - **No Permission:** `[You need <role> access to <action>]` + `[Who can grant it or how to unlock]` + `[Request access / Back to <parent>]`.
 - **Success (Reversible):** `[<Object> <past-tense verb>]` + `[Undo]`.
@@ -44,7 +44,7 @@ Read the screenshot or Figma frame carefully before writing a word:
 | `"Click here"` / bare `"Learn more"` | `"Read export guide"` / `"Learn more about roles"` |
 | `"Invalid input"` / `"Invalid email"` | `"Enter an email address like name@company.com"` |
 | `"Please"` in routine buttons/errors | Cut it and start with the action verb |
-| `"N/A"` or `"null"` in user-facing cards | Neutral dash `—`, clear label (`"No bio added"`), or collapsed row |
+| `"N/A"` or `"null"` in user-facing cards | Neutral dash `-`, clear label (`"No bio added"`), or collapsed row |
 
 ## 5. Ready-to-use stress test fixtures
 

@@ -1,6 +1,10 @@
 # Changelog
 
-## v1.0.1 — 2026-11-29
+## 1.0.2 (2027-01-02)
+
+- Replaced em dashes in the skill instructions, references, and changelog with plain punctuation.
+
+## v1.0.1 - 2026-11-29
 
 - Description shortened to 194 characters and written in the third person, so Claude.ai accepts the upload. It no longer promises "~14 states".
 - One rule for the state count everywhere: up to 15 core states (`S01`–`S15`, swapping in pool states for any that do not apply, never inventing one), plus the conditional addenda `S16` (forms and inputs) and `S17` (micro-states) when the screen has those controls. The sheet header reports `<core> core + <addenda> conditional`.
@@ -10,7 +14,7 @@
 - The HTML board instructions no longer name a specific product.
 - NOTICE: removed a dead link.
 
-## v1.0.0 — 2026-11-29
+## v1.0.0 - 2026-11-29
 
 - Initial release of `state-sheet`.
 - Added pre-build visual grounding workflow from either a single screenshot or a Figma frame (via Figma MCP when connected, with PNG fallback).

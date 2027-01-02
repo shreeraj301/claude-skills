@@ -39,7 +39,7 @@ Then add the conditional addenda: `S16` (Form & Input States) whenever inputs, e
 ### `S04` · Empty (First Use)
 - **Trigger:** Authenticated user with permission opens a collection, feed, or workspace that has zero created records yet.
 - **Chrome invariant:** Header, navigation, and page framing stay visible; hide search/sort/bulk-action bars that make no sense with zero items (or disable with clear styling).
-- **Layout behavior:** Centered or top-aligned empty state inside the main content area explaining what this view holds and offering one clear primary creation CTA matching the mockup's top action. Never park permanent docs inside an empty state—it disappears on first item creation.
+- **Layout behavior:** Centered or top-aligned empty state inside the main content area explaining what this view holds and offering one clear primary creation CTA matching the mockup's top action. Never park permanent docs inside an empty state; it disappears on first item creation.
 - **Recovery / Next action:** Single verb-first CTA (`Create project`, `Add first member`, `Import CSV`).
 - **Dev / A11y note:** Distinguish `items.length === 0 && !hasActiveFilters` from filtered empty (`S05`) and load error (`S06`).
 
@@ -83,7 +83,7 @@ Then add the conditional addenda: `S16` (Form & Input States) whenever inputs, e
 ### `S10` · Partial / Missing Optional Data
 - **Trigger:** Record returns with null/empty optional fields (missing subtitle, empty bio, unset due date, zero `$0` price, unverified badge absent).
 - **Chrome invariant:** Row/card geometry and baseline alignment stay intact.
-- **Layout behavior:** Collapse optional blocks cleanly without leaving giant blank gaps or broken punctuation (`" · "` with nothing after it), or display an explicit neutral token (`—`, `No due date`, `Free` for `$0` vs `Price unavailable` for `null`).
+- **Layout behavior:** Collapse optional blocks cleanly without leaving giant blank gaps or broken punctuation (`" · "` with nothing after it), or display an explicit neutral token (`-`, `No due date`, `Free` for `$0` vs `Price unavailable` for `null`).
 - **Recovery / Next action:** Inline prompt to fill missing info if editable (`Add bio`), otherwise silent clean layout.
 - **Dev / A11y note:** Never display raw `"null"`, `"undefined"`, `"NaN"`, or `"Invalid Date"` strings; separate `0` (valid zero) from `null` (missing).
 
