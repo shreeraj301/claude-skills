@@ -1,6 +1,6 @@
 {
   "name": "state-sheet",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Turns one Figma frame or screenshot into a sheet of every state the screen needs (loading, empty, error, offline, long text and more) with copy and a handoff table. Use before building a screen.",
   "author": {
     "name": "Shreeraj Narwade",

@@ -22,7 +22,7 @@ Candidate drift found in target code
 
 ## 2. Category Definitions & Evidence Bar
 
-### 1) Misuse — Drop-in Fix
+### 1) Misuse: Drop-in Fix
 The author (or AI assistant) bypassed an existing token, primitive, or utility alias that already handles this case without needing system changes.
 - **Examples:**
   - `color: #2563eb` or `bg-[#2563eb]` when `--color-primary: #2563eb` (`bg-primary`) exists.
@@ -33,7 +33,7 @@ The author (or AI assistant) bypassed an existing token, primitive, or utility a
   - Hand-rolling `<div className="fixed inset-0 z-50 bg-black/50 ...">` instead of importing `Dialog` / `AlertDialog`.
 - **Required citation:** offending `file:line`, raw snippet, and exact existing token/component path.
 
-### 2) Misuse — Extend Existing
+### 2) Misuse: Extend Existing
 An existing shared component handles the core UI job, so building a separate copy or inline lookalike introduces drift when adding a variant/prop/size to the shared component would solve it cleanly.
 - **Signals:**
   - The new component shares the same ARIA role (`button`, `dialog`, `alert`, `status`, `tab`), container geometry, or interactive behavior as an existing primitive, differing only by color tone, padding size, icon slot, or border treatment.
