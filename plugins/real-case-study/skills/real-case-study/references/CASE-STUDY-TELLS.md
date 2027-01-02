@@ -54,7 +54,7 @@ No disagreements, no failures, no dead ends. Every decision is presented as obvi
 
 "User-centric approach." "Seamless experience." "Pain points." "Journey mapping revealed key insights." "We leveraged design thinking." Words that sound like a process description, not a story.
 
-**Fix:** Replace with what actually happened. Instead of "We identified key pain points through journey mapping," try "Users were entering their address twice — once for shipping, once for billing — and three of them abandoned checkout at that step."
+**Fix:** Replace with what actually happened. Instead of "We identified key pain points through journey mapping," try "Users were entering their address twice (once for shipping, once for billing) and three of them abandoned checkout at that step."
 
 ### Humble-brag framing
 

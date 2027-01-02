@@ -1,6 +1,6 @@
 {
   "name": "real-case-study",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Interviews a designer to write a portfolio or UX case study in their voice, digging out cuts, failures and constraints with a sourced claims ledger. Use when writing or auditing case studies.",
   "author": {
     "name": "Shreeraj Narwade",

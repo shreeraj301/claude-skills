@@ -23,7 +23,7 @@ Strong patterns (§1–§5) warrant an edit on one sighting. Patterns marked *we
 
 6. **Forced triads.** Watch for groups of three adjectives, examples, or parallel sentences added for cadence rather than meaning. Merge, cut, or develop the strongest example unless there really are three distinct facts.
 7. **Repeated sentence openings.** When three or more consecutive sentences open with the same subject (`We... We... We...` or `I... I... I...`), vary the subject or combine clauses unless deliberate for rhythm.
-8. **Dashes as the universal connector.** If the user's voice sample does not rely heavily on em/en dashes (`—`, `–`, or ` -- `), replace excess dashes with commas, periods, colons, or parentheses. *Weak alone.*
+8. **Dashes as the universal connector.** If the user's voice sample does not rely heavily on em/en dashes (em dash, `–`, or ` -- `), replace excess dashes with commas, periods, colons, or parentheses. *Weak alone.*
 9. **Stacked qualifiers.** Cut piled-up hedges (`could potentially`, `might arguably`, `in some cases it may`). State the real scope or uncertainty directly. *Weak alone.*
 10. **Hyphenated pairs after nouns.** Keep hyphens before nouns (`a high-traffic flow`), drop them after nouns (`the flow is high traffic`), except dictionary compounds (`cross-functional`, `third-party`). *Weak alone.*
 11. **Passive voice and missing subjects.** Name who acted (`Engineering rebuilt the endpoint`, not `The endpoint was rebuilt`) when active voice makes ownership clearer. *Weak alone.*
