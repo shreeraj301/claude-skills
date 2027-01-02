@@ -67,11 +67,11 @@ GENERIC_FONT_FAMILIES = {
     "revert-layer",
 }
 
-JOURNAL_ID_RE = re.compile(r"\b(TL-[KLE]\d{2,})\b")
+JOURNAL_ID_RE = re.compile(r"\b(TL-[KLE]?\d{2,})\b")
 # Accepts [SUPERSEDED], [SUPERSEDED by TL-L04], [ARCHIVED], [RETIRED: reason], any case.
 RETIRED_TAG_RE = re.compile(r"\[\s*(SUPERSEDED|ARCHIVED|RETIRED)\b[^\]]*\]", re.IGNORECASE)
 JOURNAL_HEADING_RE = re.compile(
-    r"^#{2,4}\s+(?:\[?(TL-[KLE]\d{2,})\]?)(.*)$",
+    r"^#{2,4}\s+(?:\[?(TL-[KLE]?\d{2,})\]?)(.*)$",
     re.MULTILINE,
 )
 HEX_COLOR_RE = re.compile(
@@ -82,7 +82,7 @@ JSX_FONT_FAMILY_RE = re.compile(
     r"fontFamily\s*:\s*['\"]([^'\"]+)['\"]", re.IGNORECASE
 )
 TW_ARBITRARY_FONT_RE = re.compile(r"font-\[['\"]?([^'\"\]]+)['\"]?\]")
-ALLOW_MARKER_RE = re.compile(r"taste-lock-allow:\s*(TL-E\d{2,})")
+ALLOW_MARKER_RE = re.compile(r"taste-lock-allow:\s*(TL-E?\d{2,})")
 
 
 @dataclass
@@ -300,8 +300,8 @@ def validate_project_config(
             errors.append(f"killed_rules[{idx}] must be an object")
             continue
         rid = rule.get("id", "")
-        if not rid or not re.fullmatch(r"TL-K\d{2,}", rid):
-            errors.append(f"killed_rules[{idx}]: invalid or missing id '{rid}' (expected TL-K01 format)")
+        if not rid or not re.fullmatch(r"TL-K?\d{2,}", rid):
+            errors.append(f"killed_rules[{idx}]: invalid or missing id '{rid}' (expected TL-K01 or TL-001 format)")
         if rid in seen_rule_ids:
             errors.append(f"Duplicate rule id '{rid}' in rules.json")
         seen_rule_ids.add(rid)
